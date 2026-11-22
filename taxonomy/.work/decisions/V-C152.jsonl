@@ -1,0 +1,4 @@
+{"line":1,"name":"家用门铃","id":"C1026","decision":"新增","reason":"家庭来访提示和险情探测场景复查，保留独立设备。","node":{"id":"C1026","parent_id":"C152","name":"家用门铃","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"家用烟雾报警器","id":"C1027","decision":"新增","reason":"家庭来访提示和险情探测场景复查，保留独立设备。","node":{"id":"C1027","parent_id":"C152","name":"家用烟雾报警器","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"家用一氧化碳报警器","id":"C1028","decision":"新增","reason":"家庭来访提示和险情探测场景复查，保留独立设备。","node":{"id":"C1028","parent_id":"C152","name":"家用一氧化碳报警器","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":"家庭来访提示和险情探测场景复查，保留独立设备。"}

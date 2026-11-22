@@ -1,0 +1,6 @@
+{"line":1,"name":"文件夹","id":"C160","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C160","parent_id":"C023","name":"文件夹","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"活页夹","id":"C161","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C161","parent_id":"C023","name":"活页夹","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"文件袋","id":"C162","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C162","parent_id":"C023","name":"文件袋","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"档案盒","id":"C163","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C163","parent_id":"C023","name":"档案盒","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"风琴文件夹","id":"C164","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C164","parent_id":"C023","name":"风琴文件夹","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

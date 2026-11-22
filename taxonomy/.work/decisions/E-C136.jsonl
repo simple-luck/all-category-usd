@@ -1,0 +1,4 @@
+{"line":1,"name":"硬质人偶","id":"C651","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C651","parent_id":"C136","name":"硬质人偶","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"动物模型","id":"C652","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C652","parent_id":"C136","name":"动物模型","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"玩具机器人","id":"C653","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C653","parent_id":"C136","name":"玩具机器人","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":""}

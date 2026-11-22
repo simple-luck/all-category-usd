@@ -1,0 +1,9 @@
+{"line":1,"name":"通用照相机","id":"C562","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C562","parent_id":"C120","name":"通用照相机","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"手持摄像机","id":"C563","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C563","parent_id":"C120","name":"手持摄像机","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"运动相机","id":"C564","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C564","parent_id":"C120","name":"运动相机","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"航拍无人机","id":"C565","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C565","parent_id":"C120","name":"航拍无人机","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"摄影三脚架","id":"C566","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C566","parent_id":"C120","name":"摄影三脚架","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"自拍杆","id":"C567","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C567","parent_id":"C120","name":"自拍杆","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"手持相机稳定器","id":"C568","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C568","parent_id":"C120","name":"手持相机稳定器","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"家用监控摄像机","id":"C569","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C569","parent_id":"C120","name":"家用监控摄像机","status":"confirmed","aliases":"","note":""}}
+{"line":9,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,5 @@
+{"line":1,"name":"浴刷","id":"C638","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C638","parent_id":"C133","name":"浴刷","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"洁面仪","id":"C639","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C639","parent_id":"C133","name":"洁面仪","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"磨脚器","id":"C640","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C640","parent_id":"C133","name":"磨脚器","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"沐浴皂","id":"C641","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C641","parent_id":"C133","name":"沐浴皂","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

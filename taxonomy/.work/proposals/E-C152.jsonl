@@ -1,0 +1,8 @@
+{"action":"add","parent_id":"C152","name":"插线板","aliases":["排插"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C152","name":"插头转换器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C152","name":"充电器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C152","name":"干电池","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C152","name":"墙面开关","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C152","name":"墙面插座","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C152","name":"家用配电箱","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"done","parent_id":"C152","remaining":[]}

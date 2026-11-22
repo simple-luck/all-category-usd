@@ -1,0 +1,8 @@
+{"action":"add","parent_id":"C864","name":"公共垃圾桶","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C864","name":"公共分类回收桶","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C864","name":"干手机","aliases":["烘手机"],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C864","name":"公共卫生纸分配器","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C864","name":"公共皂液分配器","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C864","name":"公共直饮水台","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C864","name":"公共洗手台","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"done","parent_id":"C864","remaining":[]}

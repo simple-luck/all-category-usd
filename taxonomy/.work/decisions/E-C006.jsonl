@@ -1,0 +1,9 @@
+{"line":1,"name":"烹饪与加热电器","id":"C108","decision":"新增","reason":"按加热烹饪功能整理家用微波炉、电烤箱、电饭煲、空气炸锅、电磁炉、电热水壶等。","node":{"id":"C108","parent_id":"C006","name":"烹饪与加热电器","status":"pending","aliases":"","note":""}}
+{"line":2,"name":"食材处理与饮品制作电器","id":"C109","decision":"新增","reason":"按搅拌、研磨、过滤或冲泡等功能整理台式搅拌机、食品料理机、榨汁机、咖啡机和豆浆机等，独立电热水壶归烹饪与加热。","node":{"id":"C109","parent_id":"C006","name":"食材处理与饮品制作电器","status":"pending","aliases":"","note":""}}
+{"line":3,"name":"食品冷藏与保鲜电器","id":"C110","decision":"新增","reason":"整理冰箱、冷柜、酒柜、真空封口机等，以储藏或保鲜为主要目的。","node":{"id":"C110","parent_id":"C006","name":"食品冷藏与保鲜电器","status":"pending","aliases":"","note":""}}
+{"line":4,"name":"餐厨清洁与排烟电器","id":"C111","decision":"新增","reason":"整理洗碗机、餐具消毒柜、抽油烟机、厨房垃圾处理器等以维持餐厨卫生为主要目的的完整家用设备。","node":{"id":"C111","parent_id":"C006","name":"餐厨清洁与排烟电器","status":"pending","aliases":"","note":""}}
+{"line":5,"name":"衣物洗护电器","id":"C112","decision":"新增","reason":"整理洗衣机、干衣机、洗烘一体机、电熨斗、挂烫机等，以衣物洗护为主要目的。","node":{"id":"C112","parent_id":"C006","name":"衣物洗护电器","status":"pending","aliases":"","note":""}}
+{"line":6,"name":"室内表面清洁电器","id":"C113","decision":"新增","reason":"整理吸尘器、扫地机器人、洗地机、蒸汽拖把等，以地面或家居表面清洁为主要目的。","node":{"id":"C113","parent_id":"C006","name":"室内表面清洁电器","status":"pending","aliases":"","note":""}}
+{"line":7,"name":"室内环境调节电器","id":"C114","decision":"新增","reason":"整理空调、电风扇、电暖器、加湿器、除湿机、空气净化器等，以室内温湿度或空气质量为主要功能。","node":{"id":"C114","parent_id":"C006","name":"室内环境调节电器","status":"pending","aliases":"","note":""}}
+{"line":8,"name":"家用给水电器","id":"C115","decision":"新增","reason":"整理家用饮水机、净水器、热水器等，以家庭饮用或使用用水供应为主要目的；便携厨房电热水壶归烹饪与加热。","node":{"id":"C115","parent_id":"C006","name":"家用给水电器","status":"pending","aliases":"","note":""}}
+{"line":9,"decision":"完成","remaining":[],"review":""}

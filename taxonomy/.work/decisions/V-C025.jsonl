@@ -1,0 +1,3 @@
+{"line":1,"name":"胶棒","id":"C1032","decision":"新增","reason":"学校手工及办公张贴复查，收以粘接为用途的完整可操作文具。","node":{"id":"C1032","parent_id":"C025","name":"胶棒","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"胶水瓶","id":"C1033","decision":"新增","reason":"学校手工及办公张贴复查，收以粘接为用途的完整可操作文具。","node":{"id":"C1033","parent_id":"C025","name":"胶水瓶","status":"confirmed","aliases":"","note":""}}
+{"line":3,"decision":"完成","remaining":[],"review":"学校手工及办公张贴复查，收以粘接为用途的完整可操作文具。"}

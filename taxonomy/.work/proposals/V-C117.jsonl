@@ -1,0 +1,3 @@
+{"parent_id":"C117","action":"add","name":"网络存储设备","aliases":["NAS设备"],"expand":false,"reason":"办公文件备份与电脑供电复查，按可独立操作的整机归属。"}
+{"parent_id":"C117","action":"add","name":"不间断电源","aliases":["UPS电源"],"expand":false,"reason":"办公文件备份与电脑供电复查，按可独立操作的整机归属。"}
+{"action":"done","parent_id":"C117","remaining":[]}

@@ -1,0 +1,2 @@
+{"line":1,"name":"展示柜台","id":"C1043","decision":"新增","reason":"商店展示、取货复查。按带售卖操作台面的柜台区分于独立展示柜。","node":{"id":"C1043","parent_id":"C854","name":"展示柜台","status":"confirmed","aliases":"","note":""}}
+{"line":2,"decision":"完成","remaining":[],"review":"商店展示、取货复查。按带售卖操作台面的柜台区分于独立展示柜。"}

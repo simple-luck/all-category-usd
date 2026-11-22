@@ -1,0 +1,11 @@
+{"line":1,"name":"扶手椅","id":"C383","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C383","parent_id":"C093","name":"扶手椅","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"餐椅","id":"C384","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C384","parent_id":"C093","name":"餐椅","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"办公椅","id":"C385","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C385","parent_id":"C093","name":"办公椅","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"吧台凳","id":"C386","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C386","parent_id":"C093","name":"吧台凳","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"换鞋凳","id":"C387","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C387","parent_id":"C093","name":"换鞋凳","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"脚凳","id":"C388","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C388","parent_id":"C093","name":"脚凳","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"摇椅","id":"C389","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C389","parent_id":"C093","name":"摇椅","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"折叠椅","id":"C390","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C390","parent_id":"C093","name":"折叠椅","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"课椅","id":"C391","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C391","parent_id":"C093","name":"课椅","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"家用长凳","id":"C392","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C392","parent_id":"C093","name":"家用长凳","status":"confirmed","aliases":"","note":""}}
+{"line":11,"decision":"完成","remaining":[],"review":""}

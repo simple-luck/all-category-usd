@@ -1,0 +1,10 @@
+{"action":"add","parent_id":"C863","name":"灭火器","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"消火栓","aliases":["消防栓"],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"疏散指示灯","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"公共防护栏","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"可伸缩排队隔离柱","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"消防警报器","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"安全警示牌","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"应急呼叫柱","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C863","name":"公共急救柜","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"done","parent_id":"C863","remaining":[]}

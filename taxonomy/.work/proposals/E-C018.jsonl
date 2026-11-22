@@ -1,0 +1,9 @@
+{"action":"add","parent_id":"C018","name":"交通设施","aliases":[],"expand":true,"reason":"道路和站外通行指引、警示、隔离或停车组织的物品，例如交通信号灯、交通标志牌、交通锥、路障和自行车停放架。"}
+{"action":"add","parent_id":"C018","name":"公共场地家具","aliases":[],"expand":true,"reason":"公共场地中供等候、停留和陈设的完整设施，例如公共长椅、公共桌椅、公园花箱和候车亭；家用家具归家具。"}
+{"action":"add","parent_id":"C018","name":"公共照明设施","aliases":[],"expand":true,"reason":"道路、公园或公共广场用于照明的完整设施，例如道路路灯、步道灯和公共场地投光灯；交通信号灯归交通设施。"}
+{"action":"add","parent_id":"C018","name":"公共服务终端","aliases":[],"expand":true,"reason":"设在公共场所供人直接完成查询、交易或验票的设施，例如自动售票机、检票闸机、自助查询机和自动柜员机；商业场所专用零售收银设备归商用日常设备。"}
+{"action":"add","parent_id":"C018","name":"公共安全设施","aliases":[],"expand":true,"reason":"公共区域的应急求助、急救与消防固定设施，例如应急呼叫柱、公共急救柜、消火栓。消防及急救设备本体按主要独立用途定归属。"}
+{"action":"add","parent_id":"C018","name":"公共卫生设施","aliases":[],"expand":true,"reason":"供公共场地清洁、卫生和饮水使用的完整设施，例如公共垃圾箱、分类回收站、公共饮水台和公共洗手台。"}
+{"action":"review","parent_id":"C018","name":"公共游乐设施","reason":"快照中 C139 户外活动玩具已将公共游乐设备交给公共设施。建议覆盖复查时新增公共游乐设施父类，容纳公共滑梯、秋千、跷跷板等固定式独立装置；家用活动玩具继续归 C139。"}
+{"action":"review","parent_id":"C018","name":"公共设施目录缺口","reason":"公共场地家具、照明和卫生容器以 https://www.landscapeforms.com/government-contracts 为主。补充交通锥与路障 https://www.trafficsafetystore.com/shop-all ，信号灯 https://www.swarco.com/sites/default/files/public/downloads/2020-09/Folder%20CILANE%20EN_V2.pdf ，售票和闸机 https://www.scheidt-bachmann.de/en/fare-collection-systems/fcs-solutions/eng ，公共急救站 https://saveheart.life/products/tower/ ，公共洗手和饮水设施 https://www.murdockmfg.com/products/hand-wash-stations/outdoor-hand-washing 。家用近义对象以公共服务用途区分。"}
+{"action":"done","parent_id":"C018","remaining":["覆盖复查公共游乐设施的独立子类。"]}

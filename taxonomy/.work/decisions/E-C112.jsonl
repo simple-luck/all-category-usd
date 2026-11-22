@@ -1,0 +1,7 @@
+{"line":1,"name":"洗衣机","id":"C509","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C509","parent_id":"C112","name":"洗衣机","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"干衣机","id":"C510","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C510","parent_id":"C112","name":"干衣机","status":"confirmed","aliases":"烘衣机","note":""}}
+{"line":3,"name":"洗烘一体机","id":"C511","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C511","parent_id":"C112","name":"洗烘一体机","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"电熨斗","id":"C512","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C512","parent_id":"C112","name":"电熨斗","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"蒸汽挂烫机","id":"C513","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C513","parent_id":"C112","name":"蒸汽挂烫机","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"衣物去毛球器","id":"C514","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C514","parent_id":"C112","name":"衣物去毛球器","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

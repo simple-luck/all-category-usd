@@ -1,0 +1,5 @@
+{"action":"add","parent_id":"C942","name":"急救箱","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C942","name":"家用雾化器","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C942","name":"热敷理疗灯","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C942","name":"药片切割器","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"done","parent_id":"C942","remaining":[]}

@@ -1,0 +1,5 @@
+{"line":1,"name":"浇花壶","id":"C784","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C784","parent_id":"C769","name":"浇花壶","status":"confirmed","aliases":"洒水壶","note":""}}
+{"line":2,"name":"园艺喷灌器","id":"C785","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C785","parent_id":"C769","name":"园艺喷灌器","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"花园水管卷盘","id":"C786","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C786","parent_id":"C769","name":"花园水管卷盘","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"雨水收集桶","id":"C787","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C787","parent_id":"C769","name":"雨水收集桶","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

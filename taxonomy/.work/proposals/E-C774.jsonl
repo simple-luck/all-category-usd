@@ -1,0 +1,4 @@
+{"action":"add","parent_id":"C774","name":"婴儿推车","aliases":["婴儿车"],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C774","name":"儿童汽车安全座椅","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C774","name":"婴儿提篮","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"done","parent_id":"C774","remaining":[]}

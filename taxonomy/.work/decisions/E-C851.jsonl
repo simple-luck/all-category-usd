@@ -1,0 +1,4 @@
+{"line":1,"name":"自行车","id":"C866","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C866","parent_id":"C851","name":"自行车","status":"confirmed","aliases":"单车","note":""}}
+{"line":2,"name":"脚踏三轮车","id":"C867","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C867","parent_id":"C851","name":"脚踏三轮车","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"脚踏滑板车","id":"C868","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C868","parent_id":"C851","name":"脚踏滑板车","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":""}

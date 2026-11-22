@@ -1,0 +1,3 @@
+{"line":1,"name":"网络存储设备","id":"C1039","decision":"新增","reason":"办公文件备份与电脑供电复查，按可独立操作的整机归属。","node":{"id":"C1039","parent_id":"C117","name":"网络存储设备","status":"confirmed","aliases":"NAS设备","note":""}}
+{"line":2,"name":"不间断电源","id":"C1040","decision":"新增","reason":"办公文件备份与电脑供电复查，按可独立操作的整机归属。","node":{"id":"C1040","parent_id":"C117","name":"不间断电源","status":"confirmed","aliases":"UPS电源","note":""}}
+{"line":3,"decision":"完成","remaining":[],"review":"办公文件备份与电脑供电复查，按可独立操作的整机归属。"}

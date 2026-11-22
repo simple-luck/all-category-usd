@@ -1,0 +1,8 @@
+{"line":1,"name":"卷尺","id":"C741","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C741","parent_id":"C149","name":"卷尺","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"水平尺","id":"C742","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C742","parent_id":"C149","name":"水平尺","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"游标卡尺","id":"C743","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C743","parent_id":"C149","name":"游标卡尺","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"万用表","id":"C744","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C744","parent_id":"C149","name":"万用表","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"测电笔","id":"C745","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C745","parent_id":"C149","name":"测电笔","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"激光测距仪","id":"C746","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C746","parent_id":"C149","name":"激光测距仪","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"墙体探测仪","id":"C747","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C747","parent_id":"C149","name":"墙体探测仪","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

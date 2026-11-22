@@ -1,0 +1,4 @@
+{"line":1,"name":"浴缸","id":"C1029","decision":"新增","reason":"家庭浴室固定设施复查；按完整设施归属。","node":{"id":"C1029","parent_id":"C153","name":"浴缸","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"家用淋浴房","id":"C1030","decision":"新增","reason":"家庭浴室固定设施复查；按完整设施归属。","node":{"id":"C1030","parent_id":"C153","name":"家用淋浴房","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"家用燃气灶","id":"C1031","decision":"新增","reason":"家庭浴室固定设施复查；按完整设施归属。","node":{"id":"C1031","parent_id":"C153","name":"家用燃气灶","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":"家庭浴室固定设施复查；按完整设施归属。"}

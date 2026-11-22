@@ -1,0 +1,12 @@
+{"line":1,"name":"饮用水","id":"C363","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C363","parent_id":"C058","name":"饮用水","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"果汁","id":"C364","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C364","parent_id":"C058","name":"果汁","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"蔬菜汁","id":"C365","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C365","parent_id":"C058","name":"蔬菜汁","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"茶饮料","id":"C366","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C366","parent_id":"C058","name":"茶饮料","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"咖啡饮品","id":"C367","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C367","parent_id":"C058","name":"咖啡饮品","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"牛奶","id":"C368","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C368","parent_id":"C058","name":"牛奶","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"豆浆","id":"C369","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C369","parent_id":"C058","name":"豆浆","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"汽水","id":"C370","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C370","parent_id":"C058","name":"汽水","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"啤酒","id":"C371","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C371","parent_id":"C058","name":"啤酒","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"葡萄酒","id":"C372","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C372","parent_id":"C058","name":"葡萄酒","status":"confirmed","aliases":"","note":""}}
+{"line":11,"name":"白酒","id":"C373","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C373","parent_id":"C058","name":"白酒","status":"confirmed","aliases":"","note":""}}
+{"line":12,"decision":"完成","remaining":[],"review":""}

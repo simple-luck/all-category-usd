@@ -1,0 +1,7 @@
+{"line":1,"name":"梳子","id":"C619","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C619","parent_id":"C130","name":"梳子","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"发刷","id":"C620","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C620","parent_id":"C130","name":"发刷","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"吹风机","id":"C621","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C621","parent_id":"C130","name":"吹风机","status":"confirmed","aliases":"电吹风","note":""}}
+{"line":4,"name":"卷发棒","id":"C622","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C622","parent_id":"C130","name":"卷发棒","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"直发夹板","id":"C623","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C623","parent_id":"C130","name":"直发夹板","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"发夹","id":"C624","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C624","parent_id":"C130","name":"发夹","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

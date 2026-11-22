@@ -1,0 +1,7 @@
+{"line":1,"name":"纸质笔记本","id":"C154","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C154","parent_id":"C022","name":"纸质笔记本","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"便签本","id":"C155","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C155","parent_id":"C022","name":"便签本","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"账簿","id":"C156","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C156","parent_id":"C022","name":"账簿","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"素描本","id":"C157","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C157","parent_id":"C022","name":"素描本","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"活页纸","id":"C158","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C158","parent_id":"C022","name":"活页纸","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"索引卡","id":"C159","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C159","parent_id":"C022","name":"索引卡","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

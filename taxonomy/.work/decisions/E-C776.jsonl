@@ -1,0 +1,7 @@
+{"line":1,"name":"婴儿床","id":"C822","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C822","parent_id":"C776","name":"婴儿床","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"婴儿高脚餐椅","id":"C823","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C823","parent_id":"C776","name":"婴儿高脚餐椅","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"婴儿围栏","id":"C824","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C824","parent_id":"C776","name":"婴儿围栏","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"婴儿摇篮","id":"C825","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C825","parent_id":"C776","name":"婴儿摇篮","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"婴儿换尿布台","id":"C826","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C826","parent_id":"C776","name":"婴儿换尿布台","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"婴儿学步车","id":"C827","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C827","parent_id":"C776","name":"婴儿学步车","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,7 @@
+{"action":"add","parent_id":"C131","name":"手动剃须刀","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C131","name":"电动剃须刀","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C131","name":"理发推剪","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C131","name":"鼻毛修剪器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C131","name":"指甲剪","aliases":["指甲刀"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C131","name":"指甲锉","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"done","parent_id":"C131","remaining":[]}

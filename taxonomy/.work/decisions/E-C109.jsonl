@@ -1,0 +1,11 @@
+{"line":1,"name":"台式搅拌机","id":"C492","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C492","parent_id":"C109","name":"台式搅拌机","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"手持搅拌机","id":"C493","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C493","parent_id":"C109","name":"手持搅拌机","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"食物料理机","id":"C494","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C494","parent_id":"C109","name":"食物料理机","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"电动打蛋器","id":"C495","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C495","parent_id":"C109","name":"电动打蛋器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"电动绞肉机","id":"C496","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C496","parent_id":"C109","name":"电动绞肉机","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"电动榨汁机","id":"C497","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C497","parent_id":"C109","name":"电动榨汁机","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"电热水壶","id":"C498","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C498","parent_id":"C109","name":"电热水壶","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"电动咖啡机","id":"C499","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C499","parent_id":"C109","name":"电动咖啡机","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"豆浆机","id":"C500","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C500","parent_id":"C109","name":"豆浆机","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"制冰机","id":"C501","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C501","parent_id":"C109","name":"制冰机","status":"confirmed","aliases":"","note":""}}
+{"line":11,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,8 @@
+{"line":1,"name":"公共垃圾桶","id":"C933","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C933","parent_id":"C864","name":"公共垃圾桶","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"公共分类回收桶","id":"C934","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C934","parent_id":"C864","name":"公共分类回收桶","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"干手机","id":"C935","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C935","parent_id":"C864","name":"干手机","status":"confirmed","aliases":"烘手机","note":""}}
+{"line":4,"name":"公共卫生纸分配器","id":"C936","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C936","parent_id":"C864","name":"公共卫生纸分配器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"公共皂液分配器","id":"C937","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C937","parent_id":"C864","name":"公共皂液分配器","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"公共直饮水台","id":"C938","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C938","parent_id":"C864","name":"公共直饮水台","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"公共洗手台","id":"C939","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C939","parent_id":"C864","name":"公共洗手台","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

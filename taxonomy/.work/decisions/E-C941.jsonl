@@ -1,0 +1,6 @@
+{"line":1,"name":"助行手杖","id":"C955","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C955","parent_id":"C941","name":"助行手杖","status":"confirmed","aliases":"手杖","note":""}}
+{"line":2,"name":"腋拐","id":"C956","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C956","parent_id":"C941","name":"腋拐","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"助行架","id":"C957","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C957","parent_id":"C941","name":"助行架","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"带轮助行器","id":"C958","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C958","parent_id":"C941","name":"带轮助行器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"轮椅","id":"C959","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C959","parent_id":"C941","name":"轮椅","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,9 @@
+{"line":1,"name":"吉他","id":"C966","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C966","parent_id":"C944","name":"吉他","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"贝斯","id":"C967","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C967","parent_id":"C944","name":"贝斯","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"尤克里里","id":"C968","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C968","parent_id":"C944","name":"尤克里里","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"小提琴","id":"C969","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C969","parent_id":"C944","name":"小提琴","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"大提琴","id":"C970","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C970","parent_id":"C944","name":"大提琴","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"二胡","id":"C971","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C971","parent_id":"C944","name":"二胡","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"古筝","id":"C972","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C972","parent_id":"C944","name":"古筝","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"琵琶","id":"C973","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C973","parent_id":"C944","name":"琵琶","status":"confirmed","aliases":"","note":""}}
+{"line":9,"decision":"完成","remaining":[],"review":""}

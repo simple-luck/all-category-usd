@@ -1,0 +1,8 @@
+{"line":1,"name":"电风扇","id":"C519","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C519","parent_id":"C114","name":"电风扇","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"空调机","id":"C520","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C520","parent_id":"C114","name":"空调机","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"空气净化器","id":"C521","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C521","parent_id":"C114","name":"空气净化器","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"加湿器","id":"C522","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C522","parent_id":"C114","name":"加湿器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"除湿机","id":"C523","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C523","parent_id":"C114","name":"除湿机","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"电暖器","id":"C524","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C524","parent_id":"C114","name":"电暖器","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"排气扇","id":"C525","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C525","parent_id":"C114","name":"排气扇","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

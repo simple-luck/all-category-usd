@@ -1,0 +1,7 @@
+{"action":"add","parent_id":"C009","name":"口腔护理用品","aliases":[],"expand":true,"reason":"展开为手动牙刷、电动牙刷、冲牙器、刮舌器等完整器具。"}
+{"action":"add","parent_id":"C009","name":"梳理与造型用具","aliases":[],"expand":true,"reason":"展开为梳子、发梳、电吹风、直发器、卷发器、发夹等独立物品；以剪短毛发为主要目的的器具归剃须与修剪。"}
+{"action":"add","parent_id":"C009","name":"剃须与修剪用具","aliases":[],"expand":true,"reason":"展开为手动剃须刀、电动剃须刀、电推剪、鼻毛修剪器等；单独更换的刀头随整机。"}
+{"action":"add","parent_id":"C009","name":"美妆与美甲工具","aliases":[],"expand":true,"reason":"展开为化妆刷、睫毛夹、粉盒、指甲剪、指甲锉、美甲灯等独立物品。"}
+{"action":"add","parent_id":"C009","name":"沐浴与皮肤清洁用具","aliases":[],"expand":true,"reason":"展开为浴刷、洁面仪、磨脚器等以清洗和去除污物或角质为主要目的的器具。"}
+{"action":"review","parent_id":"C009","name":"沐浴护理消耗品","reason":"主站 https://www.walmart.com/cp/personal-care/1005862 同时列出柔性浴球、擦拭巾和液态洗护品。建议按稳定形态筛选；硬质容器按其独立用途归类，柔性擦拭物等按范围排除。"}
+{"action":"done","parent_id":"C009","remaining":[]}

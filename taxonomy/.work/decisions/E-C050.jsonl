@@ -1,0 +1,12 @@
+{"line":1,"name":"白米","id":"C281","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C281","parent_id":"C050","name":"白米","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"小麦","id":"C282","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C282","parent_id":"C050","name":"小麦","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"燕麦","id":"C283","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C283","parent_id":"C050","name":"燕麦","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"小米","id":"C284","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C284","parent_id":"C050","name":"小米","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"高粱米","id":"C285","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C285","parent_id":"C050","name":"高粱米","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"糙米","id":"C286","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C286","parent_id":"C050","name":"糙米","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"干黄豆","id":"C287","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C287","parent_id":"C050","name":"干黄豆","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"红豆","id":"C288","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C288","parent_id":"C050","name":"红豆","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"绿豆","id":"C289","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C289","parent_id":"C050","name":"绿豆","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"鹰嘴豆","id":"C290","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C290","parent_id":"C050","name":"鹰嘴豆","status":"confirmed","aliases":"","note":""}}
+{"line":11,"name":"扁豆","id":"C291","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C291","parent_id":"C050","name":"扁豆","status":"confirmed","aliases":"","note":""}}
+{"line":12,"decision":"完成","remaining":[],"review":""}

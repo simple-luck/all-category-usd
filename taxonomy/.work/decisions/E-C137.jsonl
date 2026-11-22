@@ -1,0 +1,6 @@
+{"line":1,"name":"棋盘游戏","id":"C654","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C654","parent_id":"C137","name":"棋盘游戏","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"扑克牌","id":"C655","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C655","parent_id":"C137","name":"扑克牌","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"骰子","id":"C656","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C656","parent_id":"C137","name":"骰子","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"麻将牌","id":"C657","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C657","parent_id":"C137","name":"麻将牌","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"多米诺骨牌","id":"C658","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C658","parent_id":"C137","name":"多米诺骨牌","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

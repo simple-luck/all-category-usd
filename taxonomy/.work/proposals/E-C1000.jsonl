@@ -1,0 +1,7 @@
+{"action":"add","parent_id":"C1000","name":"画架","aliases":[],"expand":false,"reason":"以支承纸面或画布便于绘画为用途的独立架体；落地与桌面形式留到款式。"}
+{"action":"add","parent_id":"C1000","name":"调色盘","aliases":[],"expand":false,"reason":"用于分别盛放和混合颜料的独立器皿。"}
+{"action":"add","parent_id":"C1000","name":"绘画笔刷","aliases":[],"expand":false,"reason":"用带柄刷毛取色并施画。刷尖形状和尺寸留到款式。","note":"适用于颜料绘画的蘸色笔刷。书写毛笔及自带墨水的水彩笔随笔类归属。"}
+{"action":"add","parent_id":"C1000","name":"调色刀","aliases":[],"expand":false,"reason":"以刮取、混合或涂展颜料为主的绘画用钝刃器具。"}
+{"action":"add","parent_id":"C1000","name":"笔洗","aliases":[],"expand":false,"reason":"绘画中用于盛水或清洗笔刷的独立用具。"}
+{"action":"add","parent_id":"C1000","name":"油画布板","aliases":[],"expand":false,"reason":"以刚性板衬和绘画用表面构成，可独立拿放并直接上色。","note":"表面用于直接受色。承托另外纸张的绘图板随绘图用品。"}
+{"action":"done","parent_id":"C1000","remaining":[]}

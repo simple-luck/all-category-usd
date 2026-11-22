@@ -1,0 +1,15 @@
+{"line":1,"name":"菜刀","id":"C414","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C414","parent_id":"C099","name":"菜刀","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"削皮器","id":"C415","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C415","parent_id":"C099","name":"削皮器","status":"confirmed","aliases":"刨皮刀","note":""}}
+{"line":3,"name":"厨房剪刀","id":"C416","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C416","parent_id":"C099","name":"厨房剪刀","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"擦丝器","id":"C417","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C417","parent_id":"C099","name":"擦丝器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"砧板","id":"C418","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C418","parent_id":"C099","name":"砧板","status":"confirmed","aliases":"菜板","note":""}}
+{"line":6,"name":"压蒜器","id":"C419","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C419","parent_id":"C099","name":"压蒜器","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"压泥器","id":"C420","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C420","parent_id":"C099","name":"压泥器","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"研钵","id":"C421","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C421","parent_id":"C099","name":"研钵","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"滤水篮","id":"C422","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C422","parent_id":"C099","name":"滤水篮","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"筛粉器","id":"C423","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C423","parent_id":"C099","name":"筛粉器","status":"confirmed","aliases":"","note":""}}
+{"line":11,"name":"去核器","id":"C424","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C424","parent_id":"C099","name":"去核器","status":"confirmed","aliases":"","note":""}}
+{"line":12,"name":"开罐器","id":"C425","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C425","parent_id":"C099","name":"开罐器","status":"confirmed","aliases":"","note":""}}
+{"line":13,"name":"开瓶器","id":"C426","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C426","parent_id":"C099","name":"开瓶器","status":"confirmed","aliases":"","note":""}}
+{"line":14,"name":"厨房秤","id":"C427","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C427","parent_id":"C099","name":"厨房秤","status":"confirmed","aliases":"","note":""}}
+{"line":15,"decision":"完成","remaining":[],"review":""}

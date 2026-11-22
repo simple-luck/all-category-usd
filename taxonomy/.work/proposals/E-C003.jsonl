@@ -1,0 +1,17 @@
+{"action":"add","parent_id":"C003","name":"水果","aliases":[],"expand":true,"reason":"按可单独识别的食用果实展开，例如苹果、香蕉、柑橘；坚果归其专类。"}
+{"action":"add","parent_id":"C003","name":"蔬菜","aliases":[],"expand":true,"reason":"按日常食用的蔬菜对象展开，例如胡萝卜、番茄、土豆；番茄按厨房用途归入蔬菜。"}
+{"action":"add","parent_id":"C003","name":"食用菌","aliases":[],"expand":true,"reason":"按香菇、平菇、金针菇等可辨认的食用菌展开。"}
+{"action":"add","parent_id":"C003","name":"肉类","aliases":[],"expand":true,"reason":"按食用动物来源展开猪肉、牛肉、禽肉、鱼肉、虾肉、蟹肉等。已形成独立制品的香肠等另归肉制品。"}
+{"action":"add","parent_id":"C003","name":"蛋类","aliases":[],"expand":true,"reason":"按作为独立食材的鸡蛋、鸭蛋、鹌鹑蛋等展开。"}
+{"action":"add","parent_id":"C003","name":"乳制品","aliases":[],"expand":true,"reason":"按奶酪、黄油、酸奶等独立乳制品展开；以饮用为主的液态奶归饮品。"}
+{"action":"add","parent_id":"C003","name":"粮食与豆类","aliases":[],"expand":true,"reason":"覆盖未经烹制成主食的米、小麦、燕麦、干豆等食材，鲜菜用豆荚归蔬菜。"}
+{"action":"add","parent_id":"C003","name":"坚果与种仁","aliases":[],"expand":true,"reason":"按核桃、花生、瓜子等作为整粒食物出售并可识别的类型展开。"}
+{"action":"add","parent_id":"C003","name":"面包与点心","aliases":[],"expand":true,"reason":"按面包、蛋糕、派及其他可独立识别的点心类型展开；咸味成餐食品归主食与餐食。"}
+{"action":"add","parent_id":"C003","name":"主食与餐食","aliases":[],"expand":true,"reason":"按独立完成的食物对象展开，例如米饭、面条、饺子、披萨、汉堡；跨冷藏和冷冻渠道按同一对象归并。"}
+{"action":"add","parent_id":"C003","name":"肉制品","aliases":[],"expand":true,"reason":"按香肠、培根、火腿等有独立通用名称和可辨认形态的加工肉展开。"}
+{"action":"add","parent_id":"C003","name":"零食与糖果","aliases":[],"expand":true,"reason":"按薯片、爆米花、巧克力、硬糖等成品对象展开；坚果及面包点心各归其专类。"}
+{"action":"add","parent_id":"C003","name":"豆制品","aliases":[],"expand":true,"reason":"按豆腐、豆腐干等以豆类加工形成的可区分成品展开；豆浆归饮品。"}
+{"action":"add","parent_id":"C003","name":"调味品","aliases":[],"expand":true,"reason":"按盐、糖、酱油、食醋、香辛料等通用食物类别展开。散粒和液体按可独立摆放的盛装食品建模。"}
+{"action":"add","parent_id":"C003","name":"饮品","aliases":[],"expand":true,"reason":"按可独立识别或盛装的饮用成品展开，例如饮用水、果汁、茶饮、牛奶。"}
+{"action":"review","parent_id":"C003","name":"冷冻与罐装食品","reason":"主站 https://www.walmart.com/cp/grocery/976759 同时按冷冻、储藏和上架方式组织商品。冷冻和罐装跨越菜、肉与餐食，建议回归基础食品类；有独立对象名称和形态的制品继续按实物归类。"}
+{"action":"done","parent_id":"C003","remaining":[]}

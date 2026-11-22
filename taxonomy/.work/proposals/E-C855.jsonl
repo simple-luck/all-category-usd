@@ -1,0 +1,7 @@
+{"action":"add","parent_id":"C855","name":"收银机","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C855","name":"自助结账机","aliases":["自助收银机"],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C855","name":"条码扫描器","aliases":["扫码枪"],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C855","name":"支付终端","aliases":["POS机"],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C855","name":"验钞机","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"add","parent_id":"C855","name":"商用电子计价秤","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
+{"action":"done","parent_id":"C855","remaining":[]}

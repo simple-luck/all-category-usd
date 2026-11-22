@@ -1,0 +1,13 @@
+{"line":1,"name":"键盘","id":"C533","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C533","parent_id":"C117","name":"键盘","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"鼠标","id":"C534","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C534","parent_id":"C117","name":"鼠标","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"显示器","id":"C535","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C535","parent_id":"C117","name":"显示器","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"轨迹球","id":"C536","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C536","parent_id":"C117","name":"轨迹球","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"手写板","id":"C537","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C537","parent_id":"C117","name":"手写板","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"电脑摄像头","id":"C538","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C538","parent_id":"C117","name":"电脑摄像头","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"打印机","id":"C539","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C539","parent_id":"C117","name":"打印机","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"扫描仪","id":"C540","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C540","parent_id":"C117","name":"扫描仪","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"扩展坞","id":"C541","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C541","parent_id":"C117","name":"扩展坞","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"移动硬盘","id":"C542","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C542","parent_id":"C117","name":"移动硬盘","status":"confirmed","aliases":"","note":""}}
+{"line":11,"name":"U盘","id":"C543","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C543","parent_id":"C117","name":"U盘","status":"confirmed","aliases":"闪存盘","note":""}}
+{"line":12,"name":"读卡器","id":"C544","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C544","parent_id":"C117","name":"读卡器","status":"confirmed","aliases":"","note":""}}
+{"line":13,"decision":"完成","remaining":[],"review":""}

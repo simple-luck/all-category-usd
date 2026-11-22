@@ -1,0 +1,11 @@
+{"line":1,"name":"面包","id":"C301","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C301","parent_id":"C052","name":"面包","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"蛋糕","id":"C302","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C302","parent_id":"C052","name":"蛋糕","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"曲奇","id":"C303","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C303","parent_id":"C052","name":"曲奇","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"甜甜圈","id":"C304","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C304","parent_id":"C052","name":"甜甜圈","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"蛋挞","id":"C305","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C305","parent_id":"C052","name":"蛋挞","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"甜派","id":"C306","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C306","parent_id":"C052","name":"甜派","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"月饼","id":"C307","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C307","parent_id":"C052","name":"月饼","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"华夫饼","id":"C308","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C308","parent_id":"C052","name":"华夫饼","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"酥皮点心","id":"C309","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C309","parent_id":"C052","name":"酥皮点心","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"中式糕团","id":"C310","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C310","parent_id":"C052","name":"中式糕团","status":"confirmed","aliases":"","note":""}}
+{"line":11,"decision":"完成","remaining":[],"review":""}

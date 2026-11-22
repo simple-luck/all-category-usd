@@ -1,0 +1,8 @@
+{"line":1,"name":"储物箱","id":"C578","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C578","parent_id":"C123","name":"储物箱","status":"confirmed","aliases":"整理箱","note":""}}
+{"line":2,"name":"储物篮","id":"C579","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C579","parent_id":"C123","name":"储物篮","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"储物托盘","id":"C580","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C580","parent_id":"C123","name":"储物托盘","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"分格收纳盒","id":"C581","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C581","parent_id":"C123","name":"分格收纳盒","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"防潮箱","id":"C582","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C582","parent_id":"C123","name":"防潮箱","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"药品分装盒","id":"C583","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C583","parent_id":"C123","name":"药品分装盒","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"家用保险箱","id":"C584","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C584","parent_id":"C123","name":"家用保险箱","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

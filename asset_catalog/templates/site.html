@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日常物品资产目录</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;color:#17302b;background:#f4f7f5;margin:0}
+main{max-width:1080px;margin:auto;padding:2rem 1rem} h1{margin:0}
+nav,header,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
+header{justify-content:space-between;margin-bottom:1.5rem} #counts{display:flex;flex-wrap:wrap;gap:1rem;padding:1rem;background:#e1eee7;margin:1rem 0}
+button,input,select{font:inherit;padding:.45rem .65rem;border:1px solid #81948d;border-radius:.4rem;background:white;color:inherit}
+button{cursor:pointer} button:disabled{cursor:default;opacity:.5}
+article{padding:.65rem .85rem;background:white;border-bottom:1px solid #d8e1dd;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600} p{margin:.35rem 0} .muted{color:#466158}
+#pager{margin-top:1rem} #errors:not(:empty){background:#fbe4df;padding:.6rem}
+</style>
+<main>
+<header><h1>日常物品资产目录</h1><span class="muted">SQLite 生成视图</span></header>
+<section id="counts" aria-label="资产进度"></section><p id="errors"></p>
+<div class="controls">
+<label>视图 <select id="mode"><option value="categories">分类树</option><option value="assets">款式</option><option value="duplicates">重复待审</option><option value="q">Q 记录</option><option value="pilot">试点样本</option></select></label>
+<label>搜索 <input id="search" type="search" placeholder="名称、编号、同义词"></label>
+<label><input type="checkbox" id="pending"> 仅待审</label>
+<label><input type="checkbox" id="historical"> 显示历史分类</label>
+</div>
+<nav id="path" aria-label="分类层级"></nav><section id="list" aria-live="polite"></section>
+<nav id="pager" aria-label="分页"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></nav>
+</main>
+<script id="snapshot" type="application/json"><!-- DATA --></script>
+<script>
+const $ = id => document.getElementById(id);
+const data = JSON.parse($('snapshot').textContent);
+const cats = new Map(data.categories.map(c => [c.id,c]));
+const components = new Map();
+for (const c of data.components) {
+  if (!components.has(c.asset_id)) components.set(c.asset_id,[]);
+  components.get(c.asset_id).push(c);
+}
+const labels = {registered:'已登记',has_spec:'有完整规格',candidate_approved:'候选已批准',accepted:'已验收',published:'已发布'};
+function element(parent,tag,text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  parent.append(el);
+  return el;
+}
+for (const [key,value] of Object.entries(data.counts)) element($('counts'),'span',labels[key]+' '+value);
+$('errors').textContent = data.critical.join('；');
+let page = 0, parent = null;
+const visibleCategory = c => c.kind!=='legacy_subtype' || $('historical').checked;
+function trail(id) {
+  const result = [], seen = new Set();
+  while (cats.has(id) && !seen.has(id)) {
+    seen.add(id);
+    const c = cats.get(id);
+    result.unshift(c);
+    id = c.parent_id;
+  }
+  return result;
+}
+function go(id) { parent=id; page=0; $('search').value=''; draw(); }
+function rowView(mode,row) {
+  const item = element($('list'),'article','');
+  const details = element(item,'details','');
+  if (mode==='categories') {
+    element(details,'summary',row.id+' · '+row.name+' · '+(row.kind==='legacy_subtype' ? '历史分类' : row.status));
+    element(details,'p',trail(row.id).map(c=>c.name).join(' / '));
+    element(details,'p','同义词 '+(row.synonyms.join('、') || '—')+'；待整理历史别名 '+(row.legacy_aliases.join('、') || '—'));
+    element(details,'p','迁移 '+(row.approved_action ?? row.proposed_action ?? '—')+' → '+(row.approved_target ?? row.proposed_target ?? '—')+
+      '；子类型 '+(row.approved_subtype ?? row.subtype ?? '—'));
+    element(details,'p','范围 '+(row.definition_in ?? '待审')+'；排除 '+(row.definition_out ?? '待审')+'；评分 '+(row.value ?? '—'));
+    const q=data.q.findLast(q=>q.category_id===row.id && !q.asset_id && q.origin==='delivery');
+    element(details,'p','历史 Q '+(row.legacy_qcode ?? '—')+'；交付 Q '+(q?.verification==='verified' ? q.qcode : '待审'));
+    if (data.categories.some(c=>c.parent_id===row.id && visibleCategory(c))) element(details,'button','浏览子级').onclick=()=>go(row.id);
+    if (data.assets.some(a=>a.primary_category_id===row.id || a.legacy_leaf_id===row.id)) element(details,'button','查看款式').onclick=()=>{
+      $('mode').value='assets'; $('search').value=row.id; page=0; draw();
+    };
+  } else if (mode==='assets') {
+    element(details,'summary',row.title+' · '+row.id+' · '+row.status);
+    element(details,'p','旧分类 '+(row.legacy_leaf_id ?? '—')+'；主分类 '+(row.primary_category_id ?? '待审')+
+      '；款式 '+(row.subtype ?? '—')+'；原稿 Q '+(row.legacy_qcode ?? '—')+'；交付 Q '+(row.approved_qcode ?? '待审')+'；范围 '+row.scope);
+    element(details,'p','当前版本 '+(row.version ?? '—')+'；规格审核 '+(row.review ?? '待审')+'；'+row.blockers.join('；'));
+    for (const c of components.get(row.id) ?? []) element(details,'p',c.name+' · '+(c.detachable?'可拆':'固定')+' · '+(c.independent_rigid_body?'独立刚体':'随主体'));
+    for (const e of row.evidence) element(details,'p',(e.verified?'已核验 ':'待核验 ')+e.url+' '+(e.locator ?? ''));
+  } else {
+    element(details,'summary',row.qcode ?? row.left_id ?? row.category_id);
+    for (const [key,value] of Object.entries(row)) if (value!=null) element(details,'p',key+' '+value);
+  }
+}
+function draw() {
+  const mode=$('mode').value;
+  const text=$('search').value.trim().normalize('NFKC').toLowerCase();
+  $('path').replaceChildren();
+  if (mode==='categories' && !text) {
+    element($('path'),'button','根目录').onclick=()=>go(null);
+    for (const c of trail(parent)) element($('path'),'button',c.name).onclick=()=>go(c.id);
+  }
+  const rows=data[mode].filter(r => {
+    if (mode==='categories' && !visibleCategory(r)) return false;
+    if ($('pending').checked && (mode==='categories' ? r.status!=='needs_review' :
+      mode==='assets' ? !r.blockers.length : mode==='duplicates' ? r.status!=='pending' :
+      mode==='q' ? r.verification==='verified' : false)) return false;
+    if (text) return JSON.stringify(r).normalize('NFKC').toLowerCase().includes(text);
+    return mode!=='categories' || r.parent_id===parent;
+  });
+  page=Math.min(page,Math.max(0,Math.ceil(rows.length/40)-1));
+  $('list').replaceChildren();
+  for (const row of rows.slice(page*40,page*40+40)) rowView(mode,row);
+  if (!rows.length) element($('list'),'p','没有匹配记录。');
+  $('page').textContent=(page+1)+' / '+Math.max(1,Math.ceil(rows.length/40))+' 页 · '+rows.length+' 条';
+  $('prev').disabled=page===0;
+  $('next').disabled=(page+1)*40>=rows.length;
+}
+for (const id of ['mode','search','pending','historical']) $(id).oninput=()=>{page=0;draw();};
+$('prev').onclick=()=>{page--;draw();}; $('next').onclick=()=>{page++;draw();};
+draw();
+</script></html>

@@ -1,0 +1,5 @@
+{"line":1,"name":"装饰画","id":"C847","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C847","parent_id":"C780","name":"装饰画","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"装饰镜","id":"C848","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C848","parent_id":"C780","name":"装饰镜","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"装饰挂盘","id":"C849","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C849","parent_id":"C780","name":"装饰挂盘","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"墙面饰牌","id":"C850","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C850","parent_id":"C780","name":"墙面饰牌","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,4 @@
+{"line":1,"name":"电动自行车","id":"C869","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C869","parent_id":"C852","name":"电动自行车","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"电动滑板车","id":"C870","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C870","parent_id":"C852","name":"电动滑板车","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"电动平衡车","id":"C871","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C871","parent_id":"C852","name":"电动平衡车","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":""}

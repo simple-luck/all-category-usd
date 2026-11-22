@@ -1,0 +1,6 @@
+{"line":1,"name":"电视游戏机","id":"C570","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C570","parent_id":"C121","name":"电视游戏机","status":"confirmed","aliases":"家用游戏主机","note":""}}
+{"line":2,"name":"掌上游戏机","id":"C571","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C571","parent_id":"C121","name":"掌上游戏机","status":"confirmed","aliases":"掌机","note":""}}
+{"line":3,"name":"游戏手柄","id":"C572","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C572","parent_id":"C121","name":"游戏手柄","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"游戏方向盘","id":"C573","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C573","parent_id":"C121","name":"游戏方向盘","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"虚拟现实头显","id":"C574","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C574","parent_id":"C121","name":"虚拟现实头显","status":"confirmed","aliases":"VR头显","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

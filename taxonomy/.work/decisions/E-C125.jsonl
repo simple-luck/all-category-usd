@@ -1,0 +1,7 @@
+{"line":1,"name":"洗衣篮","id":"C594","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C594","parent_id":"C125","name":"洗衣篮","status":"confirmed","aliases":"脏衣篮","note":""}}
+{"line":2,"name":"搓衣板","id":"C595","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C595","parent_id":"C125","name":"搓衣板","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"衣架","id":"C596","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C596","parent_id":"C125","name":"衣架","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"晾衣架","id":"C597","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C597","parent_id":"C125","name":"晾衣架","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"晾衣夹","id":"C598","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C598","parent_id":"C125","name":"晾衣夹","status":"confirmed","aliases":"晒衣夹","note":""}}
+{"line":6,"name":"熨衣板","id":"C599","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C599","parent_id":"C125","name":"熨衣板","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

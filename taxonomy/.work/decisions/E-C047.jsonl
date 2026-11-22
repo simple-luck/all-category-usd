@@ -1,0 +1,13 @@
+{"line":1,"name":"猪肉","id":"C080","decision":"新增","reason":"猪来源的常见肉类食材，部位和切割形式在本轮归并。","node":{"id":"C080","parent_id":"C047","name":"猪肉","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"牛肉","id":"C081","decision":"新增","reason":"牛来源的常见肉类食材，牛排等切割形式在本轮归并。","node":{"id":"C081","parent_id":"C047","name":"牛肉","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"羊肉","id":"C082","decision":"新增","reason":"羊来源的常见肉类食材，品种与部位在本轮归并。","node":{"id":"C082","parent_id":"C047","name":"羊肉","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"鸡肉","id":"C083","decision":"新增","reason":"鸡来源的肉食材，整禽与分割部位在本轮归并。","node":{"id":"C083","parent_id":"C047","name":"鸡肉","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"鸭肉","id":"C084","decision":"新增","reason":"鸭来源的常见肉类食材，补充家庭与商店场景。","node":{"id":"C084","parent_id":"C047","name":"鸭肉","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"火鸡肉","id":"C085","decision":"新增","reason":"火鸡来源的常见肉类食材。","node":{"id":"C085","parent_id":"C047","name":"火鸡肉","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"鱼肉","id":"C086","decision":"新增","reason":"以鱼为来源的食材，涵盖可独立识别的食用整鱼及鱼肉。","node":{"id":"C086","parent_id":"C047","name":"鱼肉","status":"confirmed","aliases":"","note":"含作为食材的整条鱼和鱼肉切块。"}}
+{"line":8,"name":"虾肉","id":"C087","decision":"新增","reason":"以虾为来源的食材，含带壳食用虾和去壳虾。","node":{"id":"C087","parent_id":"C047","name":"虾肉","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"蟹肉","id":"C088","decision":"新增","reason":"以蟹为来源的食材，含带壳食用蟹和剥取蟹肉。","node":{"id":"C088","parent_id":"C047","name":"蟹肉","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"贝肉","id":"C089","decision":"新增","reason":"以常见食用双壳贝类为来源的食材，含蛤蜊、牡蛎、扇贝等带壳或去壳形态。","node":{"id":"C089","parent_id":"C047","name":"贝肉","status":"confirmed","aliases":"","note":"含作为食材的双壳贝类带壳或去壳形态。"}}
+{"line":11,"name":"鱿鱼肉","id":"C090","decision":"新增","reason":"以鱿鱼为来源的食材，和贝肉、鱼肉区分。","node":{"id":"C090","parent_id":"C047","name":"鱿鱼肉","status":"confirmed","aliases":"","note":""}}
+{"line":12,"name":"章鱼肉","id":"C091","decision":"新增","reason":"以章鱼为来源的食材，和鱿鱼肉区分。","node":{"id":"C091","parent_id":"C047","name":"章鱼肉","status":"confirmed","aliases":"","note":""}}
+{"line":13,"decision":"完成","remaining":[],"review":""}

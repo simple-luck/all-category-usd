@@ -1,0 +1,6 @@
+{"line":1,"name":"钓竿","id":"C700","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C700","parent_id":"C143","name":"钓竿","status":"confirmed","aliases":"鱼竿","note":""}}
+{"line":2,"name":"渔线轮","id":"C701","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C701","parent_id":"C143","name":"渔线轮","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"钓鱼浮标","id":"C702","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C702","parent_id":"C143","name":"钓鱼浮标","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"钓鱼箱","id":"C703","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C703","parent_id":"C143","name":"钓鱼箱","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"鱼护筒","id":"C704","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C704","parent_id":"C143","name":"鱼护筒","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}
