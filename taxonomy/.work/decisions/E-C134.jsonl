@@ -1,4 +1,0 @@
-{"line":1,"name":"积木","id":"C642","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C642","parent_id":"C134","name":"积木","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"拼装模型","id":"C643","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C643","parent_id":"C134","name":"拼装模型","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"磁力拼搭片","id":"C644","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C644","parent_id":"C134","name":"磁力拼搭片","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

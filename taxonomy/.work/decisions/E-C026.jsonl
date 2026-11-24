@@ -1,6 +1,0 @@
-{"line":1,"name":"直尺","id":"C174","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C174","parent_id":"C026","name":"直尺","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"三角尺","id":"C175","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C175","parent_id":"C026","name":"三角尺","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"量角器","id":"C176","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C176","parent_id":"C026","name":"量角器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"圆规","id":"C177","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C177","parent_id":"C026","name":"圆规","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"比例尺","id":"C178","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C178","parent_id":"C026","name":"比例尺","status":"confirmed","aliases":"","note":""}}
-{"line":6,"decision":"完成","remaining":[],"review":""}

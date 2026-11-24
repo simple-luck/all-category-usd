@@ -1,7 +1,0 @@
-{"action":"add","parent_id":"C854","name":"零售货架","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
-{"action":"add","parent_id":"C854","name":"商品展示柜","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
-{"action":"add","parent_id":"C854","name":"旋转商品展示架","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
-{"action":"add","parent_id":"C854","name":"人体陈列模特","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
-{"action":"add","parent_id":"C854","name":"商品促销堆头台","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
-{"action":"add","parent_id":"C854","name":"服装展示架","aliases":[],"expand":false,"reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。"}
-{"action":"done","parent_id":"C854","remaining":[]}

@@ -1,9 +1,0 @@
-{"action":"add","parent_id":"C002","name":"宠物喂食饮水用具","aliases":[],"expand":true,"reason":"按喂食和饮水功能展开，可分宠物食盆、宠物饮水机、宠物自动喂食器。"}
-{"action":"add","parent_id":"C002","name":"宠物玩具","aliases":[],"expand":true,"reason":"按玩耍方式展开，例如猫抓板、逗猫棒、宠物玩具球、宠物跑轮。柔性布偶留在范围外，猫抓板只归在本类。"}
-{"action":"add","parent_id":"C002","name":"宠物居住用具","aliases":[],"expand":true,"reason":"按日常栖居功能展开，例如宠物笼、鸟笼、狗屋、鱼缸。软垫和布窝留在范围外，专门供运输的用具归入宠物携行用具。"}
-{"action":"add","parent_id":"C002","name":"宠物携行用具","aliases":[],"expand":true,"reason":"按宠物随行的操作方式展开，例如宠物航空箱、宠物推车。软体背包及牵引绳等柔性用品留在范围外。"}
-{"action":"add","parent_id":"C002","name":"宠物清洁用具","aliases":[],"expand":true,"reason":"按环境清洁和排泄管理功能展开，例如猫砂盆、猫砂铲、犬用拾便器。"}
-{"action":"add","parent_id":"C002","name":"宠物梳理用具","aliases":[],"expand":true,"reason":"按作用于宠物身体的梳理功能展开，例如宠物梳、宠物指甲剪、宠物电推剪。"}
-{"action":"add","parent_id":"C002","name":"水族维生设备","aliases":[],"expand":true,"reason":"按维持鱼缸水体的独立设备展开，例如水族过滤器、水族加热器、水族增氧泵。鱼缸归宠物居住用具。"}
-{"action":"review","parent_id":"C002","name":"宠物食品","reason":"主站有宠物主粮和零食入口。粒状主粮与无固定形态的湿粮单体模型价值有限，固定形态的宠物饼干有独立形态。需裁定食品例外是否包含后者，并避免与人用食品重名。https://www.walmart.com/cp/pet-supplies/5440"}
-{"action":"done","parent_id":"C002","remaining":["固定形态宠物食品的范围待主控裁定。"]}

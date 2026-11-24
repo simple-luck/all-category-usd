@@ -1,4 +1,0 @@
-{"line":1,"name":"婴儿推车","id":"C814","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C814","parent_id":"C774","name":"婴儿推车","status":"confirmed","aliases":"婴儿车","note":""}}
-{"line":2,"name":"儿童汽车安全座椅","id":"C815","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C815","parent_id":"C774","name":"儿童汽车安全座椅","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"婴儿提篮","id":"C816","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C816","parent_id":"C774","name":"婴儿提篮","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

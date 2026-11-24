@@ -1,8 +1,0 @@
-{"line":1,"name":"敞口饮水杯","id":"C460","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C460","parent_id":"C105","name":"敞口饮水杯","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"酒杯","id":"C461","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C461","parent_id":"C105","name":"酒杯","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"吸管杯","id":"C462","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C462","parent_id":"C105","name":"吸管杯","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"旅行水壶","id":"C463","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C463","parent_id":"C105","name":"旅行水壶","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"保温水瓶","id":"C464","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C464","parent_id":"C105","name":"保温水瓶","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"分酒器","id":"C465","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C465","parent_id":"C105","name":"分酒器","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"冷水壶","id":"C466","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C466","parent_id":"C105","name":"冷水壶","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

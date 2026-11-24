@@ -1,7 +1,0 @@
-{"line":1,"name":"收银机","id":"C880","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C880","parent_id":"C855","name":"收银机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"自助结账机","id":"C881","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C881","parent_id":"C855","name":"自助结账机","status":"confirmed","aliases":"自助收银机","note":""}}
-{"line":3,"name":"条码扫描器","id":"C882","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C882","parent_id":"C855","name":"条码扫描器","status":"confirmed","aliases":"扫码枪","note":""}}
-{"line":4,"name":"支付终端","id":"C883","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C883","parent_id":"C855","name":"支付终端","status":"confirmed","aliases":"POS机","note":""}}
-{"line":5,"name":"验钞机","id":"C884","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C884","parent_id":"C855","name":"验钞机","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"商用电子计价秤","id":"C885","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C885","parent_id":"C855","name":"商用电子计价秤","status":"confirmed","aliases":"","note":""}}
-{"line":7,"decision":"完成","remaining":[],"review":""}

@@ -1,4 +1,0 @@
-{"line":1,"name":"纸质书","id":"C993","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C993","parent_id":"C948","name":"纸质书","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"杂志","id":"C994","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C994","parent_id":"C948","name":"杂志","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"报纸","id":"C995","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C995","parent_id":"C948","name":"报纸","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

@@ -1,8 +1,0 @@
-{"line":1,"name":"猫抓板","id":"C073","decision":"新增","reason":"提供固定抓挠面。","node":{"id":"C073","parent_id":"C038","name":"猫抓板","status":"confirmed","aliases":"猫挠板","note":""}}
-{"line":2,"name":"逗猫棒","id":"C074","decision":"新增","reason":"握持刚性长杆引导追扑。","node":{"id":"C074","parent_id":"C038","name":"逗猫棒","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"宠物玩具球","id":"C075","decision":"新增","reason":"以滚动或抛接供宠物追逐，限形态稳定的主体。","node":{"id":"C075","parent_id":"C038","name":"宠物玩具球","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"宠物飞盘","id":"C076","decision":"新增","reason":"以飞行投接供宠物追逐，限形态稳定的主体。","node":{"id":"C076","parent_id":"C038","name":"宠物飞盘","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"宠物咬嚼玩具","id":"C077","decision":"新增","reason":"以咬嚼为主要用途，限形态稳定的不可食用玩具。","node":{"id":"C077","parent_id":"C038","name":"宠物咬嚼玩具","status":"confirmed","aliases":"","note":"以咬嚼为主要用途的形态稳定、不可食用玩具。"}}
-{"line":6,"name":"宠物漏食玩具","id":"C078","decision":"新增","reason":"由宠物拨动、推滚或翻找以取得食物，以玩耍为主。","node":{"id":"C078","parent_id":"C038","name":"宠物漏食玩具","status":"confirmed","aliases":"","note":"以拨动或推滚取食的玩耍动作为主，与定时喂食设备区分。"}}
-{"line":7,"name":"宠物跑轮","id":"C079","decision":"新增","reason":"宠物在轮面踏跑并带动轮体旋转。","node":{"id":"C079","parent_id":"C038","name":"宠物跑轮","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

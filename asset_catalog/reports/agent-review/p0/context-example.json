@@ -1,0 +1,320 @@
+{
+  "subject_type": "spec",
+  "subject_id": "ruler_triangular_scale@1",
+  "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+  "retrieved_at": "2026-11-23T12:27:52.074Z",
+  "category": {
+    "id": "C178",
+    "name": "比例尺",
+    "parent_id": "C026",
+    "kind": "unclassified",
+    "status": "needs_review",
+    "definition_in": null,
+    "definition_out": null,
+    "delivery_category": null,
+    "synonyms": "[]",
+    "legacy_kind": "leaf",
+    "legacy_qcode": "Q1257896",
+    "legacy_match": "{\"id\":\"Q1257896\",\"label\":\"scale ruler\",\"relation\":\"exact\",\"url\":\"https://www.wikidata.org/wiki/Q1257896\"}",
+    "original": "{\"id\":\"C178\",\"name\":\"比例尺\",\"parent_id\":\"C026\",\"aliases\":[],\"kind\":\"leaf\",\"qcode\":\"Q1257896\",\"wikidata_match\":{\"id\":\"Q1257896\",\"label\":\"scale ruler\",\"relation\":\"exact\",\"url\":\"https://www.wikidata.org/wiki/Q1257896\"}}",
+    "ordinal": 55,
+    "normalized_name": "比例尺",
+    "source": "db:category:C178"
+  },
+  "asset": {
+    "id": "ruler_triangular_scale",
+    "title": "三棱六面比例尺",
+    "legacy_leaf_id": "C178",
+    "primary_category_id": null,
+    "legacy_qcode": "Q104555",
+    "original": "{\"asset_id\":\"ruler_triangular_scale\",\"title\":\"三棱六面比例尺\",\"stage\":\"spec\",\"leaf_id\":\"C178\",\"spec_qcode\":\"Q104555\",\"asset_type\":\"prop\",\"category\":\"stationery\",\"source_archive\":\"asset_specs_119.zip\",\"source_path\":\"asset_library/specs/Q104555/ruler_triangular_scale.md\",\"markdown\":\"---\\nasset_name: ruler_triangular_scale\\nasset_type: prop\\ncategory: stationery\\nqcode: Q104555\\n---\\n\\n# 三棱六面比例尺\\n\\n绘图用白色硬塑三棱长尺，横截面是三向伸出的对称棱面，每个长面边缘带相对排列的比例刻线，中部纵槽以红、蓝、绿细条区分面。闭合一体长320 mm、端面外接圆直径24 mm为建模设定，三条纵棱均连续直线。\\n\\n## 交互\\n\\n- 夹住一条纵槽两侧提起尺，绕长轴转动整尺以选择所需刻线面，再把选定底面或两条棱平放纸上，用手压住中段。\\n\\n- 选面后沿纸面平移以对齐端点，松手时由当前朝下的棱面承托；颜色条嵌在尺体，不是可旋套筒或滑动标尺。\\n\\n## 关键约束\\n\\n- 原厂561 98明确三角尺体、每尺6种比例和着色识别槽。选择目录编号1的1:20、1:25、1:50、1:75、1:100、1:125六种比例，刻线固定。\\n\\n- 单刚体，无活动机构；320 mm与24 mm为设计值，工作刻度长度300 mm亦为本资产选择。三棱面要留可夹中槽，细棱不作锐利刀口。\\n\\n## 参考依据\\n\\n[已核对的实物原始资料](https://e.staedtlercdn.com/fileadmin/staedtler.com/uk/Content/Staedtler-Product-Catalogue-2020-UK.1648455139.pdf)。定位：原厂英国2020目录PDF第147页下半Mars triangular scale rule 561 98，编号1比例表。几何估值在对应句中标注。\\n\",\"mapping_note\":\"原规格 qcode 与两款直尺相同，当前树将比例尺单列，按具体款式归入比例尺。\"}",
+    "ordinal": 102,
+    "stage": "spec",
+    "status": "pending",
+    "scope": "pending",
+    "traits": null,
+    "subtype": null,
+    "tags": "[]",
+    "batch": "legacy",
+    "identity": null,
+    "features": null,
+    "differentiator": null,
+    "canonical_id": null
+  },
+  "path": [
+    {
+      "id": "C001",
+      "name": "文具",
+      "kind": "group",
+      "parent_id": null,
+      "legacy_qcode": null
+    },
+    {
+      "id": "C026",
+      "name": "绘图测量文具",
+      "kind": "group",
+      "parent_id": "C001",
+      "legacy_qcode": null
+    },
+    {
+      "id": "C178",
+      "name": "比例尺",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": "Q1257896"
+    }
+  ],
+  "children": [],
+  "siblings": [
+    {
+      "id": "C174",
+      "name": "直尺",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": "Q104555"
+    },
+    {
+      "id": "C175",
+      "name": "三角尺",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": "Q952519"
+    },
+    {
+      "id": "C176",
+      "name": "量角器",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": "Q204984"
+    },
+    {
+      "id": "C177",
+      "name": "圆规",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": "Q103896"
+    },
+    {
+      "id": "C1034",
+      "name": "绘图板",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": null
+    },
+    {
+      "id": "C1035",
+      "name": "制图丁字尺",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": null
+    },
+    {
+      "id": "C1182",
+      "name": "曲线板",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": "Q120470"
+    },
+    {
+      "id": "C1183",
+      "name": "绘图模板尺",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": null
+    },
+    {
+      "id": "C1184",
+      "name": "平行尺",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": null
+    },
+    {
+      "id": "C1883",
+      "name": "缩放绘图仪",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": null
+    },
+    {
+      "id": "C1884",
+      "name": "滚轮测图仪",
+      "kind": "unclassified",
+      "parent_id": "C026",
+      "legacy_qcode": null
+    }
+  ],
+  "aliases": [],
+  "q_mappings": [
+    {
+      "id": 54,
+      "category_id": "C178",
+      "asset_id": null,
+      "qcode": "Q1257896",
+      "origin": "legacy_node",
+      "relation": "unknown",
+      "evidence_url": null,
+      "evidence_label": null,
+      "evidence_description": null,
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 55,
+      "category_id": "C178",
+      "asset_id": null,
+      "qcode": "Q1257896",
+      "origin": "legacy_reference",
+      "relation": "exact",
+      "evidence_url": "https://www.wikidata.org/wiki/Q1257896",
+      "evidence_label": "scale ruler",
+      "evidence_description": null,
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1486,
+      "category_id": "C178",
+      "asset_id": "ruler_triangular_scale",
+      "qcode": "Q104555",
+      "origin": "legacy_spec",
+      "relation": "unknown",
+      "evidence_url": null,
+      "evidence_label": null,
+      "evidence_description": null,
+      "verification": "unchecked",
+      "review_id": null
+    }
+  ],
+  "approvals": [],
+  "related_assets": [
+    {
+      "id": "ruler_triangular_scale",
+      "title": "三棱六面比例尺",
+      "legacy_leaf_id": "C178",
+      "primary_category_id": null,
+      "legacy_qcode": "Q104555",
+      "ordinal": 102,
+      "stage": "spec",
+      "status": "pending",
+      "scope": "pending",
+      "traits": null,
+      "subtype": null,
+      "tags": "[]",
+      "batch": "legacy",
+      "identity": null,
+      "features": null,
+      "differentiator": null,
+      "canonical_id": null
+    }
+  ],
+  "specs": [
+    {
+      "asset_id": "ruler_triangular_scale",
+      "version": 1,
+      "sha256": "1f097d2de86e2d73f44c889a64a91242487effcaddf80c9a2cf0669d692f8cc6",
+      "raw_qcode": "Q104555",
+      "source_archive": "asset_specs_119.zip",
+      "source_path": "asset_library/specs/Q104555/ruler_triangular_scale.md",
+      "markdown": "---\nasset_name: ruler_triangular_scale\nasset_type: prop\ncategory: stationery\nqcode: Q104555\n---\n\n# 三棱六面比例尺\n\n绘图用白色硬塑三棱长尺，横截面是三向伸出的对称棱面，每个长面边缘带相对排列的比例刻线，中部纵槽以红、蓝、绿细条区分面。闭合一体长320 mm、端面外接圆直径24 mm为建模设定，三条纵棱均连续直线。\n\n## 交互\n\n- 夹住一条纵槽两侧提起尺，绕长轴转动整尺以选择所需刻线面，再把选定底面或两条棱平放纸上，用手压住中段。\n\n- 选面后沿纸面平移以对齐端点，松手时由当前朝下的棱面承托；颜色条嵌在尺体，不是可旋套筒或滑动标尺。\n\n## 关键约束\n\n- 原厂561 98明确三角尺体、每尺6种比例和着色识别槽。选择目录编号1的1:20、1:25、1:50、1:75、1:100、1:125六种比例，刻线固定。\n\n- 单刚体，无活动机构；320 mm与24 mm为设计值，工作刻度长度300 mm亦为本资产选择。三棱面要留可夹中槽，细棱不作锐利刀口。\n\n## 参考依据\n\n[已核对的实物原始资料](https://e.staedtlercdn.com/fileadmin/staedtler.com/uk/Content/Staedtler-Product-Catalogue-2020-UK.1648455139.pdf)。定位：原厂英国2020目录PDF第147页下半Mars triangular scale rule 561 98，编号1比例表。几何估值在对应句中标注。\n"
+    }
+  ],
+  "evidence": [
+    {
+      "id": 104,
+      "asset_id": "ruler_triangular_scale",
+      "url": "https://e.staedtlercdn.com/fileadmin/staedtler.com/uk/Content/Staedtler-Product-Catalogue-2020-UK.1648455139.pdf",
+      "model": null,
+      "locator": "asset_library/specs/Q104555/ruler_triangular_scale.md",
+      "verified": 0
+    }
+  ],
+  "overlaps": [
+    {
+      "left_id": "pencil_carpenter_flat",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "8505a63457ef7b2e0009a2b030ebdbf96028a921a3328e0f240b4d5a7bd6ba9a",
+      "status": "pending"
+    },
+    {
+      "left_id": "pencil_eraser_tip",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "4fa0d40a73f5f3fa69954bb60836849d8918f6b8d5202c9489f48443c575df35",
+      "status": "pending"
+    },
+    {
+      "left_id": "pencil_hexagonal",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "3da4aa354bae71d5c14a9508b18d89d47e0fa70ebab0a6cfadc5b527b0ac7a83",
+      "status": "pending"
+    },
+    {
+      "left_id": "pencil_jumbo_triangle",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "be83c2733f556565e6c18d3c585bad9d00679575fae69b0921b3223560e11084",
+      "status": "pending"
+    },
+    {
+      "left_id": "protractor_semicircle",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "7e71881b9e51bde343434125c5e3b3403537fc78b9a4b65ffc5e2b84a5333676",
+      "status": "pending"
+    },
+    {
+      "left_id": "ruler_aluminium_grip",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "dfac92a929fd374e30e786b3a99179dcc2a5fc1f0fceadc356792c82830d5129",
+      "status": "pending"
+    },
+    {
+      "left_id": "ruler_clear_flat",
+      "right_id": "ruler_triangular_scale",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "13eeb0587efc394df88ca816fa36c44304d132f52bfffbb90440ef446051279a",
+      "status": "pending"
+    },
+    {
+      "left_id": "ruler_triangular_scale",
+      "right_id": "sharpener_double_metal",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "43ddd468fc7fade66888a6c8d38969beaac43487529b3bc1ab49f9acf2c8ffcc",
+      "status": "pending"
+    },
+    {
+      "left_id": "ruler_triangular_scale",
+      "right_id": "sharpener_single_metal",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "1d39d1b61f1045a05ae90f228123ff26a6d7ea290553ff794e54f5b47a500639",
+      "status": "pending"
+    },
+    {
+      "left_id": "ruler_triangular_scale",
+      "right_id": "sharpener_twist_tub",
+      "reasons": "共用来源路径",
+      "hard": false,
+      "pair_sha256": "45bc07f301162a93be34a5027b9cf54fdfb519727aaa0924870123a458563a6e",
+      "status": "pending"
+    }
+  ],
+  "affected_category_ids": [
+    "C178"
+  ],
+  "affected_asset_ids": [
+    "ruler_triangular_scale"
+  ]
+}

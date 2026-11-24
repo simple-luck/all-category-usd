@@ -1,3 +1,0 @@
-{"line":1,"name":"投影幕装置","id":"C1037","decision":"新增","reason":"会议演示复查，投影设备、会议桌、白板已有归属。投影幕涉及柔性主体，仅纳入独立形态稳定的整机。","node":{"id":"C1037","parent_id":"C858","name":"投影幕装置","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"演讲台","id":"C1038","decision":"新增","reason":"会议演示复查，投影设备、会议桌、白板已有归属。投影幕涉及柔性主体，仅纳入独立形态稳定的整机。","node":{"id":"C1038","parent_id":"C858","name":"演讲台","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":"会议演示复查，投影设备、会议桌、白板已有归属。投影幕涉及柔性主体，仅纳入独立形态稳定的整机。"}

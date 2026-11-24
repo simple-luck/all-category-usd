@@ -1,5 +1,0 @@
-{"line":1,"name":"鸡蛋","id":"C273","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C273","parent_id":"C048","name":"鸡蛋","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"鸭蛋","id":"C274","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C274","parent_id":"C048","name":"鸭蛋","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"鹅蛋","id":"C275","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C275","parent_id":"C048","name":"鹅蛋","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"鹌鹑蛋","id":"C276","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C276","parent_id":"C048","name":"鹌鹑蛋","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

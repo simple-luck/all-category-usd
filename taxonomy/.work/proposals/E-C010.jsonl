@@ -1,8 +1,0 @@
-{"action":"add","parent_id":"C010","name":"拼搭玩具","aliases":[],"expand":true,"reason":"以自由拼接构造为主要玩法，可拆积木、磁力片、机械拼装玩具等。","note":"以按给定图案或顺序解题的益智物件归操作益智玩具。"}
-{"action":"add","parent_id":"C010","name":"玩具载具","aliases":[],"expand":true,"reason":"以模拟交通载具或操控其运动为主要玩法，可拆玩具汽车、玩具火车、玩具船和玩具飞机。","note":"玩家本人骑乘或以滑行锻炼为主要用途的用品另按实际功能归类。"}
-{"action":"add","parent_id":"C010","name":"角色模型玩具","aliases":[],"expand":true,"reason":"将娃娃、动物玩具模型、关节人偶等可独立把玩的玩具归为一类。","note":"限形态稳定的玩具。以静态陈列为主要用途的装饰摆件随家居装饰。"}
-{"action":"add","parent_id":"C010","name":"桌面游戏用品","aliases":[],"expand":true,"reason":"依棋盘、牌组或桌上匹配规则进行游戏，可拆棋盘游戏、扑克牌、麻将等。","note":"以完整可玩的用具归类，附属筹码或规则纸张随游戏归属。"}
-{"action":"add","parent_id":"C010","name":"操作益智玩具","aliases":[],"expand":true,"reason":"将以转动、调序、解锁等操作达成预设目标的益智用品归入，可拆拼图、魔方、九连环等。","note":"以开放式组装构造为主要玩法的玩具归拼搭玩具。"}
-{"action":"add","parent_id":"C010","name":"户外活动玩具","aliases":[],"expand":true,"reason":"面向一般家庭户外娱乐活动，可拆风筝、泡泡机、沙滩玩具等。","note":"运动规则或锻炼为产品主用途的归运动与户外用品，公共游乐装置归公共设施。"}
-{"action":"review","parent_id":"C010","name":"构造与益智玩具","reason":"构造与直接子类拼搭玩具重叠。参考目录的拼搭和 Games & Puzzles 分组，建议明确使用操作益智玩具作为节点名。https://www.walmart.com/browse/toys/4171/"}
-{"action":"done","parent_id":"C010","remaining":[]}

@@ -1,0 +1,320 @@
+{
+  "version": "draft-20261123-p1.1",
+  "status": "draft_pending_human_approval",
+  "phase": "P1",
+  "auto_apply": false,
+  "auto_pass": false,
+  "rules": [
+    {
+      "id": "TAX-01",
+      "task_type": "CATEGORY_SEMANTICS",
+      "applies_when": "判断节点是目录、现实物品类型还是款式属性",
+      "positive_examples": [
+        "????????????????????????????????"
+      ],
+      "negative_examples": [
+        "只因目标 Wikidata 粒度不同或 Q 相同就合并节点；把某个具体产品型号设成类型。"
+      ],
+      "evidence_requirements": [
+        "完整路径与相邻节点、物品用途、可复现的外形或机构、至少一项真实实物依据；涉历史映射时列受影响 ID。"
+      ],
+      "allowed_conclusions": [
+        "keep",
+        "move",
+        "promote_to_object_type",
+        "downgrade_to_variant",
+        "merge",
+        "exclude",
+        "pending"
+      ],
+      "uncertainty": "??????????????????????????????????????????",
+      "auto_pass": false,
+      "source": "需求二.6、四；项目已确认的笔目录粒度与原 ID 可追溯要求",
+      "issue_refs": [
+        "类别缺少定义",
+        "类别与款式分界不一致",
+        "类名与实际范围不一致"
+      ]
+    },
+    {
+      "id": "TAX-02",
+      "task_type": "CATEGORY_SEMANTICS",
+      "applies_when": "审核重叠、别名、主归属和跨场景引用",
+      "positive_examples": [
+        "同一物品有一个主归属，场景可作标签或导航索引；同功能同机构的普通宠物食盆按已裁决映射归碗。"
+      ],
+      "negative_examples": [
+        "同一实物因用于宠物、办公或家庭而重复建类；把折叠、平开登记为房门同义词。"
+      ],
+      "evidence_requirements": [
+        "并列节点、相关跨组节点、原始别名、主分类及已批准映射、至少一个能区分的正例和反例。"
+      ],
+      "allowed_conclusions": [
+        "keep",
+        "move",
+        "downgrade_to_variant",
+        "merge",
+        "pending"
+      ],
+      "uncertainty": "同一组里既有通用款又有专用机构时按产品边界复查，不自动消除专用类别。",
+      "auto_pass": false,
+      "source": "需求二.6、四、六；已确认的椅凳、搅拌机、普通宠物碗整理方案",
+      "issue_refs": [
+        "通用与专用类重叠",
+        "别名混入子类型",
+        "分类维度交叉",
+        "覆盖缺少检查基准"
+      ]
+    },
+    {
+      "id": "SCOPE-01",
+      "task_type": "SCOPE_BOUNDARY",
+      "applies_when": "审核日常使用、刚体主体和仿真范围",
+      "positive_examples": [
+        "家庭厨房设备、主体硬质且只有少量固定软垫的物品。"
+      ],
+      "negative_examples": [
+        "以织物、绳网或柔性材料为主体的物品；大型工业机和专业生产线；把布料、流体或变形写成已实现机械交互。"
+      ],
+      "evidence_requirements": [
+        "产品用途和使用场景、物体主要材料、关键交互由何种结构承担；核对物体版本。"
+      ],
+      "allowed_conclusions": [
+        "in_scope",
+        "out_of_scope",
+        "pending"
+      ],
+      "uncertainty": "柔性附件承担主要功能、设备同时面向家庭与专业场景或资料未说明主体材料时交人工。",
+      "auto_pass": false,
+      "source": "需求二.1–3、五；实施规范与项目刚体约束",
+      "issue_refs": [
+        "柔性主体",
+        "日常与专业设备",
+        "真实功能与仿真范围"
+      ]
+    },
+    {
+      "id": "SCOPE-02",
+      "task_type": "SCOPE_BOUNDARY",
+      "applies_when": "审核可拆组件、套装与独立计数",
+      "positive_examples": [
+        "笔盖可拆且独立运动，随笔整件描述；套装成员可按自身独立用途审查并按真实实体去重。"
+      ],
+      "negative_examples": [
+        "同一笔盖、柜门或可换刀组因可拆就新增计数；套装的相同已有成员重复计数。"
+      ],
+      "evidence_requirements": [
+        "父资产与组件控制机制、是否有独立日常用途、商品边界和现有库存引用。"
+      ],
+      "allowed_conclusions": {
+        "project_scope": [
+          "in_scope",
+          "out_of_scope",
+          "pending"
+        ],
+        "asset_identity": [
+          "standalone",
+          "component",
+          "set_member",
+          "pending"
+        ],
+        "separately_counted": [
+          "yes",
+          "no",
+          "pending"
+        ],
+        "component_rigid_body": [
+          "yes",
+          "no",
+          "depends_on_spec"
+        ]
+      },
+      "uncertainty": "零件可能同时是独立商品、套件本身带独立功能时单列人工边界。",
+      "auto_pass": false,
+      "source": "需求二.5、六",
+      "issue_refs": [
+        "完整物品与附件",
+        "单件与套装"
+      ],
+      "legacy_mapping": "???????????????????????????????????????"
+    },
+    {
+      "id": "SCOPE-03",
+      "task_type": "SCOPE_BOUNDARY",
+      "applies_when": "审核食品、室内盆栽、包装与内容物",
+      "positive_examples": [
+        "食品实体和室内盆栽按项目例外审查；可用刚体近似表达稳定外形及摆放。"
+      ],
+      "negative_examples": [
+        "把其他活体动植物纳入同一例外；按不同饮品内容重复产生同一空瓶款式。"
+      ],
+      "evidence_requirements": [
+        "用途、资产指向的是内容物、外壳还是组合、可建模形态、与已有容器和装填状态的差别。"
+      ],
+      "allowed_conclusions": [
+        "in_scope",
+        "out_of_scope",
+        "pending"
+      ],
+      "uncertainty": "液体本体、软包装和内容物相互依赖时由负责人划定交付边界。",
+      "auto_pass": false,
+      "source": "需求二.2、二.4、四、六",
+      "issue_refs": [
+        "食品与包装",
+        "真实功能与仿真范围"
+      ]
+    },
+    {
+      "id": "Q-01",
+      "task_type": "QCODE_VALIDITY",
+      "applies_when": "验证一个候选 Q 是真实实体以及对目标物体的语义覆盖",
+      "positive_examples": [
+        "用 Wikidata 结构化实体响应或有来源的原始缓存，记录语言、标签、描述、P31/P279、跳转与取得时间。"
+      ],
+      "negative_examples": [
+        "把公共饮水台的实体当家庭宠物饮水器的完全匹配；凭记忆或网页搜索摘要给编号盖章。"
+      ],
+      "evidence_requirements": [
+        "外部原始响应或可复核缓存，来源 URL、时间、实体 ID 和相关声明，另附对象的实际用途与结构。"
+      ],
+      "allowed_conclusions": [
+        "exact",
+        "broader",
+        "narrower",
+        "related",
+        "pending"
+      ],
+      "uncertainty": "离线、限流、实体不存在、标签多义或带编号旧日志缺外部原始证据时待定。批准缓存期限待确认。",
+      "auto_pass": false,
+      "source": "需求五、六、附录；实施规范 Q 核验要求",
+      "issue_refs": [
+        "正式类别 qcode 非空",
+        "只有上位／下位参考",
+        "待核对"
+      ]
+    },
+    {
+      "id": "Q-02",
+      "task_type": "QCODE_VALIDITY",
+      "applies_when": "涉及原稿、旧节点、参考、新候选或批准交付 Q 的比较",
+      "positive_examples": [
+        "保持型号原始 Q、旧分类参考和当前交付审批为可分别复核的字段；明确部门批准的 Q 适用边界。"
+      ],
+      "negative_examples": [
+        "把 C178 旧目录与原稿的不同 Q 视为自动替换理由；自动将父类 Q 继承给所有子类。"
+      ],
+      "evidence_requirements": [
+        "对象、分类路径、原稿哈希、各来源 Q、适用关系、带版本人工审批和受影响款式清单。"
+      ],
+      "allowed_conclusions": [
+        "keep",
+        "needs_changes",
+        "pending"
+      ],
+      "uncertainty": "冲突、语义覆盖范围、逐款例外和已有 Spec 换 Q 必须人工复核。",
+      "auto_pass": false,
+      "source": "需求四、六、附录；项目历史保护和已有 Q 取舍",
+      "issue_refs": [
+        "所属类正式 qcode 为空，但已有规格",
+        "原稿 qcode 与类别匹配参考编号不同"
+      ],
+      "mapping_roles": {
+        "legacy": "????",
+        "reference": "????",
+        "candidate": "???????????",
+        "delivery": "?????????"
+      }
+    },
+    {
+      "id": "IDENT-01",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "applies_when": "审核一对资产是否同物、可复现的不同款或不同类别",
+      "positive_examples": [
+        "同型号不同站点和不同开关状态按同一实体复核；存在能独立建模的机构、形状、尺寸区间或关键交互差异时，可归为不同真实款。"
+      ],
+      "negative_examples": [
+        "只依据标题、共享 Q、相似度分数、品牌、配色或一次共有配件决定重复或新增。"
+      ],
+      "evidence_requirements": [
+        "跨批次和跨类别读取双方来源、型号、外形、尺寸、结构及关键交互；用数据定位相同点和差异点。"
+      ],
+      "allowed_conclusions": [
+        "same",
+        "variant",
+        "different",
+        "uncertain"
+      ],
+      "uncertainty": "候选召回结果不足以合并；非传递相似关系、型号冲突和实物资料不足全部人工处理。",
+      "auto_pass": false,
+      "source": "需求四、六；跨批次去重审核机制",
+      "issue_refs": [
+        "实物与来源记录",
+        "结构化差异说明",
+        "跨类、跨批次去重",
+        "同款归并指向不存在的主资产"
+      ],
+      "definitions": {
+        "same": "????????????????????????",
+        "variant": "???????????????????????????????",
+        "different": "???????????????????",
+        "uncertain": "??????????????"
+      }
+    },
+    {
+      "id": "SPEC-01",
+      "task_type": "SPEC_QA",
+      "applies_when": "审核所指定哈希版本的规格正文、元数据、可建模性和证据",
+      "positive_examples": [
+        "当前正文说明用途、形状、尺寸、材质、部件、操作和关键约束；运动/接触描述与刚体仿真一致，估算可定位。"
+      ],
+      "negative_examples": [
+        "只有标记或标题没有正文；把流体、切削或变形当已实现交互；元数据指向错误类别或无依据的任意尺寸。"
+      ],
+      "evidence_requirements": [
+        "读取当前 Markdown、原始与当前哈希、必填字段、验证结果和可定位内容；如有外部实物或尺寸事实，附依据和取得时间。"
+      ],
+      "allowed_conclusions": [
+        "pass",
+        "needs_changes",
+        "pending"
+      ],
+      "uncertainty": "参考材料按需求可选；存在可验证事实冲突、来源失效、疑似品牌关联或不明确的执行能力时提交人工。",
+      "auto_pass": false,
+      "source": "需求五、附录；现行出版检查",
+      "issue_refs": [
+        "没有正文，但标记 spec＋accepted",
+        "真实功能与仿真范围",
+        "规格版本与当前状态"
+      ]
+    },
+    {
+      "id": "GATE-01",
+      "task_type": "ALL",
+      "applies_when": "从候选判断移交到人工或生产校验",
+      "positive_examples": [
+        "只有同一最新哈希、有效主类别、范围、Q、去重和完整人工审批通过的 canonical 记录才可进入现有发布门槛。"
+      ],
+      "negative_examples": [
+        "用 Agent 共识替代审批；复用旧版本签名；把未关闭阻断项、被拒绝 canonical 或丢失引用视为可交付。"
+      ],
+      "evidence_requirements": [
+        "当前快照与规则版本、各阶段签名、证据 ID、冲突状态、最新哈希、外键和 canonical 引用。"
+      ],
+      "allowed_conclusions": [
+        "human_required",
+        "needs_evidence",
+        "needs_changes",
+        "pending"
+      ],
+      "uncertainty": "缺失、冲突及失效引用视为待处理。在 P1 保持生产数据零应用。",
+      "auto_pass": false,
+      "source": "需求六；实施规范 4、7、9；现行发布门槛",
+      "issue_refs": [
+        "款式指向不存在的类别",
+        "主资产已拒绝，归并的旧记录曾通过",
+        "审核与生产状态分离"
+      ]
+    }
+  ],
+  "base_version": "draft-20261123"
+}

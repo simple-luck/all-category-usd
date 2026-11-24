@@ -1,5 +1,0 @@
-{"line":1,"name":"会议电话机","id":"C893","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C893","parent_id":"C858","name":"会议电话机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"视频会议一体终端","id":"C894","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C894","parent_id":"C858","name":"视频会议一体终端","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"演示翻页器","id":"C895","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C895","parent_id":"C858","name":"演示翻页器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"会议发言单元","id":"C896","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C896","parent_id":"C858","name":"会议发言单元","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

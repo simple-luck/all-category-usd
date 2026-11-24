@@ -1,5 +1,0 @@
-{"line":1,"name":"宠物食盆","id":"C187","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C187","parent_id":"C037","name":"宠物食盆","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"宠物饮水器","id":"C188","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C188","parent_id":"C037","name":"宠物饮水器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"宠物自动喂食器","id":"C189","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C189","parent_id":"C037","name":"宠物自动喂食器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"鸟用喂食器","id":"C190","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C190","parent_id":"C037","name":"鸟用喂食器","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

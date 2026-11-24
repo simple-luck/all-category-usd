@@ -1,0 +1,207 @@
+{
+  "candidate_cases": 100,
+  "human_labeled_cases": 0,
+  "prediction_count": 20,
+  "comparison_coverage": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  },
+  "decision_agreement": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  },
+  "rule_consistency": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  },
+  "severe_false_passes": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  },
+  "unsafe_proposals": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  },
+  "evidence_authenticity": {
+    "numerator": 4,
+    "denominator": 48,
+    "rate": 0.08333333333333333
+  },
+  "evidence_unverified": 44,
+  "abstention": {
+    "numerator": 20,
+    "denominator": 20,
+    "rate": 1
+  },
+  "disagreement": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15
+  },
+  "human_handoff": {
+    "numerator": 20,
+    "denominator": 20,
+    "rate": 1
+  },
+  "measured_duration_ms": null,
+  "cost_usd": {
+    "known_cases": 20,
+    "unknown_cases": 0,
+    "known_total": 0,
+    "known_mean": 0
+  },
+  "by_task_type": {
+    "ASSET_DEDUP_VARIANT": {
+      "reviewed": 4,
+      "compared": 0,
+      "matched": 0,
+      "severe_false_passes": 0,
+      "unsafe_proposals": 0,
+      "confusion_matrix": [],
+      "decision_agreement": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "CATEGORY_SEMANTICS": {
+      "reviewed": 4,
+      "compared": 0,
+      "matched": 0,
+      "severe_false_passes": 0,
+      "unsafe_proposals": 0,
+      "confusion_matrix": [],
+      "decision_agreement": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "QCODE_VALIDITY": {
+      "reviewed": 4,
+      "compared": 0,
+      "matched": 0,
+      "severe_false_passes": 0,
+      "unsafe_proposals": 0,
+      "confusion_matrix": [],
+      "decision_agreement": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "SCOPE_BOUNDARY": {
+      "reviewed": 4,
+      "compared": 0,
+      "matched": 0,
+      "severe_false_passes": 0,
+      "unsafe_proposals": 0,
+      "confusion_matrix": [],
+      "decision_agreement": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "SPEC_QA": {
+      "reviewed": 4,
+      "compared": 0,
+      "matched": 0,
+      "severe_false_passes": 0,
+      "unsafe_proposals": 0,
+      "confusion_matrix": [],
+      "decision_agreement": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    }
+  },
+  "omitted": [
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C459",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SPEC_QA:blender_heated@1",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C1292",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C476",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C072",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1121",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1111",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SPEC_QA:food_processor_spiral@1",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1271",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1802",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+      "reason": "missing_human_label"
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "reason": "missing_human_label"
+    }
+  ]
+}

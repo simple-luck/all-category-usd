@@ -1,9 +1,0 @@
-{"line":1,"name":"宠物喂食饮水用具","id":"C037","decision":"新增","reason":"按喂食和饮水功能展开，可分宠物食盆、宠物饮水机、宠物自动喂食器。","node":{"id":"C037","parent_id":"C002","name":"宠物喂食饮水用具","status":"pending","aliases":"","note":""}}
-{"line":2,"name":"宠物玩具","id":"C038","decision":"新增","reason":"按玩耍方式展开，例如猫抓板、逗猫棒、宠物玩具球、宠物跑轮。柔性布偶留在范围外，猫抓板只归在本类。","node":{"id":"C038","parent_id":"C002","name":"宠物玩具","status":"pending","aliases":"","note":""}}
-{"line":3,"name":"宠物居住用具","id":"C039","decision":"新增","reason":"按日常栖居功能展开，例如宠物笼、鸟笼、狗屋、鱼缸。软垫和布窝留在范围外，专门供运输的用具归入宠物携行用具。","node":{"id":"C039","parent_id":"C002","name":"宠物居住用具","status":"pending","aliases":"","note":""}}
-{"line":4,"name":"宠物携行用具","id":"C040","decision":"新增","reason":"按宠物随行的操作方式展开，例如宠物航空箱、宠物推车。软体背包及牵引绳等柔性用品留在范围外。","node":{"id":"C040","parent_id":"C002","name":"宠物携行用具","status":"pending","aliases":"","note":""}}
-{"line":5,"name":"宠物清洁用具","id":"C041","decision":"新增","reason":"按环境清洁和排泄管理功能展开，例如猫砂盆、猫砂铲、犬用拾便器。","node":{"id":"C041","parent_id":"C002","name":"宠物清洁用具","status":"pending","aliases":"","note":""}}
-{"line":6,"name":"宠物梳理用具","id":"C042","decision":"新增","reason":"按作用于宠物身体的梳理功能展开，例如宠物梳、宠物指甲剪、宠物电推剪。","node":{"id":"C042","parent_id":"C002","name":"宠物梳理用具","status":"pending","aliases":"","note":""}}
-{"line":7,"name":"水族维生设备","id":"C043","decision":"新增","reason":"按维持鱼缸水体的独立设备展开，例如水族过滤器、水族加热器、水族增氧泵。鱼缸归宠物居住用具。","node":{"id":"C043","parent_id":"C002","name":"水族维生设备","status":"pending","aliases":"","note":""}}
-{"line":8,"name":"宠物食品","decision":"范围外","reason":"需求的食品例外本轮按人食对象执行。宠物用具有独立实物路径；宠物主粮和零食不计。"}
-{"line":9,"decision":"完成","remaining":["固定形态宠物食品的范围待主控裁定。"],"review":""}

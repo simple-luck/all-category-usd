@@ -1,3 +1,0 @@
-{"line":1,"name":"点钞机","id":"C1041","decision":"新增","reason":"店铺现金清点复查。纯验钞与自动计数区分。","node":{"id":"C1041","parent_id":"C855","name":"点钞机","status":"confirmed","aliases":"纸币清点机","note":""}}
-{"line":2,"name":"硬币清分机","id":"C1042","decision":"新增","reason":"店铺现金清点复查。纯验钞与自动计数区分。","node":{"id":"C1042","parent_id":"C855","name":"硬币清分机","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":"店铺现金清点复查。纯验钞与自动计数区分。"}

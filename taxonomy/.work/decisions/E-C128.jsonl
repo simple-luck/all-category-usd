@@ -1,5 +1,0 @@
-{"line":1,"name":"硬壳行李箱","id":"C611","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C611","parent_id":"C128","name":"硬壳行李箱","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"手推平板车","id":"C612","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C612","parent_id":"C128","name":"手推平板车","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"手拉搬运车","id":"C613","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C613","parent_id":"C128","name":"手拉搬运车","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"直立搬运手推车","id":"C614","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C614","parent_id":"C128","name":"直立搬运手推车","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

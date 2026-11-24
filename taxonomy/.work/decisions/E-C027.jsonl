@@ -1,4 +1,0 @@
-{"line":1,"name":"橡皮擦","id":"C179","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C179","parent_id":"C027","name":"橡皮擦","status":"confirmed","aliases":"橡皮","note":""}}
-{"line":2,"name":"修正带","id":"C180","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C180","parent_id":"C027","name":"修正带","status":"confirmed","aliases":"涂改带","note":""}}
-{"line":3,"name":"修正液","id":"C181","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C181","parent_id":"C027","name":"修正液","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

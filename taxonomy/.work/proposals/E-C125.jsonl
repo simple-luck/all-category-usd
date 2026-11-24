@@ -1,7 +1,0 @@
-{"action":"add","parent_id":"C125","name":"洗衣篮","aliases":["脏衣篮"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C125","name":"搓衣板","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C125","name":"衣架","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C125","name":"晾衣架","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C125","name":"晾衣夹","aliases":["晒衣夹"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C125","name":"熨衣板","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"done","parent_id":"C125","remaining":[]}

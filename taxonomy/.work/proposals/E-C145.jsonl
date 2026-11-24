@@ -1,6 +1,0 @@
-{"action":"add","parent_id":"C145","name":"轮滑鞋","aliases":["旱冰鞋"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C145","name":"滑板","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C145","name":"冰刀鞋","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C145","name":"滑雪板","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C145","name":"滑雪杖","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"done","parent_id":"C145","remaining":[]}

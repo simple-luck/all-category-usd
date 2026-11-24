@@ -1,4 +1,0 @@
-{"line":1,"name":"文具剪刀","id":"C182","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C182","parent_id":"C028","name":"文具剪刀","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"裁纸机","id":"C183","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C183","parent_id":"C028","name":"裁纸机","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"开信刀","id":"C184","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C184","parent_id":"C028","name":"开信刀","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

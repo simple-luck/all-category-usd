@@ -1,9 +1,0 @@
-{"line":1,"name":"烤盘","id":"C434","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C434","parent_id":"C101","name":"烤盘","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"蛋糕模具","id":"C435","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C435","parent_id":"C101","name":"蛋糕模具","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"饼干切模","id":"C436","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C436","parent_id":"C101","name":"饼干切模","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"面团擀杖","id":"C437","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C437","parent_id":"C101","name":"面团擀杖","status":"confirmed","aliases":"擀面杖","note":""}}
-{"line":5,"name":"量杯","id":"C438","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C438","parent_id":"C101","name":"量杯","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"量勺","id":"C439","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C439","parent_id":"C101","name":"量勺","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"手动打蛋器","id":"C440","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C440","parent_id":"C101","name":"手动打蛋器","status":"confirmed","aliases":"","note":""}}
-{"line":8,"name":"裱花筒","id":"C441","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C441","parent_id":"C101","name":"裱花筒","status":"confirmed","aliases":"","note":""}}
-{"line":9,"decision":"完成","remaining":[],"review":""}

@@ -1,3 +1,0 @@
-{"line":1,"name":"步行导向牌","id":"C1048","decision":"新增","reason":"出行和公共空间的步行导向复查。道路交通标志和步行路径导向的功能区分。","node":{"id":"C1048","parent_id":"C859","name":"步行导向牌","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"交通信号灯","id":"C897","decision":"已覆盖","reason":"出行和公共空间的步行导向复查。道路交通标志和步行路径导向的功能区分。","previous":{"id":"C897","parent_id":"C859","name":"交通信号灯","status":"confirmed","aliases":"红绿灯","note":""},"node":{"id":"C897","parent_id":"C859","name":"交通信号灯","status":"confirmed","aliases":"红绿灯","note":"本节点指机动车交通信号灯；行人信号灯单列。"}}
-{"line":3,"decision":"完成","remaining":[],"review":"出行和公共空间的步行导向复查。道路交通标志和步行路径导向的功能区分。"}

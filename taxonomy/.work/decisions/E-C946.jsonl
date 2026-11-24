@@ -1,4 +1,0 @@
-{"line":1,"name":"钢琴","id":"C983","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C983","parent_id":"C946","name":"钢琴","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"电子键盘","id":"C984","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C984","parent_id":"C946","name":"电子键盘","status":"confirmed","aliases":"电子琴","note":""}}
-{"line":3,"name":"手风琴","id":"C985","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C985","parent_id":"C946","name":"手风琴","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

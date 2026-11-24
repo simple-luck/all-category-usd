@@ -1,3 +1,0 @@
-{"line":1,"name":"购物篮","id":"C886","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C886","parent_id":"C856","name":"购物篮","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"购物车","id":"C887","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C887","parent_id":"C856","name":"购物车","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":""}

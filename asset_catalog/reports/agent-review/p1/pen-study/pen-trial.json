@@ -1,0 +1,478 @@
+{
+  "version": "draft-20261123-p1.2",
+  "status": "pending_human_approval",
+  "checked_on": "2026-11-23",
+  "designs": {
+    "rsvp": [
+      "Pentel RSVP Super RT",
+      "带握套的笔杆与笔夹｜尾部按动收放滚珠笔尖",
+      "https://www.pentel.com/products/pentel-rsvp-super-rt-ballpoint-pen-assorted-ink"
+    ],
+    "cristal": [
+      "BIC Cristal",
+      "透明六棱杆｜固定滚珠尖和可拔帽｜同型号帽色可随墨色变化",
+      "https://mediabic.bic.com/image/upload/v1718724748/BIC_LIVRE_GB_US_Pa_P_a97512712b.pdf"
+    ],
+    "cross": [
+      "Cross Classic Century",
+      "细身杆｜相对旋转收放滚珠笔尖",
+      "https://uk.cross.com/collections/writing-instruments/products/at0082-77"
+    ],
+    "rtx": [
+      "Pentel EnerGel RTX",
+      "有独立握持区的笔杆｜按动收放凝胶滚珠笔尖",
+      "https://www.pentel.com/products/energel-rtx-gel-pen"
+    ],
+    "hitec": [
+      "Pilot Hi-Tec-C Maica",
+      "带挂孔的笔帽｜拔帽露出凝胶滚珠尖｜有多种墨色",
+      "https://www.pilot.co.jp/press_release/2013/01/18/hitec_c.html"
+    ],
+    "style": [
+      "Pentel EnerGel Style",
+      "细长笔杆｜扭转收放凝胶滚珠笔尖",
+      "https://www.pentel.com/products/energel-style-gel-pen-0-7mm-medium-line-assorted-barrels-black-ink-gift-box"
+    ],
+    "sign": [
+      "Pentel Sign Pen",
+      "纤维笔尖｜卡扣笔帽｜用于书写、签字与绘画",
+      "https://www.pentel.com/products/sign-pen"
+    ],
+    "signbrush": [
+      "Pentel Brush Sign Pen",
+      "柔性刷形笔尖｜用于手写字与绘画",
+      "https://www.pentel.com/products/sign-pen%C2%AE-brush-tip-ink-pens"
+    ],
+    "noris": [
+      "STAEDTLER Noris 120",
+      "六棱固定芯铅笔｜削木露出固体石墨芯",
+      "https://www.staedtler.com/intl/en/products/pencils-and-accessories/graphite-pencils/noris-120-graphite-pencil-120-sbk3p2/"
+    ],
+    "mono": [
+      "Tombow MONO graph grip",
+      "带握套的杆与导芯管｜摇动出芯、滑夹锁止、尾部旋出橡皮",
+      "https://tombow.com/en/products/monograph_grip/"
+    ],
+    "brush": [
+      "呉竹 太筆 双珠",
+      "竹杆与较软的羊毛等毛束｜毛束书写｜附保护帽",
+      "https://order.kuretake.co.jp/products/detail/2365"
+    ],
+    "crayon": [
+      "Crayola 24 Crayons",
+      "纸包固体蜡条｜以材料本体着色｜同系列多色",
+      "https://www.crayola.com/products/classpacks-and-bulk/bulk-24-box-classpack-of-24-crayons-523036"
+    ]
+  },
+  "topics": {
+    "C021": {
+      "definition": "文具下的书写、标记与描绘工具入口。下列实物涵盖滚珠送墨、固体芯、毛束和固体蜡材。",
+      "compare": [
+        "C059",
+        "C060",
+        "C061",
+        "C063",
+        "C064",
+        "C070",
+        "C072"
+      ],
+      "designs": [
+        "rsvp",
+        "rtx",
+        "sign",
+        "noris",
+        "brush",
+        "crayon"
+      ]
+    },
+    "C059": {
+      "definition": "以转动的滚珠把墨水转移到纸面的书写工具。日常称谓常用圆珠笔专指传统油性款，技术称谓也可包含凝胶滚珠款。",
+      "compare": [
+        "C060",
+        "C061",
+        "C064"
+      ],
+      "designs": [
+        "rsvp",
+        "cristal",
+        "cross",
+        "rtx",
+        "hitec",
+        "style"
+      ]
+    },
+    "C060": {
+      "definition": "常称中性笔的凝胶墨水滚珠笔。墨水类型与笔尖收放机构是两个可以分别观察的特征。",
+      "compare": [
+        "C059",
+        "C061",
+        "C064"
+      ],
+      "designs": [
+        "rtx",
+        "hitec",
+        "style",
+        "rsvp",
+        "cristal",
+        "cross"
+      ]
+    },
+    "C061": {
+      "definition": "以滚珠供墨的相邻类别，需区分液态墨水、凝胶墨水及实际供墨结构。当前样例不足以对整个走珠笔类别定界。",
+      "compare": [
+        "C059",
+        "C060"
+      ],
+      "designs": [
+        "rsvp",
+        "rtx",
+        "hitec"
+      ]
+    },
+    "C063": {
+      "definition": "石墨芯固定在笔身内，靠削去外层露出固体芯。截面、握持设计、尾部结构均可检查。",
+      "compare": [
+        "C064",
+        "C065",
+        "C072"
+      ],
+      "designs": [
+        "noris",
+        "mono",
+        "crayon"
+      ]
+    },
+    "C064": {
+      "definition": "以机构推进细固体芯的铅笔。对照笔夹、出芯管、锁止和进芯方式。",
+      "compare": [
+        "C063",
+        "C059",
+        "C060"
+      ],
+      "designs": [
+        "mono",
+        "noris",
+        "rtx"
+      ]
+    },
+    "C070": {
+      "definition": "以柔性毛束承墨并接触纸面书写的工具；应分别判断现实身份和刚体交付可行性。",
+      "compare": [
+        "C059",
+        "C068"
+      ],
+      "designs": [
+        "brush",
+        "sign",
+        "signbrush"
+      ]
+    },
+    "C072": {
+      "definition": "用固体蜡材本身在表面着色的工具，常见样式是纸包蜡条。",
+      "compare": [
+        "C063",
+        "C065",
+        "C071"
+      ],
+      "designs": [
+        "crayon",
+        "noris"
+      ]
+    }
+  },
+  "comparisons": [
+    [
+      "rsvp",
+      "rtx",
+      "uncertain",
+      "同为按动收放滚珠尖，暂缺可比较的内部机构与外形尺寸证据。同一类型内先核对全套特征，墨水差别不能独立支持新款。"
+    ],
+    [
+      "cristal",
+      "hitec",
+      "variant",
+      "按滚珠笔共用类型的试验假设，透明六棱体与带挂孔帽的设计有可辨差异。正式类型及精确参数仍待复核。"
+    ],
+    [
+      "cross",
+      "style",
+      "uncertain",
+      "同有旋转收放；当前来源支持共用跨类候选检索，不能证明内部件或外形完全一致。"
+    ],
+    [
+      "rsvp",
+      "cristal",
+      "variant",
+      "同属滚珠供墨，尾按伸缩与固定笔尖加可拆帽产生不同零件和交互。"
+    ],
+    [
+      "hitec",
+      "hitec",
+      "same",
+      "在同型号同笔尖规格前提下，原厂所列墨色差异只作为属性；笔尖尺寸版本另外核对。"
+    ],
+    [
+      "hitec",
+      "sign",
+      "different",
+      "都有拔帽动作，前者以滚珠送墨，后者以纤维尖出墨，笔尖与笔芯结构需分别建模。"
+    ],
+    [
+      "sign",
+      "signbrush",
+      "uncertain",
+      "共享 Sign Pen 商品词，实际笔尖分别为纤维尖和刷形尖；需对照软尖形变是否成为关键仿真功能再决定类型及范围。"
+    ],
+    [
+      "mono",
+      "rtx",
+      "different",
+      "共有笔尖伸出这一表象，自动铅笔推进固体芯并可锁止，另一件以伸缩滚珠笔尖送墨。"
+    ],
+    [
+      "noris",
+      "crayon",
+      "different",
+      "都以实芯接触表面，木壳包石墨芯与整条蜡材的几何和使用机制不同。"
+    ],
+    [
+      "signbrush",
+      "brush",
+      "uncertain",
+      "都可写出有笔刷效果的字，笔体供墨与传统蘸墨毛束边界、软尖参与仿真程度需单独审核。"
+    ]
+  ],
+  "counts": {
+    "category_nodes": 1909,
+    "assets": 135,
+    "spec_versions": 119
+  },
+  "missing": {
+    "geometry": 0,
+    "mechanism": 78,
+    "moving_parts": 89,
+    "interactions": 0,
+    "visual_design": 55,
+    "sources": 0
+  },
+  "noSpec": [
+    {
+      "id": "real_b_detachable_rubber_block_printing_brayer",
+      "title": "可拆硬橡胶辊版画滚墨工具",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_folding_stand_metronome",
+      "title": "带折叠支脚的电子节拍器",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_locking_neck_guitar_stand",
+      "title": "带自动锁颈托叉的吉他立架",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_one_piece_polypropylene_test_tube_rack",
+      "title": "一体成型聚丙烯试管架",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_pencil_clamp_compass",
+      "title": "可夹整支铅笔的金属脚圆规",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_recessed_plate_harmonica",
+      "title": "簧板嵌入琴格的十孔口琴",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_shaker_clip_lock_pencil",
+      "title": "上推笔夹锁止摇动出芯的自动铅笔",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_b_two_stage_wood_lead_sharpener",
+      "title": "分削木杆与铅芯的双阶段卷笔刀",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_adjustable_shelf_bookcase",
+      "title": "固定层板与可调层板组合书柜",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_lift_off_tray_table",
+      "title": "可提托盘圆边桌",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_mesh_kitchen_trolley",
+      "title": "带锁脚轮三层网架推车",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_mirror_three_door_wardrobe",
+      "title": "中央镜面三门衣柜",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_recessed_top_shoe_cabinet",
+      "title": "顶部带凹槽的壁挂鞋柜",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_reversible_loft_bed",
+      "title": "可倒置转换的高架床",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_sliding_pair_wardrobe",
+      "title": "双扇移门衣柜",
+      "stage": "prototype"
+    },
+    {
+      "id": "real_p_two_step_handhole_stool",
+      "title": "顶层开握孔的双级木凳",
+      "stage": "prototype"
+    }
+  ],
+  "penNodes": [
+    {
+      "id": "C021",
+      "name": "笔",
+      "parent_id": "C001",
+      "kind": "group",
+      "legacy_qcode": null,
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C059",
+      "name": "圆珠笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q160137",
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C060",
+      "name": "中性笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": null,
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C061",
+      "name": "走珠笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q1326301",
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C062",
+      "name": "钢笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q192401",
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C063",
+      "name": "固定芯石墨铅笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": null,
+      "assets": 4,
+      "spec_versions": 4
+    },
+    {
+      "id": "C064",
+      "name": "自动铅笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q908237",
+      "assets": 1,
+      "spec_versions": 0
+    },
+    {
+      "id": "C065",
+      "name": "彩色铅笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q1783255",
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C066",
+      "name": "荧光笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q559350",
+      "assets": 3,
+      "spec_versions": 3
+    },
+    {
+      "id": "C067",
+      "name": "白板笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": null,
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C068",
+      "name": "永久性记号笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": null,
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C069",
+      "name": "水彩笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": null,
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C070",
+      "name": "毛笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q494618",
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C071",
+      "name": "粉笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q147690",
+      "assets": 0,
+      "spec_versions": 0
+    },
+    {
+      "id": "C072",
+      "name": "蜡笔",
+      "parent_id": "C021",
+      "kind": "unclassified",
+      "legacy_qcode": "Q69158",
+      "assets": 0,
+      "spec_versions": 0
+    }
+  ],
+  "signPenNodes": []
+}

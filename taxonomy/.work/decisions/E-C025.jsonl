@@ -1,7 +1,0 @@
-{"line":1,"name":"订书机","id":"C168","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C168","parent_id":"C025","name":"订书机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"办公打孔机","id":"C169","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C169","parent_id":"C025","name":"办公打孔机","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"回形针","id":"C170","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C170","parent_id":"C025","name":"回形针","status":"confirmed","aliases":"曲别针","note":""}}
-{"line":4,"name":"长尾夹","id":"C171","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C171","parent_id":"C025","name":"长尾夹","status":"confirmed","aliases":"燕尾夹","note":""}}
-{"line":5,"name":"图钉","id":"C172","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C172","parent_id":"C025","name":"图钉","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"起钉器","id":"C173","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C173","parent_id":"C025","name":"起钉器","status":"confirmed","aliases":"","note":""}}
-{"line":7,"decision":"完成","remaining":[],"review":""}

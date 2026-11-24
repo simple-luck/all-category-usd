@@ -1,8 +1,0 @@
-{"line":1,"name":"小军鼓","id":"C986","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C986","parent_id":"C947","name":"小军鼓","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"管弦乐大鼓","id":"C987","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C987","parent_id":"C947","name":"管弦乐大鼓","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"架子鼓","id":"C988","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C988","parent_id":"C947","name":"架子鼓","status":"confirmed","aliases":"爵士鼓","note":""}}
-{"line":4,"name":"铃鼓","id":"C989","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C989","parent_id":"C947","name":"铃鼓","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"木琴","id":"C990","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C990","parent_id":"C947","name":"木琴","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"三角铁","id":"C991","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C991","parent_id":"C947","name":"三角铁","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"沙锤","id":"C992","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C992","parent_id":"C947","name":"沙锤","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

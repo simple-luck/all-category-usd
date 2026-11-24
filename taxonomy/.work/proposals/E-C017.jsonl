@@ -1,7 +1,0 @@
-{"action":"add","parent_id":"C017","name":"商品陈列设备","aliases":[],"expand":true,"reason":"按展示架、展示台、展柜及展示模特等承托或展示商品的方式展开，限零售专用设备。"}
-{"action":"add","parent_id":"C017","name":"结算设备","aliases":[],"expand":true,"reason":"按识别商品、核重、收付、储存及清点现金等结算环节展开，例如收银机、付款终端、零售结算秤、点钞机。"}
-{"action":"add","parent_id":"C017","name":"顾客取货搬运用具","aliases":[],"expand":true,"reason":"按顾客选购商品时提携或推行来区分，例如购物篮和超市购物车；通用物品搬运车由家居日用品收录。"}
-{"action":"add","parent_id":"C017","name":"商用标价标识设备","aliases":[],"expand":true,"reason":"按制作、施加或展示经营与价格信息的功能展开，例如打价机、独立式店铺招牌；道路及公共导向标识由公共设施收录。"}
-{"action":"add","parent_id":"C017","name":"办公会议设备","aliases":[],"expand":true,"reason":"按会议发言、远程沟通和演示控制功能展开，例如会议全向扬声麦克风、独立视频会议终端和演示翻页器，限办公会议专用成品。通用投影仪、显示器、桌椅和白板保留原归属。"}
-{"action":"review","parent_id":"C017","name":"办公会议设备边界","reason":"Uline 营业设备目录缺会议设备，Walmart Business 会议系统入口包含大量通用影音设备。主表已有投影仪、会议桌、白板，建议会议设备仅新增有独立会议用途的专用成品。https://www.uline.com/Cls_34/Store-Operations https://business.walmart.com/cp/1880918"}
-{"action":"done","parent_id":"C017","remaining":["确认办公会议专用设备与通用影音设备边界后再合表。"]}

@@ -1,9 +1,9 @@
 # P2 迁移建议
 
-- keep 1848
+- keep 1845
 - promote 1
-- merge_to_subtype 17
-- move 0
+- merge_to_subtype 18
+- move 2
 - exclude 0
 - review 43
 

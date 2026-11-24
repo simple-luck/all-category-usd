@@ -20,6 +20,40 @@ export function duplicateQueue(db,path) {
 }
 const safeJSON = value => json(value).replaceAll('<','\\u003c').replaceAll('&','\\u0026');
 const privateFields = ({original,ordinal,...rest}) => rest;
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g,c =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function renderSpec(out,{asset,spec},category) {
+  const markdown=Buffer.from(spec.markdown).toString('utf8');
+  const body=markdown.replace(/^\uFEFF?---\r?\n[\s\S]*?\r?\n---\r?\n/,'');
+  const paragraphs=body.trim().split(/\r?\n(?:[ \t]*\r?\n)+/).map(block=>
+    block.split(/\r?\n/).map(line=>{
+      const heading=/^(#{1,6})\s+(.+)$/.exec(line);
+      if (!heading) return escapeHTML(line);
+      const level=Math.max(2,heading[1].length);
+      return '<h'+level+'>'+escapeHTML(heading[2])+'</h'+level+'>';
+    }).join('\n'));
+  const id=/^[a-z0-9_][a-z0-9_-]*$/i.test(asset.id) ? asset.id : '~'+Buffer.from(asset.id).toString('base64url');
+  const file='specs/'+id+'/v'+spec.version+'.html';
+  write(join(out,file),`<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${escapeHTML(asset.title)} · 规格</title>
+<style>
+body{background:#f4f7f5;color:#17302b;font:16px/1.65 system-ui,sans-serif;margin:0}
+main{max-width:780px;margin:auto;padding:2rem 1rem}
+article,details{background:white;margin:1rem 0;padding:1.25rem;border:1px solid #d8e1dd;border-radius:.5rem}
+article,pre{white-space:pre-wrap;overflow-wrap:anywhere} h1,h2,h3{line-height:1.25}
+summary{cursor:pointer} a{color:#165943}
+</style><main>
+<a href="../../index.html#specs">返回规格目录</a>
+<h1>${escapeHTML(asset.title)}</h1>
+<p>${escapeHTML(category)} · ${escapeHTML(asset.id)} · 版本 ${spec.version}</p>
+<article aria-label="规格正文">${paragraphs.join('\n\n')}</article>
+<details><summary>查看原始 Markdown</summary><pre>${escapeHTML(markdown)}</pre></details>
+</main></html>\n`);
+  return file;
+}
+
 export function render(db,out) {
   const f = findings(db);
   const categories = rows(db,`SELECT c.*,m.proposed_action,m.proposed_target,m.subtype,m.approved_action,m.approved_target,
@@ -34,13 +68,23 @@ export function render(db,out) {
     if (!evidence.has(e.asset_id)) evidence.set(e.asset_id,[]);
     evidence.get(e.asset_id).push(e);
   }
+  const byCategory=new Map(categories.map(c=>[c.id,c]));
+  const types=new Set(categories.filter(c=>['object_type','unclassified'].includes(c.kind) &&
+    !['excluded','deprecated'].includes(c.status)).map(c=>c.id));
+  const covered=new Set();
   const payload = {counts:f.counts,critical:f.critical,categories,
-    assets:f.evaluated.map(r => ({...privateFields(r.asset),blockers:r.blockers,
+    assets:f.evaluated.map(r => {
+      const category=r.asset.primary_category_id ?? r.asset.legacy_leaf_id;
+      if (r.hasSpec && types.has(category)) covered.add(category);
+      return {...privateFields(r.asset),blockers:r.blockers,
       approved_qcode:r.q?.qcode,version:r.spec?.version,sha256:r.spec?.sha256,review:r.review?.decision,
-      evidence:evidence.get(r.asset.id) ?? []})),
+      spec_path:r.hasSpec ? renderSpec(out,r,byCategory.get(category)?.name ?? '分类待审') : null,
+      evidence:evidence.get(r.asset.id) ?? []};
+    }),
     components:rows(db,'SELECT * FROM components ORDER BY asset_id,name'),
     pilot:rows(db,'SELECT * FROM pilot_samples ORDER BY batch,category_id'),
-    duplicates:f.pairs, q:rows(db,"SELECT * FROM q_mappings ORDER BY id")};
+    duplicates:f.pairs, q:rows(db,"SELECT * FROM q_mappings ORDER BY id"),
+    coverage:{types:types.size,with_specs:covered.size}};
   write(join(out,'snapshot.json'),JSON.stringify(payload,null,2)+'\n');
   const template = readFileSync(new URL('../templates/site.html',import.meta.url),'utf8');
   write(join(out,'index.html'),template.replace('<!-- DATA -->',() => safeJSON(payload)));

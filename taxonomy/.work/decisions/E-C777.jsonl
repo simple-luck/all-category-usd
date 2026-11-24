@@ -1,8 +1,0 @@
-{"line":1,"name":"台灯","id":"C828","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C828","parent_id":"C777","name":"台灯","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"落地灯","id":"C829","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C829","parent_id":"C777","name":"落地灯","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"吊灯","id":"C830","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C830","parent_id":"C777","name":"吊灯","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"吸顶灯","id":"C831","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C831","parent_id":"C777","name":"吸顶灯","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"壁灯","id":"C832","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C832","parent_id":"C777","name":"壁灯","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"小夜灯","id":"C833","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C833","parent_id":"C777","name":"小夜灯","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"家用射灯","id":"C834","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C834","parent_id":"C777","name":"家用射灯","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

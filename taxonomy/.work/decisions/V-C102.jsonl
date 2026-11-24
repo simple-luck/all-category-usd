@@ -1,4 +1,0 @@
-{"line":1,"name":"厨房计时器","id":"C1022","decision":"新增","reason":"家庭备餐计时与清洗复查。","node":{"id":"C1022","parent_id":"C102","name":"厨房计时器","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"洗米器","id":"C1023","decision":"新增","reason":"家庭备餐计时与清洗复查。","node":{"id":"C1023","parent_id":"C102","name":"洗米器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"隔热夹","id":"C1024","decision":"新增","reason":"家庭备餐计时与清洗复查。","node":{"id":"C1024","parent_id":"C102","name":"隔热夹","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":"家庭备餐计时与清洗复查。"}

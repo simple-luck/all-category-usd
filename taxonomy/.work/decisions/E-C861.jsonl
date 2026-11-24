@@ -1,4 +1,0 @@
-{"line":1,"name":"道路照明灯","id":"C912","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C912","parent_id":"C861","name":"道路照明灯","status":"confirmed","aliases":"路灯","note":""}}
-{"line":2,"name":"公共步道地灯","id":"C913","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C913","parent_id":"C861","name":"公共步道地灯","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"公共场地投光灯","id":"C914","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C914","parent_id":"C861","name":"公共场地投光灯","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

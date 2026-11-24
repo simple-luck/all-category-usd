@@ -1,9 +1,0 @@
-{"action":"add","parent_id":"C011","name":"球类运动器材","aliases":[],"expand":true,"reason":"按项目中的投、踢、拍击和击打用途展开，例如篮球、足球、羽毛球拍、高尔夫球杆；防护装备归运动防护用品。"}
-{"action":"add","parent_id":"C011","name":"健身器材","aliases":[],"expand":true,"reason":"按阻力、力量或有氧训练方式展开，例如哑铃、壶铃、健腹轮、跑步机；固定健身车按原地训练用途归入。"}
-{"action":"add","parent_id":"C011","name":"露营用具","aliases":[],"expand":true,"reason":"按露营烹煮、保冷、照明等用途展开，例如便携露营炉、硬质保冷箱、露营灯；通用餐饮器具与家具各归其大类。"}
-{"action":"add","parent_id":"C011","name":"垂钓用具","aliases":[],"expand":true,"reason":"按持竿、收线和抄鱼等作业展开，例如整件钓竿、可独立装卸操作的渔线轮和硬主体抄网；耗材和附属零件随所属完整物品。"}
-{"action":"add","parent_id":"C011","name":"运动防护用品","aliases":[],"expand":true,"reason":"按防护部位及独立保护功能展开，例如通用运动头盔、硬壳护膝、护肘；医疗康复护具归医疗与助行用品。"}
-{"action":"add","parent_id":"C011","name":"轮滑与板类运动器材","aliases":[],"expand":true,"reason":"按滑行支撑方式展开，例如轮滑鞋、滑板、滑雪板；自行车等日常交通工具归对应大类，水上板类归水上运动器材。"}
-{"action":"add","parent_id":"C011","name":"水上运动器材","aliases":[],"expand":true,"reason":"按划行、驾乘或站立滑行的操作展开，例如硬壳皮划艇、独木舟、冲浪板和桨板；柔性充气主体及运动服饰留在范围外。"}
-{"action":"review","parent_id":"C011","name":"冰鞋","reason":"主站把 Hockey Skates 置于 Sports，明确存在刚质刀架主体的冰面滑行用具。现定父类「轮滑与板类运动器材」只能覆盖带轮滑行和板面滑行。考虑在展开时将父类更名为「滑行运动器材」后接纳冰鞋。https://www.walmart.com/cp/Team-Sports/4161"}
-{"action":"done","parent_id":"C011","remaining":["冰鞋的父节点名称和归属待主控确认。"]}

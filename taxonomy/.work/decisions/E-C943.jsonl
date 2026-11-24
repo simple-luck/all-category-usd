@@ -1,3 +1,0 @@
-{"line":1,"name":"矫正眼镜","id":"C964","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C964","parent_id":"C943","name":"矫正眼镜","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"助听器","id":"C965","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C965","parent_id":"C943","name":"助听器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":""}

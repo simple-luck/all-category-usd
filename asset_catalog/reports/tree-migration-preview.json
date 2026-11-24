@@ -1,0 +1,219 @@
+{
+  "revision": "tree-review-20261122",
+  "input_sha256": "0ea061789081bd8dbbb35264c3efcf285473251a78c2dc7ea7b5a0908f5295b5",
+  "baseline": {
+    "categories": 1909,
+    "groups": 214,
+    "leaves": 1695,
+    "assets": 135,
+    "specs": 119,
+    "prototypes": 16
+  },
+  "changes": [
+    {
+      "id": "C037",
+      "before": {
+        "id": "C037",
+        "name": "宠物喂食饮水用具",
+        "kind": "group",
+        "parent_id": "C002",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C037",
+        "name": "宠物喂饮与储粮用具",
+        "kind": "group",
+        "parent_id": "C002",
+        "status": "needs_review"
+      },
+      "target": "C037",
+      "subtype": null,
+      "reason": "导航范围明确覆盖喂食、供水和储粮。"
+    },
+    {
+      "id": "C450",
+      "before": {
+        "id": "C450",
+        "name": "饭碗",
+        "kind": "unclassified",
+        "parent_id": "C103",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C450",
+        "name": "碗",
+        "kind": "object_type",
+        "parent_id": "C103",
+        "status": "needs_review"
+      },
+      "target": "C450",
+      "subtype": null,
+      "reason": "复用饭碗旧 ID 作为通用碗，盛饭或宠物喂饮作为用途。"
+    },
+    {
+      "id": "C187",
+      "before": {
+        "id": "C187",
+        "name": "宠物食盆",
+        "kind": "unclassified",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C187",
+        "name": "宠物食盆",
+        "kind": "legacy_subtype",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "target": "C450",
+      "subtype": "宠物喂饮",
+      "reason": "普通食盆、水碗可归通用碗；保留旧宠物目录中的索引，设备与组件边界另审。"
+    },
+    {
+      "id": "C188",
+      "before": {
+        "id": "C188",
+        "name": "宠物饮水器",
+        "kind": "unclassified",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C188",
+        "name": "宠物饮水器",
+        "kind": "object_type",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "target": "C188",
+      "subtype": null,
+      "reason": "具供水机构的完整饮水器。"
+    },
+    {
+      "id": "C189",
+      "before": {
+        "id": "C189",
+        "name": "宠物自动喂食器",
+        "kind": "unclassified",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C189",
+        "name": "宠物自动喂食器",
+        "kind": "object_type",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "target": "C189",
+      "subtype": null,
+      "reason": "主动定时、定量或识别给粮的完整设备。"
+    },
+    {
+      "id": "C190",
+      "before": {
+        "id": "C190",
+        "name": "鸟用喂食器",
+        "kind": "unclassified",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C190",
+        "name": "鸟用喂食器",
+        "kind": "object_type",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "target": "C190",
+      "subtype": null,
+      "reason": "栖杆、啄食口和笼装等形成专用结构。"
+    },
+    {
+      "id": "C1473",
+      "before": {
+        "id": "C1473",
+        "name": "宠物储粮桶",
+        "kind": "unclassified",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C1473",
+        "name": "宠物储粮桶",
+        "kind": "object_type",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "target": "C1473",
+      "subtype": null,
+      "reason": "储藏为主功能；与 C475 的通用容器继续按实物去重。"
+    },
+    {
+      "id": "C1474",
+      "before": {
+        "id": "C1474",
+        "name": "鱼缸自动喂食器",
+        "kind": "unclassified",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C1474",
+        "name": "鱼缸自动喂食器",
+        "kind": "object_type",
+        "parent_id": "C037",
+        "status": "needs_review"
+      },
+      "target": "C1474",
+      "subtype": null,
+      "reason": "夹装及定向落料为鱼缸专用结构。"
+    },
+    {
+      "id": "C1825",
+      "before": {
+        "id": "C1825",
+        "name": "宠物洗脚杯",
+        "kind": "unclassified",
+        "parent_id": "C042",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C1825",
+        "name": "宠物洗脚杯",
+        "kind": "unclassified",
+        "parent_id": "C041",
+        "status": "needs_review"
+      },
+      "target": "C1825",
+      "subtype": null,
+      "reason": "洗脚是清洁功能，款式的柔性部件范围仍待审。"
+    },
+    {
+      "id": "C1476",
+      "before": {
+        "id": "C1476",
+        "name": "鱼缸刮藻器",
+        "kind": "unclassified",
+        "parent_id": "C043",
+        "status": "needs_review"
+      },
+      "after": {
+        "id": "C1476",
+        "name": "鱼缸刮藻器",
+        "kind": "unclassified",
+        "parent_id": "C041",
+        "status": "needs_review"
+      },
+      "target": "C1476",
+      "subtype": null,
+      "reason": "刮藻属于清洁维护，区别于过滤、加热和增氧。"
+    }
+  ],
+  "family_notes": 215,
+  "proposal_notes": 30,
+  "overlap_notes": 18,
+  "pending_q_candidates": 9,
+  "state": "preview"
+}

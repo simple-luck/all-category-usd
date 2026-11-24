@@ -1,8 +1,0 @@
-{"line":1,"name":"奶瓶","id":"C807","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C807","parent_id":"C773","name":"奶瓶","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"奶瓶消毒器","id":"C808","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C808","parent_id":"C773","name":"奶瓶消毒器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"温奶器","id":"C809","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C809","parent_id":"C773","name":"温奶器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"婴儿辅食研磨碗","id":"C810","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C810","parent_id":"C773","name":"婴儿辅食研磨碗","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"学饮杯","id":"C811","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C811","parent_id":"C773","name":"学饮杯","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"吸奶器","id":"C812","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C812","parent_id":"C773","name":"吸奶器","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"婴儿喂食勺","id":"C813","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C813","parent_id":"C773","name":"婴儿喂食勺","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

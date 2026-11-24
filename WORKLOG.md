@@ -51,6 +51,39 @@ node asset_catalog/catalog.mjs pilot-sample --seed 20261122
 node asset_catalog/catalog.mjs publish --dry-run --report asset_catalog/reports/publish_dry_run.json
 ```
 
+## 2026-11-23 · P1.2 分类与款式身份规则草案
+
+修订 TAX-01、TAX-02、IDENT-01，机器草案继承 P1.1 其它规则。用 12 个原厂型号完成 10 组对照。圆珠笔与中性笔共有按动、拔帽、旋转三种设计。当前待批准事项包括滚珠笔和走珠笔边界、签字笔是否作检索属性、铅笔层级、毛笔柔性范围和蜡笔类型。没有引入新 Q。
+
+工作台分类卡先显示现实定义、重叠类、原厂实物与潜在迁移影响。历史「降为款式」动作下可记录款式或筛选属性和目标类型。去重与 Spec 卡提供同一套可比较特征，其中参与比较的版本及资料引用随新标注保存。既有标签沿用各自规则版本，证据草案版本另有字段。浏览器测试写入临时审核账本。
+
+从只读主库导出 119 份 Spec 候选特征，逐份验证 SHA-256。主库计数为 1,909 个节点、135 条资产、119 个 Spec 版本，16 条资产无 Spec。原库和人工审核账本在导出及测试前后 SHA-256 相同。原厂笔类对照与历史库内引用分开登记，历史引用未重新逐条外部确认。
+
+16 项 Node 测试通过，含真实 Chrome 测试。首次测试检出 IDENT-01 继承的旧问号字符串，已修复并复跑。SCOPE 和 Q 规则中原有个别描述字段编码问题保留在旧版及本轮继承内容。系统 Python 是无法启动的 Store 别名，本轮运行 Node 测试套件。VS Code Node 退回方案的 Crashpad 文件访问提示未影响执行。
+
+[人话版规则](asset_catalog/docs/REVIEW_POLICY_人话版.md) · [机器草案](asset_catalog/docs/review_policy_p1_2.yaml) · [笔类试验与审批清单](asset_catalog/reports/agent-review/p1/pen-study/REVIEW.md) · [测试截图](asset_catalog/reports/agent-review/p1/pen-study/workbench-category.png)
+
+```powershell
+$env:ELECTRON_RUN_AS_NODE = '1'
+& 'D:/Microsoft VS Code/Code.exe' asset_catalog/build-pen-review.mjs | Out-String
+$env:REVIEW_SCREENSHOT_DIR = (Resolve-Path asset_catalog/reports/agent-review/p1/pen-study).Path
+$suite = @(Get-ChildItem asset_catalog/tests -Filter '*.test.mjs' | ForEach-Object { $_.FullName })
+& 'D:/Microsoft VS Code/Code.exe' --test @suite | Out-String
+& 'D:/Microsoft VS Code/Code.exe' asset_catalog/review-workbench.mjs --port 8787 | Out-String
+```
+
+## 2026-11-24 · P1.3 人工审核减量方案
+
+用 `node:sqlite` 以只读方式查询 `review.sqlite` 的 `audit_cases`、`audit_labels`、`audit_opinions` 和 `audit_workbench_events`。核对分割 20/50/30。Agent 已覆盖 8 条定标、12 条校准，人工标签 0 条，工作台初判 12 次、涉及 8 条定标。保留测试目前无有效人工参考。
+
+提交[人工审核减量方案](asset_catalog/docs/P1.3_GOLD_REVIEW_PLAN.md)，记录负责人工作量、25 条初版人工参考配额、分类路由、审核状态机、UI、盲测门禁和工程序列。本次提交包括现状核对与方案，工程实现待方案审阅。
+
+## 2026-11-24 · 仓库结构盘点
+
+核对根目录用途、Git 跟踪、可重建文件和代码路径依赖。新增[根目录导航与清理清单](README.md)，仅在 Git 中忽略根目录的 debug.log。家具 100 款 ZIP 有 100 个文件，与解压目录逐项核对 SHA-256 全部一致。小试点 8 份 Spec 没有在 100 款目录中找到同名文件。本轮未删除或移动数据。
+
+随后按协作清单取消旧 taxonomy、主库和原始输入的 Git 跟踪，保留本地文件。审核账本、恢复快照、盲测资料和家具批次继续本地保存，并配置忽略规则。已有 Git 历史可追溯。
+
 ## 全树分类审查提案
 
 本轮按需求文档和用户确认的功能优先规则，在只读 SQLite 连接下检查 1,909 个节点。对 24 个根目录及其下全部 215 个有子节点的组逐组记录主功能、结构区分与跨组去重点，逐节点标注名称冲突、范围边界、原始 Q 及审批状态。31 对疑似重叠或需明确区分的类型已列入对照表，30 个节点有专项建议。1,677 个现行物品类型的 Q 待复核，其中 959 个暂无库内可用候选。线上核查覆盖专项清单带来源的条目，其他 Q 依表排队。
@@ -66,6 +99,71 @@ node asset_catalog/catalog.mjs publish --dry-run --report asset_catalog/reports/
 ```powershell
 node --test asset_catalog/tests/catalog.test.mjs
 node asset_catalog/catalog.mjs audit-tree
+```
+
+## 审查结论入库迁移
+
+准备了 [版本化迁移 SQL](asset_catalog/data/migrations/tree_review_20261122.sql)、[十项节点改动计划](asset_catalog/data/reviews/tree_review_20261122.json)、[迁移代码](asset_catalog/src/tree-migration.mjs)及 [回归测试](asset_catalog/tests/catalog.test.mjs)。计划复用 C450 作为通用「碗」，在宠物组保留 C187 历史索引，同时调整宠物喂饮、储藏和清洁的现行目录。专项规则、目录边界、重叠对照、修改前后值和证据来源分别入表。分类改变独立于 Q、范围、候选和规格审批。未解决的语义条件留作提案。
+
+迁移按固定输入哈希执行。执行时检查当前父级、既有资产、结构与引用，并逐字节复核基线规格。写入在一个事务内，复跑输出首次登记的前后值。可通过 `--db` 指定独立 SQLite 副本演练。
+
+2026-11-23 以普通 Codex 权限核实工作目录和 .git 所有者，Node.js 24.22.1 与 SQLite 3.53.4 正常执行。VS Code 运行时仍打印 Crashpad 访问提示，各项测试和执行命令均正常退出。
+
+- 先完成 12 项自动化测试、只读预演和备份副本迁移。预演期间正式主库文件 SHA-256 一致。正式应用后，再次执行同一版本未新增迁移记录。
+- 正式主库中 10 个计划内节点发生变化。24 个顶层目录和其余分类记录与备份一致。1,909 个历史节点、135 条款式和 119 份原稿均可恢复。正式库与备份的款式、规格版本、历史 Q 和此前审批的 Q 逐行比对一致。
+- `PRAGMA integrity_check` 返回 `ok`，外键校验 0 条异常，严格校验通过。新增 215 条目录规则、30 条专项意见、18 条重叠对照和 9 条待审 Q 候选。
+- C187 作为宠物导航入口可直接跳到 C450「碗」。洗脚杯与鱼缸刮藻器保留稳定 ID，并调整到宠物清洁组。分类树、迁移清单和 Q 队列已由迁移后的 SQLite 重新生成。
+
+[迁移前备份](asset_catalog/data/backups/catalog-before-tree-review-20261122.sqlite) · [只读预演](asset_catalog/reports/tree-migration-preview.json) · [副本验证](asset_catalog/reports/tree-migration-rehearsal.json) · [正式迁移回执](asset_catalog/reports/tree-migration-applied.json) · [分类网页](asset_catalog/site/index.html)
+
+### 规格正文浏览
+
+2026-11-23 增加「浏览已有规格」入口及逐款阅读页。页面使用 SQLite 中的当前完整规格生成，目录快照保存规格链接。按现行类型与待整理类型合计 1,678 个，优先用主归属、未定主归属时用历史叶类，已有正文覆盖 18 个类型。核验 119 个独立阅读页及 12 项自动化测试，生成过程使用只读连接，主库哈希一致。重建命令为 `node asset_catalog/catalog.mjs render-site`。
+
+## 多 Agent 逐条审核 P0–P1
+
+2026-11-23 从真实主库自省 18 张表、生产库 schema_version 24、user_version 1。保留 [实时 schema](asset_catalog/reports/agent-review/p0/live-schema.json) 与 [快照清单](asset_catalog/reports/agent-review/p0/manifest.json)。SQLite Backup API 创建一致性快照，恢复副本全表逻辑哈希和 DDL 相同。1,909 分类、135 款式、119 Spec 原稿及元数据对账通过。3 条现行父级变化保留原值和现行值。新增 [只读 Context Builder](asset_catalog/src/audit-baseline.mjs)；生产审批复用已有表。
+
+P1 建成独立审核账本。10 条政策规则仍为草案，政策需负责人审批。6,157 条真实候选按 55/15/10/10/10 抽取 100 条并划分 20/50/30。独立人工标签、双标争议、第三人裁决和版本化 Gold 导出已实现。100 条候选均未有人工作答获准。
+
+开发集 20 条机械预演产生 60 条记录，复跑复用 60 条。独立初审和 Skeptic 各审核 20 条，产生 3 条意见分歧、20 条人工转交。4 个 Wikidata 实体的工具证据入审查结果。机械预演的模型费用为 0，两路 Codex Agent 的逐次成本未返回。完整输出见 [P1 报告](asset_catalog/reports/agent-review/p1/P1.md)。所有预演及导入的生产库文件哈希一致。
+
+Node 自动化测试 13 项通过，覆盖全表恢复与只读边界、抽样隔离、无人工审批时的 Gold 空标签、双标裁决、跨批次复跑。首次端到端测试的隔离库未导入已确认的目录映射，导致 Spec 典型样本不足；修正夹具后通过。pytest 测试文件已写入，本机 Python Store 别名无法启动，执行命令返回错误，未报为通过。使用了本机 VS Code 的 Node 24.22.1。
+
+```powershell
+node asset_catalog/audit-workflow.mjs schema-inspect --out asset_catalog/reports/agent-review/p0/live-schema.json
+node asset_catalog/audit-workflow.mjs snapshot --out asset_catalog/reports/agent-review/p0-recheck
+node asset_catalog/audit-workflow.mjs build-cases
+node asset_catalog/audit-workflow.mjs gold-export
+node asset_catalog/audit-workflow.mjs dry-run --count 20 --evidence asset_catalog/reports/agent-review/p1/wikidata-evidence.json --out asset_catalog/reports/agent-review/p1/dry-run.json
+node asset_catalog/audit-workflow.mjs evaluate --input asset_catalog/reports/agent-review/p1/agent-dry-run.json --out asset_catalog/reports/agent-review/p1/agent-evaluation.json
+node --test asset_catalog/tests/catalog.test.mjs asset_catalog/tests/audit-workflow.test.mjs
+python -m pytest -q asset_catalog/tests/test_audit_workflow.py
+```
+
+待负责人确认政策和 Gold 标注。完整全量编排、持续多 Agent 并发及事务化生产应用在校准通过后接入。流程入口见 [审核操作文档](asset_catalog/docs/AGENT_REVIEW_WORKFLOW.md)。
+
+## P1.1 人话规则与人工工作台
+
+先记录 [现状](asset_catalog/reports/agent-review/p1/P1.1_CURRENT_STATE.md)，再提交[负责人阅读版](asset_catalog/docs/REVIEW_POLICY_人话版.md)和 [P1.1 机器规则](asset_catalog/docs/review_policy_p1_1.yaml)。TAX-01 的圆珠笔与蜡笔边界保留人工查证。范围、资产身份、独立计数和组件刚体独立记录，旧记录保留。
+
+分别评估 100 张卡片的任务适用性、难度与证据。工作台采用同分割覆盖层，4 张开发卡和 3 张盲测卡替换为真实同类对比，原卡片与历史意见可追溯。55/15/10/10/10 和 20/50/30 配额均保持，直接审核的主体键跨分割重叠 0。真实同款跨批次及成套组件对照仍有取证缺口。[案例审计](asset_catalog/reports/agent-review/p1/GOLD_CASE_AUDIT.md)
+
+本地 HTTP 页面已启动，浏览、筛选、保存草稿、提交、定稿及导出均走真实 SQLite。新增两张表只用于独立审核账本，正式账本原有 100 张卡片、180 条意见、0 条历史人工标签一致，外键正常。页面默认开放 70 张开发卡；盲测需要保管人密钥；提交初判前 Agent 接口拒绝访问。生产 SQLite 的 SHA-256 前后一致。
+
+测试共 14 项通过。Chromium 用审核账本副本实际操作 C021、C390、C178 对应的比例尺 Q 案、范围卡、两款磨豆机和一份料理机 Spec，验证草稿、刷新续审、定稿、查询真实目标、主资产选择、段落和哈希绑定及下载导出。初次浏览器测试修复了测试选择器引号和伪造 Origin 检查，随后 Chromium 采用独立临时配置运行成功。[操作、命令与截图](asset_catalog/docs/P1.1_WORKBENCH.md)
+
+下一步由负责人确认规则边界并用工作台完成标注。工作台定稿产生待校准的 Gold 候选，生产审批及自动处理规则仍单独审查。
+
+```powershell
+node --test asset_catalog/tests/catalog.test.mjs
+node asset_catalog/catalog.mjs migrate-tree-review --out asset_catalog/reports/tree-migration-preview.json
+node asset_catalog/catalog.mjs migrate-tree-review --apply --out asset_catalog/reports/tree-migration-applied.json
+node asset_catalog/catalog.mjs audit
+node asset_catalog/catalog.mjs propose-migration
+node asset_catalog/catalog.mjs validate --strict
+node asset_catalog/catalog.mjs audit-tree
+node asset_catalog/catalog.mjs render-site
 ```
 
 执行环境缺少可用的独立 Python、Node 命令和 Git 命令，工作区未发现 Git 元数据。本次使用 VS Code 的 Electron Node 24.22.1 运行同一套代码及测试。PowerShell 可先设置 `$env:ELECTRON_RUN_AS_NODE='1'`，将以上各行的 `node` 替换为 `& 'D:/Microsoft VS Code/Code.exe'`，按本机安装路径调整。初始化、重复导入和发布均有事务或内容对账。CLI 的数据库作业结果记录在 `run_logs`。

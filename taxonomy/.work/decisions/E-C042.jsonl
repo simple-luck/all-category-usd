@@ -1,4 +1,0 @@
-{"line":1,"name":"宠物梳","id":"C202","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C202","parent_id":"C042","name":"宠物梳","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"宠物指甲剪","id":"C203","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C203","parent_id":"C042","name":"宠物指甲剪","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"宠物电推剪","id":"C204","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C204","parent_id":"C042","name":"宠物电推剪","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

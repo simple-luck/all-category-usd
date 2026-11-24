@@ -1,0 +1,57 @@
+[
+  {
+    "case_id": "CATEGORY_SEMANTICS:C021",
+    "role": "Skeptic",
+    "decision": "keep",
+    "evidence_ids": ["db:category:C021", "db:spec:f540609eae273fb518c5a3bcb6efd00d18443d50f0b44bfb2e1c84913df890c8", "db:spec:7430cb8034203363c5b51e8a6332b8f0eb88546a01d828a21ee83f4a85a1bb39"],
+    "counterexamples": ["粉笔、蜡笔和毛笔共享书写或绘画用途，但分别用粉体固体、蜡质笔芯和蘸墨毛束留下痕迹。统一要求一个出墨机构或一个主类型 Q 会排除真实子类。", "同一实体带可拆笔盖仍应作为完整笔登记。"],
+    "affected_ids": ["C021", "C059", "C060", "C061", "C062", "C063", "C064", "C065", "C066", "C067", "C068", "C069", "C070", "C071", "C072", "highlighter_flat_mini", "highlighter_flat_wide", "highlighter_liquid_window", "pencil_carpenter_flat", "pencil_eraser_tip", "pencil_hexagonal", "pencil_jumbo_triangle", "real_b_shaker_clip_lock_pencil"],
+    "unresolved_questions": ["父组用于浏览还是承担生产定义，是否需要为粉笔、蜡笔或毛笔另设导航组？", "检查中性笔与走珠笔的包含排除条件，避免同一产品按墨水与机械机构重复登记。"],
+    "rationale": "保留 C021 作为现行分组。浏览用途相同不足以证明这些子节点对应同一个可建模物品类型。维持现行树既不新增资产用途，也不自动改动既有审核。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SCOPE_BOUNDARY:C1121",
+    "role": "Skeptic",
+    "decision": "pending",
+    "evidence_ids": ["db:category:C1121"],
+    "counterexamples": ["手机的热点设置是一项功能，手机已在同父组的 C555 作为完整物品。", "独立的便携无线路由设备与既有 C558 网络路由器类别可能存在父类和子类型重叠。"],
+    "affected_ids": ["C1121"],
+    "unresolved_questions": ["是否明确限定为独立便携蜂窝路由器，排除手机功能、无线网络服务及以其他物品为主功能的组合件？"],
+    "rationale": "C1121 名称可指功能，原始别名也可指实体，卡片无关联资产或证据。已查 NETGEAR MR1100 原厂规格证明存在有确定尺寸、电池和外部实体接口的独立移动路由设备（https://www.downloads.netgear.com/files/GDC/MR1100/MR1100_DS.pdf，技术规格页）；这只能支持缩窄定义后的实体例，宽泛节点仍待审。柔性标记也没有材料证据。",
+    "requires_human": true
+  },
+  {
+    "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+    "role": "Skeptic",
+    "decision": "pending",
+    "evidence_ids": ["db:category:C178", "db:asset:ruler_triangular_scale", "db:spec:1f097d2de86e2d73f44c889a64a91242487effcaddf80c9a2cf0669d692f8cc6", "db:q:54", "db:q:55", "db:q:1486", "db:evidence:104"],
+    "counterexamples": ["普通直尺虽然也能读距离，等间距长度刻度无法体现该产品把图上距离换算到不同实际比例的功能。", "相同产品目录含普通直尺和固定比例尺，URL 相同无法确定对象相同。"],
+    "affected_ids": ["C178", "ruler_triangular_scale"],
+    "unresolved_questions": ["人工确认是否用更精确的 Q1257896 作为待批准映射，以及 Q104555 应只保留为原始 Q 还是另保留为广义关联。"],
+    "rationale": "核对两条 Wikidata 原页，Q1257896 是固定比例测量工具，Q104555 为通常直线画线或量距工具（https://www.wikidata.org/wiki/Q1257896；https://www.wikidata.org/wiki/Q104555）。原证据大 PDF 超过浏览限制，另查厂商当前产品族页面明确六组比例，其中版本 1 与规格的比例表一致（https://www.staedtler.com/intl/en/products/technical-drawing-instruments/rulers-set-squares/mars-561-reduction-scale-ruler-56198dinbk/）。Q1257896 语义更精确，潜在覆盖旧前言 Q 的业务动作保留待人工确认。",
+    "requires_human": true
+  },
+  {
+    "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+    "role": "Skeptic",
+    "decision": "variant",
+    "evidence_ids": ["db:asset:coffee_grinder_cradle", "db:asset:coffee_grinder_doser", "db:spec:9c1be440b5798a74f0c2535f49e04ac1211f28458d12080bf0c68f5f72727697", "db:spec:9704e74024d7171cc7d05775ad517dd83df252b9cf41383b72268436ee91003a", "db:evidence:24", "db:evidence:25"],
+    "counterexamples": ["两者均能托住外部滤杯并向其出粉。单凭托叉、用途、共享 Q 或尺寸差异都无法证明是不同款。", "同一原厂手册同时覆盖有分粉手柄的 Rocky 和直落的 Rocky SD，必须按独立图示和使用步骤查证。"],
+    "affected_ids": ["C1101", "coffee_grinder_cradle", "coffee_grinder_doser"],
+    "unresolved_questions": ["复核侧拨手柄的实际转轴、杠杆几何和回位是否作为建模估计，并确保外部滤杯没有被重复计为这台机器的组成资产。"],
+    "rationale": "已查两份原厂材料。直落式支持直接研磨进滤杯（https://www.breville.com/en-us/product/bcg820，Free your grind）；Rocky 原厂手册第 10、14、16 页明确滤杯托叉和分粉仓拨柄，并将 Rocky SD 的按键直落分开（https://www.ranciliogroupna.com/wp-content/uploads/2025/07/46900111_MA_Rocky_AK_2023-01.pdf）。可建模差异是固定分粉仓内的独立拨杆出料机构，故判同类不同款。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SPEC_QA:food_processor_spiral@1",
+    "role": "Skeptic",
+    "decision": "needs_changes",
+    "evidence_ids": ["db:category:C494", "db:asset:food_processor_spiral", "db:spec:f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648", "db:evidence:8"],
+    "counterexamples": ["原厂手册记载碗和盖都须锁合才可运行，且只有螺旋刀转动。照目前的交互段可把碗视作永远固定，也可能把偏置切刀误绑定在电机的中心轴。", "工序名称可描述真实用途，纯刚体建模不会自然生成真实食物切屑。"],
+    "affected_ids": ["C494", "food_processor_spiral"],
+    "unresolved_questions": ["明确碗、盖、承盘、推棒、刀具各自的自由度与锁合状态。", "刀所在工作孔与电机轴的偏置传动未在手册中充分展开。需要厂家细节或标注为设计设定。", "明确仿真范围为开合、装卸和可标注的刚体转动。"],
+    "rationale": "查阅原厂 840340902 手册第 4–5 页，确认承盘定向、刀具装入和推棒路径，且刀具转而食物不转。第 13 页故障排查还说明未锁合的碗盖阻止运行（https://useandcares.hamiltonbeach.com/files/840340902.pdf）。当前哈希的交互与约束尚不足以清楚指导偏置机构和装配状态，补充后再审。",
+    "requires_human": true
+  }
+]

@@ -1945,7 +1945,7 @@
   },
   {
     "id": "C037",
-    "name": "宠物喂食饮水用具",
+    "name": "宠物喂饮与储粮用具",
     "before": {
       "name": "宠物喂食饮水用具",
       "parent": "C002",
@@ -1958,7 +1958,7 @@
     "tentative": {
       "parent": "C002",
       "kind": "group",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -1971,12 +1971,12 @@
     },
     "current": {
       "parent": "C037",
-      "kind": "unclassified"
+      "kind": "legacy_subtype"
     },
     "tentative": {
-      "parent": "C037",
-      "kind": "leaf",
-      "status": "pending"
+      "parent": "C450",
+      "kind": "legacy_subtype",
+      "status": "reviewed"
     }
   },
   {
@@ -1989,12 +1989,12 @@
     },
     "current": {
       "parent": "C037",
-      "kind": "unclassified"
+      "kind": "object_type"
     },
     "tentative": {
       "parent": "C037",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -2007,12 +2007,12 @@
     },
     "current": {
       "parent": "C037",
-      "kind": "unclassified"
+      "kind": "object_type"
     },
     "tentative": {
       "parent": "C037",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -2025,12 +2025,12 @@
     },
     "current": {
       "parent": "C037",
-      "kind": "unclassified"
+      "kind": "object_type"
     },
     "tentative": {
       "parent": "C037",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -2043,12 +2043,12 @@
     },
     "current": {
       "parent": "C037",
-      "kind": "unclassified"
+      "kind": "object_type"
     },
     "tentative": {
       "parent": "C037",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -2061,12 +2061,12 @@
     },
     "current": {
       "parent": "C037",
-      "kind": "unclassified"
+      "kind": "object_type"
     },
     "tentative": {
       "parent": "C037",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -2672,13 +2672,13 @@
       "kind": "leaf"
     },
     "current": {
-      "parent": "C042",
+      "parent": "C041",
       "kind": "unclassified"
     },
     "tentative": {
       "parent": "C042",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -2780,13 +2780,13 @@
       "kind": "leaf"
     },
     "current": {
-      "parent": "C043",
+      "parent": "C041",
       "kind": "unclassified"
     },
     "tentative": {
       "parent": "C043",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {
@@ -9577,7 +9577,7 @@
   },
   {
     "id": "C450",
-    "name": "饭碗",
+    "name": "碗",
     "before": {
       "name": "饭碗",
       "parent": "C103",
@@ -9585,12 +9585,12 @@
     },
     "current": {
       "parent": "C103",
-      "kind": "unclassified"
+      "kind": "object_type"
     },
     "tentative": {
       "parent": "C103",
       "kind": "leaf",
-      "status": "pending"
+      "status": "reviewed"
     }
   },
   {

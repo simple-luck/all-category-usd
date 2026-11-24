@@ -92,9 +92,19 @@ export function auditTree(db,out) {
       recommendation:recommendation ?? '对比完整物品、主功能和结构；同物保留一处，专用结构另审',decision:'待审'};
   });
 
+  const storedCandidates=new Map();
+  for (const q of rows(db,`SELECT category_id,qcode,evidence_url,evidence_description FROM q_mappings
+    WHERE origin='tree_review_candidate' AND verification='unchecked' ORDER BY qcode`)) {
+    if (!storedCandidates.has(q.category_id)) storedCandidates.set(q.category_id,[]);
+    storedCandidates.get(q.category_id).push(q);
+  }
   const audit=nodes.map(n=>{
     const {old,ref}=source.get(n.id);
     const c=cases.get(n.id);
+    const stored=storedCandidates.get(n.id) ?? [];
+    const candidateQ=c?.candidate_q || stored.map(q=>q.qcode).join('；');
+    const candidateRelation=c?.candidate_relation || stored.map(q=>q.evidence_description).join('；');
+    const evidenceUrl=c?.evidence_url || stored.map(q=>q.evidence_url).join('；');
     const activeNode=active(n);
     const scoped=scopeSignals.filter(([,re])=>re.test(n.name)).map(([signal])=>signal);
     if (/后视镜|配件|替换|滤芯|组件|刀头/.test(n.name)) scoped.push('完整资产边界');
@@ -103,7 +113,7 @@ export function auditTree(db,out) {
     const group=n.kind==='group';
     const family=familyRules.get(n.id)?.boundary ?? familyRules.get(n.parent_id)?.boundary ?? '';
     const qState=approved ? '已有批准 Q' : !activeNode ? '历史或停用，归属另查' : group ? '导航' :
-      c?.candidate_q && !c.candidate_relation.startsWith('反例') ? c.candidate_relation :
+      candidateQ && !candidateRelation.startsWith('反例') ? candidateRelation :
         n.legacy_qcode || ref?.id ? '旧 Q，待实体与边界复核' : '无库内可用候选，待检索';
     const overlaps=overlapCount.get(n.id) ?? 0;
     const action=c?.action ?? (!activeNode ? '归档追溯' : approved ? '沿用当前审批' : group ?
@@ -113,7 +123,7 @@ export function auditTree(db,out) {
       flags:[...scoped,...overlaps ? ['疑似重叠 '+overlaps] : []].join('；'),legacy_asset_count:n.legacy_assets,
       current_asset_count:n.current_assets,legacy_name:old?.name,legacy_node_q:n.legacy_qcode,
       legacy_reference_q:ref?.id,legacy_reference_relation:ref?.relation,legacy_reference_label:ref?.label,
-      candidate_q:c?.candidate_q ?? '',q_relation:c?.candidate_relation ?? '',evidence_url:c?.evidence_url ?? '',
+      candidate_q:candidateQ,q_relation:candidateRelation,evidence_url:evidenceUrl,
       approved_q:approved,q_status:qState,review_status:activeNode && !approved ? '待审' : approved ? '已有审批' : '历史'};
   });
   const auditById=new Map(audit.map(a=>[a.id,a]));

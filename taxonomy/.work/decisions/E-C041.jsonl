@@ -1,4 +1,0 @@
-{"line":1,"name":"猫砂盆","id":"C199","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C199","parent_id":"C041","name":"猫砂盆","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"猫砂铲","id":"C200","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C200","parent_id":"C041","name":"猫砂铲","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"犬用拾便器","id":"C201","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C201","parent_id":"C041","name":"犬用拾便器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

@@ -1,2 +1,0 @@
-{"line":1,"name":"城市公交车","id":"C1001","decision":"新增","reason":"用于城市常规公共客运的道路机动车整车。按服务用途与乘用汽车区分，动力形式、层数及车长保留为款式维度。","node":{"id":"C1001","parent_id":"C853","name":"城市公交车","status":"confirmed","aliases":"公交车","note":""}}
-{"line":2,"decision":"完成","remaining":[],"review":""}

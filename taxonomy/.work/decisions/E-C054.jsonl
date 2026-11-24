@@ -1,8 +1,0 @@
-{"line":1,"name":"香肠","id":"C329","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C329","parent_id":"C054","name":"香肠","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"火腿","id":"C330","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C330","parent_id":"C054","name":"火腿","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"培根","id":"C331","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C331","parent_id":"C054","name":"培根","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"肉丸","id":"C332","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C332","parent_id":"C054","name":"肉丸","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"肉饼","id":"C333","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C333","parent_id":"C054","name":"肉饼","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"鱼丸","id":"C334","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C334","parent_id":"C054","name":"鱼丸","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"肉干","id":"C335","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C335","parent_id":"C054","name":"肉干","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

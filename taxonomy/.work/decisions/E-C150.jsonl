@@ -1,5 +1,0 @@
-{"line":1,"name":"台虎钳","id":"C748","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C748","parent_id":"C150","name":"台虎钳","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"木工夹","id":"C749","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C749","parent_id":"C150","name":"木工夹","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"人字梯","id":"C750","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C750","parent_id":"C150","name":"人字梯","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"工作台","id":"C751","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C751","parent_id":"C150","name":"工作台","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,334 @@
+[
+  {
+    "case_id": "SCOPE_BOUNDARY:C459",
+    "role": "PolicyJudge",
+    "decision": "in_scope",
+    "evidence_ids": [
+      "db:category:C459"
+    ],
+    "counterexamples": [
+      "食品配送附带的一次性柔软包材不应合并为餐匙，若有可折柔性主体款应另审。"
+    ],
+    "affected_ids": [
+      "C459"
+    ],
+    "unresolved_questions": [
+      "每个新增款式仍需提供材质和具体形态依据。"
+    ],
+    "rationale": "餐厨用具／取食餐具下的餐匙具有独立取食用途，标准刚性匙体的拿取、承装及摆放符合普通日常用品。结论适用于类别的刚性实体边界。",
+    "requires_human": true
+  },
+  {
+    "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+    "role": "IdentityJudge",
+    "decision": "different",
+    "evidence_ids": [
+      "db:asset:coffee_grinder_bin",
+      "db:asset:microwave_push",
+      "db:evidence:22",
+      "db:evidence:57"
+    ],
+    "counterexamples": [
+      "两者同为家用电器，都存在操作后露出的容器或空腔；这类外观与操作相似不代表实物相同。"
+    ],
+    "affected_ids": [
+      "C1101",
+      "coffee_grinder_bin",
+      "C479",
+      "microwave_push"
+    ],
+    "unresolved_questions": [
+      "分别复核供应来源时保留原始型号信息；此差异无需靠外包络估值建立。"
+    ],
+    "rationale": "磨豆机是豆仓、磨盘、推拉粉盒的组合，微波炉则有按键门闩、竖轴炉门和玻璃转盘，干涉约束和独立功能均不同。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SPEC_QA:blender_heated@1",
+    "role": "SpecJudge",
+    "decision": "needs_changes",
+    "evidence_ids": [
+      "db:spec:407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+      "db:evidence:93"
+    ],
+    "counterexamples": [
+      "简单垂直拔盖或任意方位回放会忽略手册的盖臂卡接及壶座定向。"
+    ],
+    "affected_ids": [
+      "C492",
+      "C493",
+      "blender_heated"
+    ],
+    "unresolved_questions": [
+      "是否建模电机启停、显示和刀具旋转？如超范围应说明仅呈现刚体取放和锁合。"
+    ],
+    "rationale": "查阅 https://www.williams-sonoma.com/netstorage/pdf/Instant-Pot-Ace-Plus-Blender-Manual.pdf 的 Getting Started：主盖顺时针卡合；小盖逆时针拆，壶和座有方向标记。原文只写短转和贴合，未明确解锁方向、闭合条件及壶座对准，建议补齐。",
+    "requires_human": true
+  },
+  {
+    "case_id": "CATEGORY_SEMANTICS:C1292",
+    "role": "TaxonomyJudge",
+    "decision": "pending",
+    "evidence_ids": [
+      "db:category:C1292"
+    ],
+    "counterexamples": [
+      "独立可折的服务托盘架可为餐饮服务设备；一体式固定支撑或带轮餐车托盘组件需要沿父资产或不同类别审核。"
+    ],
+    "affected_ids": [
+      "C1292"
+    ],
+    "unresolved_questions": [
+      "收集至少一件服务托盘架实物以区分手提折架、固定支架和托盘车，检查与会场家具的主类交叉。"
+    ],
+    "rationale": "现路径为商用日常设备／餐饮服务设备。独立被动支承可以成立，但卡片只提供节点名和别名，没有实物、型号、可识别机构或资料证明其和周边托盘设备边界。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+    "role": "PolicyJudge",
+    "decision": "in_scope",
+    "evidence_ids": [
+      "db:asset:food_processor_clips",
+      "db:spec:2a9cf64815b20a8becebc7f5bc1b8b08fb402115dee73506448309b972fa5cc8",
+      "db:evidence:1"
+    ],
+    "counterexamples": [
+      "只提交工作碗、碗盖、翻扣或模拟食材切削，需分别按父资产关系和仿真能力审查。"
+    ],
+    "affected_ids": [
+      "C494",
+      "food_processor_clips"
+    ],
+    "unresolved_questions": [
+      "最终 Spec 是否呈现大推棒互锁？若涉及运行状态，需要据手册明确前置条件。"
+    ],
+    "rationale": "完整台式料理机具有硬塑主体和金属刀具，交付对象为整机，项目关键交互是刚性碗盖和扣件。原厂 https://useandcares.hamiltonbeach.com/files/840234204.pdf 的零件说明及物理第5页支持翻扣锁合、大推棒互锁。",
+    "requires_human": true
+  },
+  {
+    "case_id": "QCODE_VALIDITY:C476",
+    "role": "OntologyVerifier",
+    "decision": "exact",
+    "evidence_ids": [
+      "db:category:C476",
+      "db:q:474",
+      "db:q:475"
+    ],
+    "counterexamples": [
+      "冰箱储藏盒与保温袋也能装食品，但不一定以携带单份餐食为主要功能。"
+    ],
+    "affected_ids": [
+      "C476"
+    ],
+    "unresolved_questions": [
+      "具体资产需要确认其主要用途是携带餐食，跨界款不得直接继承验证结论。"
+    ],
+    "rationale": "已抓取的 2026-11-23 Wikidata 原页 https://www.wikidata.org/wiki/Q694311 将 lunch box 描述为携带餐食的容器，贴合旧名便当盒及别名饭盒。准确判断只针对这个用途边界，作为候选提交人工。",
+    "requires_human": true
+  },
+  {
+    "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+    "role": "IdentityJudge",
+    "decision": "different",
+    "evidence_ids": [
+      "db:asset:pencil_eraser_tip",
+      "db:asset:sharpener_single_metal",
+      "db:evidence:106",
+      "db:evidence:110"
+    ],
+    "counterexamples": [
+      "两件可配套使用且引用同一厂商目录；某型号可能以盒装套件销售，销售包装不等于同一物理产品。"
+    ],
+    "affected_ids": [
+      "C063",
+      "pencil_eraser_tip",
+      "C031",
+      "sharpener_single_metal"
+    ],
+    "unresolved_questions": [
+      "若同时审核套装，需另列成员和主资产，避免重复计数。"
+    ],
+    "rationale": "长六棱木杆与固定橡皮尾承担书写和端部擦拭，金属楔块的锥形导孔及固定刃辅助削尖，二者结构不同且交互中一件可作为另一件的外部配合物。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SPEC_QA:ruler_clear_flat@1",
+    "role": "SpecJudge",
+    "decision": "pass",
+    "evidence_ids": [
+      "db:spec:236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+      "db:evidence:103"
+    ],
+    "counterexamples": [
+      "若把 300 mm 刻度当成端到端长度，或把它换成可弯折软尺，便与本稿约束冲突。"
+    ],
+    "affected_ids": [
+      "C174",
+      "ruler_clear_flat"
+    ],
+    "unresolved_questions": [
+      "原链接大 PDF 超抓取限制，人工可回检实际颜色及挂孔图；相似 04-30F 与指定 04-30S 不宜互证全部细节。"
+    ],
+    "rationale": "文本质量建议通过。已分开标称量程与外形设计值，写明墨线边、固定刻度、外部挂钩边界与单刚体。原厂目录 https://www.staedtler.com/fileadmin/staedtler.com/uk/Content/Staedtler-Product-Catalogue-2020-UK.pdf 的搜索结果支持 562 04-30S 的 30 cm 条目，但不视为已通读原 PDF。",
+    "requires_human": true
+  },
+  {
+    "case_id": "CATEGORY_SEMANTICS:C072",
+    "role": "TaxonomyJudge",
+    "decision": "keep",
+    "evidence_ids": [
+      "db:category:C072",
+      "db:q:18",
+      "db:q:19"
+    ],
+    "counterexamples": [
+      "色号及等比例包装变化通常不构成新类型；蜡笔的蜡质色芯与石墨铅笔或墨水圆珠笔的工作方式不同。"
+    ],
+    "affected_ids": [
+      "C072"
+    ],
+    "unresolved_questions": [
+      "补可核验产品例证，明确蜡笔、油画棒和可旋出蜡芯型的边界。"
+    ],
+    "rationale": "在文具／笔导航内先保留蜡笔叶类，供后续按实际结构审查独立款式。旧 Q 的 exact 标签与本体审查各自独立，当前卡无商品证据，暂不建议正式提升。",
+    "requires_human": true
+  },
+  {
+    "case_id": "QCODE_VALIDITY:C1111",
+    "role": "OntologyVerifier",
+    "decision": "broader",
+    "evidence_ids": [
+      "db:category:C1111",
+      "db:q:553"
+    ],
+    "counterexamples": [
+      "只读音频播放器的光学读取机构仍可能属于泛称 optical disc drive，却不自动成为电脑外设资产。"
+    ],
+    "affected_ids": [
+      "C1111"
+    ],
+    "unresolved_questions": [
+      "明确是否覆盖内置和独立外置光驱，再决定可否按现有规则选用较宽 Q。"
+    ],
+    "rationale": "已抓取的 2026-11-23 Wikidata 原页 https://www.wikidata.org/wiki/Q4492 是用光学方式读写的磁盘驱动装置，未把设备限于用于电脑的光驱。就当前消费电子／计算机外设路径判断是较宽候选。",
+    "requires_human": true
+  },
+  {
+    "case_id": "CATEGORY_SEMANTICS:C057",
+    "role": "TaxonomyJudge",
+    "decision": "keep",
+    "evidence_ids": [
+      "db:category:C057"
+    ],
+    "counterexamples": [
+      "酱油、八角、咖喱块在形态、物理表达和交付边界上明显不同，无法仅靠均有调味用途作单一可交付类型。"
+    ],
+    "affected_ids": [
+      "C057",
+      "C1663",
+      "C1664",
+      "C1665",
+      "C352",
+      "C353",
+      "C354",
+      "C355",
+      "C356",
+      "C357",
+      "C358",
+      "C359",
+      "C360",
+      "C361",
+      "C362"
+    ],
+    "unresolved_questions": [
+      "食用油与酱汁的内容物、容器及装填边界仍待定标；食盐和糖的颗粒表现场景由后续 Spec 界定。"
+    ],
+    "rationale": "保留食品下的调味品导航。孩子覆盖干料、糊酱、液体和块状料，实际交付定义应在子条目及实物层补齐。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SCOPE_BOUNDARY:C1271",
+    "role": "PolicyJudge",
+    "decision": "pending",
+    "evidence_ids": [
+      "db:category:C1271"
+    ],
+    "counterexamples": [
+      "独立台面旋转陈列架可独立拿取和旋转；整面营业墙内的固定插槽可能只是陈列柜组件。"
+    ],
+    "affected_ids": [
+      "C1271"
+    ],
+    "unresolved_questions": [
+      "提供候选实物及安装方式，确认是独立硬质陈列架、整柜还是配件。"
+    ],
+    "rationale": "日常商业展示的路径可成立，但仅凭名称无法确认本节点覆盖的具体结构、材料及主体边界。待补物证后判断。",
+    "requires_human": true
+  },
+  {
+    "case_id": "QCODE_VALIDITY:C1802",
+    "role": "OntologyVerifier",
+    "decision": "pending",
+    "evidence_ids": [
+      "db:category:C1802"
+    ],
+    "counterexamples": [
+      "若找到表示 air hockey 的运动或玩法条目，仍需另查表示桌体或设备的实体。"
+    ],
+    "affected_ids": [
+      "C1802"
+    ],
+    "unresolved_questions": [
+      "查找 Wikidata 的实物设备实体及原始声明；若无法证实则保留缺号待定。"
+    ],
+    "rationale": "卡片未提供旧编号和来源，已抓取的 Wikidata 证据集合也没有对应桌体，不为设备推断 Q。",
+    "requires_human": true
+  },
+  {
+    "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+    "role": "IdentityJudge",
+    "decision": "different",
+    "evidence_ids": [
+      "db:asset:mouse_vertical_right",
+      "db:asset:real_b_two_stage_wood_lead_sharpener",
+      "db:evidence:121",
+      "db:evidence:112"
+    ],
+    "counterexamples": [
+      "都可手持、都可能涉及分开的部件，只是通用交互特征，不能用于合并。"
+    ],
+    "affected_ids": [
+      "C534",
+      "mouse_vertical_right",
+      "C031",
+      "real_b_two_stage_wood_lead_sharpener"
+    ],
+    "unresolved_questions": [
+      "双阶段卷笔刀目前是原型，完整 Spec 质量应在补齐后单审。"
+    ],
+    "rationale": "鼠标在桌面滑动，通过键、滚轮和传感窗输入；另一件原型需要导向铅笔、分段处理木杆及铅芯。主功能、交互对象与工作部件均不同。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SPEC_QA:waffle_iron_square@1",
+    "role": "SpecJudge",
+    "decision": "pass",
+    "evidence_ids": [
+      "db:spec:0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+      "db:evidence:38"
+    ],
+    "counterexamples": [
+      "如果模型需模拟加热、膨胀或烘烤，这份只写解锁翻盖和合盖的规格不支持相关功能。"
+    ],
+    "affected_ids": [
+      "C1096",
+      "waffle_iron_square"
+    ],
+    "unresolved_questions": [
+      "进一步量测开盖限位或锁件动作时注明估值依据，避免直接把外包络当厂商标称。"
+    ],
+    "rationale": "按刚体翻盖目标，文本具四格盘形、铰链轴、解锁与合锁顺序、接近路径和尺寸材质。原厂 https://www.cuisinart.com/4-slice-belgian-waffle-maker---square/WAF-150NAS.html 支持四份形态和可锁盖。建议通过该版本的这一文本范围，仍须人工审批。",
+    "requires_human": true
+  }
+]

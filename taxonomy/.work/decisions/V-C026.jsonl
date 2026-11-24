@@ -1,3 +1,0 @@
-{"line":1,"name":"绘图板","id":"C1034","decision":"新增","reason":"课堂几何和制图复查。","node":{"id":"C1034","parent_id":"C026","name":"绘图板","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"制图丁字尺","id":"C1035","decision":"新增","reason":"课堂几何和制图复查。","node":{"id":"C1035","parent_id":"C026","name":"制图丁字尺","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":"课堂几何和制图复查。"}

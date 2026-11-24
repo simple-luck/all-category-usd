@@ -1,7 +1,0 @@
-{"line":1,"name":"狗屋","id":"C191","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C191","parent_id":"C039","name":"狗屋","status":"confirmed","aliases":"犬舍","note":""}}
-{"line":2,"name":"猫爬架","id":"C192","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C192","parent_id":"C039","name":"猫爬架","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"鸟笼","id":"C193","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C193","parent_id":"C039","name":"鸟笼","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"小宠笼","id":"C194","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C194","parent_id":"C039","name":"小宠笼","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"鱼缸","id":"C195","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C195","parent_id":"C039","name":"鱼缸","status":"confirmed","aliases":"水族箱","note":""}}
-{"line":6,"name":"龟晒台","id":"C196","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C196","parent_id":"C039","name":"龟晒台","status":"confirmed","aliases":"","note":""}}
-{"line":7,"decision":"完成","remaining":[],"review":""}

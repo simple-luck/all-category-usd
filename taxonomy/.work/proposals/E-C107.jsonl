@@ -1,6 +1,0 @@
-{"action":"add","parent_id":"C107","name":"保鲜盒","aliases":["食品收纳盒"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C107","name":"食品储存罐","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C107","name":"便当盒","aliases":["饭盒"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C107","name":"鸡蛋收纳盒","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C107","name":"冰块模具","aliases":["冰格"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"done","parent_id":"C107","remaining":[]}

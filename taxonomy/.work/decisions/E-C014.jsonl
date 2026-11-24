@@ -1,5 +1,0 @@
-{"line":1,"name":"婴幼儿喂养用具","id":"C773","decision":"新增","reason":"按储奶、吸乳、喂奶和辅食喂养等操作展开，例如婴儿奶瓶、吸奶器和婴幼儿喂食勺。婴儿餐椅按承托坐姿的主用途归婴幼儿家具。","node":{"id":"C773","parent_id":"C014","name":"婴幼儿喂养用具","status":"pending","aliases":"","note":""}}
-{"line":2,"name":"婴幼儿出行用具","id":"C774","decision":"新增","reason":"按推行或车内乘坐固定的主要功能展开，例如婴儿推车和儿童汽车安全座椅。仅保留具有稳定主体的成品。","node":{"id":"C774","parent_id":"C014","name":"婴幼儿出行用具","status":"pending","aliases":"","note":""}}
-{"line":3,"name":"婴幼儿护理用具","id":"C775","decision":"新增","reason":"按洗浴、修整、如厕和日常看护等操作展开，例如婴儿浴盆、婴儿指甲剪、儿童便盆、婴儿监护器。通用体温计归医疗与助行用品。","node":{"id":"C775","parent_id":"C014","name":"婴幼儿护理用具","status":"pending","aliases":"","note":""}}
-{"line":4,"name":"婴幼儿家具","id":"C776","decision":"新增","reason":"按睡眠、坐姿承托、护理作业和平时活动范围等功能展开，例如婴儿床、摇篮、婴儿餐椅、婴儿换尿布台和婴幼儿围栏，限定稳固构架。","node":{"id":"C776","parent_id":"C014","name":"婴幼儿家具","status":"pending","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

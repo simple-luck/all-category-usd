@@ -1,0 +1,1032 @@
+{
+  "run_version": "agent-p1-20261123",
+  "cases": 20,
+  "opinion_count": 40,
+  "paired": 20,
+  "decisions": [
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "role": "Arbiter",
+      "decision": "different",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "IdentityJudge",
+          "decision": "different"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "different"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:coffee_grinder_bin",
+        "db:asset:microwave_push",
+        "db:evidence:22",
+        "db:evidence:57",
+        "db:spec:5ce68bbad82cb8429fc26d6cf6c0fec75249326ad0130079bbe315ba5c6b9c9c",
+        "db:spec:829de62b5c94d42a8e0e4a8d2924c3e7d3061c3f7458c646b21587b08a00abfb"
+      ],
+      "counterexamples": [
+        "两者同为家用电器，都存在操作后露出的容器或空腔；这类外观与操作相似不代表实物相同。",
+        "两条都提到前部矩形构件和握持边，但一个是水平抽出料盒，另一个是按键释闩后绕轴旋转的门。"
+      ],
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_bin",
+        "C479",
+        "microwave_push"
+      ],
+      "unresolved_questions": [
+        "分别复核供应来源时保留原始型号信息；此差异无需靠外包络估值建立。",
+        "如后续把两者部件另做条目，需核查料盒、玻璃盘和门是否仍随整机。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "role": "Arbiter",
+      "decision": "variant",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "IdentityJudge",
+          "decision": "variant"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "variant"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:coffee_grinder_cradle",
+        "db:asset:coffee_grinder_doser",
+        "db:spec:9c1be440b5798a74f0c2535f49e04ac1211f28458d12080bf0c68f5f72727697",
+        "db:spec:9704e74024d7171cc7d05775ad517dd83df252b9cf41383b72268436ee91003a",
+        "db:evidence:24",
+        "db:evidence:25"
+      ],
+      "counterexamples": [
+        "两者均有前托叉与可插拔滤杯，不能凭交互相似就合并。Rocky SD 的直落操作也不能代替带机械分粉仓的 Rocky 作证。",
+        "两者均能托住外部滤杯并向其出粉。单凭托叉、用途、共享 Q 或尺寸差异都无法证明是不同款。",
+        "同一原厂手册同时覆盖有分粉手柄的 Rocky 和直落的 Rocky SD，必须按独立图示和使用步骤查证。"
+      ],
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_cradle",
+        "coffee_grinder_doser"
+      ],
+      "unresolved_questions": [
+        "检查人工最终选择的 Rocky 实物图只属于带分粉杆型号；估算外形尺寸应与真实量测含义区分。",
+        "复核侧拨手柄的实际转轴、杠杆几何和回位是否作为建模估计，并确保外部滤杯没有被重复计为这台机器的组成资产。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "role": "Arbiter",
+      "decision": "different",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "IdentityJudge",
+          "decision": "different"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "different"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:mouse_vertical_right",
+        "db:asset:real_b_two_stage_wood_lead_sharpener",
+        "db:evidence:121",
+        "db:evidence:112",
+        "db:spec:a9332994df1a8da3422c60d90bfda7d975e6ca4426b684a9e2957bcb04cdf174"
+      ],
+      "counterexamples": [
+        "都可手持、都可能涉及分开的部件，只是通用交互特征，不能用于合并。",
+        "硬质握持壳、可拆盖或桌面使用不是足以认定同物的特征。",
+        "其中一条是原型且没有 Spec，也不会让削笔器成为鼠标的未确认变体。"
+      ],
+      "affected_ids": [
+        "C534",
+        "mouse_vertical_right",
+        "C031",
+        "real_b_two_stage_wood_lead_sharpener"
+      ],
+      "unresolved_questions": [
+        "双阶段卷笔刀目前是原型，完整 Spec 质量应在补齐后单审。",
+        "原型若进入后续审核须补当前版本，单独核双工位机构。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "role": "Arbiter",
+      "decision": "different",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "IdentityJudge",
+          "decision": "different"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "different"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:pencil_eraser_tip",
+        "db:asset:sharpener_single_metal",
+        "db:evidence:106",
+        "db:evidence:110",
+        "db:spec:4334de14fd11e9a9b8d875a2da99a3331560bffd2ccb10c92056a97b46425f7c",
+        "db:spec:a3c56eccd2ef434d70de83ddc91d87101e24a8f14d66da5635e33003649f8c34"
+      ],
+      "counterexamples": [
+        "两件可配套使用且引用同一厂商目录；某型号可能以盒装套件销售，销售包装不等于同一物理产品。",
+        "两条引用同一目录 PDF，且在同一使用场景接触；目录页码与型号不同。",
+        "铅笔上的橡皮尾仍是整笔部件，配合使用的削笔器是可独立操作的另一成品。"
+      ],
+      "affected_ids": [
+        "C063",
+        "pencil_eraser_tip",
+        "C031",
+        "sharpener_single_metal"
+      ],
+      "unresolved_questions": [
+        "若同时审核套装，需另列成员和主资产，避免重复计数。",
+        "高风险归并前应要求文档内页码或型号，而不能只匹配根 URL。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "task_type": "CATEGORY_SEMANTICS",
+      "role": "Arbiter",
+      "decision": "keep",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "keep"
+        },
+        {
+          "role": "TaxonomyJudge",
+          "decision": "keep"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C021",
+        "db:spec:f540609eae273fb518c5a3bcb6efd00d18443d50f0b44bfb2e1c84913df890c8",
+        "db:spec:7430cb8034203363c5b51e8a6332b8f0eb88546a01d828a21ee83f4a85a1bb39",
+        "db:evidence:117",
+        "db:evidence:105",
+        "db:evidence:122"
+      ],
+      "counterexamples": [
+        "粉笔、蜡笔和毛笔共享书写或绘画用途，但分别用粉体固体、蜡质笔芯和蘸墨毛束留下痕迹。统一要求一个出墨机构或一个主类型 Q 会排除真实子类。",
+        "同一实体带可拆笔盖仍应作为完整笔登记。",
+        "三种荧光笔的外形或液窗差异可作款式；压动或摇动出芯的机械铅笔、固定石墨芯和无笔身的粉笔不能仅按外观统一成同一交付物品类型。"
+      ],
+      "affected_ids": [
+        "C021",
+        "C059",
+        "C060",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C065",
+        "C066",
+        "C067",
+        "C068",
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "highlighter_flat_mini",
+        "highlighter_flat_wide",
+        "highlighter_liquid_window",
+        "pencil_carpenter_flat",
+        "pencil_eraser_tip",
+        "pencil_hexagonal",
+        "pencil_jumbo_triangle",
+        "real_b_shaker_clip_lock_pencil"
+      ],
+      "unresolved_questions": [
+        "父组用于浏览还是承担生产定义，是否需要为粉笔、蜡笔或毛笔另设导航组？",
+        "检查中性笔与走珠笔的包含排除条件，避免同一产品按墨水与机械机构重复登记。",
+        "若普通圆珠笔与走珠笔的口径按墨水选型区分，须明确共同实体或真实结构差异及去重边界。",
+        "毛笔、粉笔和蜡笔是否都留在同一导航层，需与绘画工具路径一起复核。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "task_type": "CATEGORY_SEMANTICS",
+      "role": "Arbiter",
+      "decision": "keep",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "keep"
+        },
+        {
+          "role": "TaxonomyJudge",
+          "decision": "keep"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C057"
+      ],
+      "counterexamples": [
+        "同属调味用途的整粒、粉末、液体和固块没有统一资产形体。已有卡片把油醋等用途归于此也不代表液体可独立做刚体。",
+        "酱油、八角、咖喱块在形态、物理表达和交付边界上明显不同，无法仅靠均有调味用途作单一可交付类型。"
+      ],
+      "affected_ids": [
+        "C057",
+        "C1663",
+        "C1664",
+        "C1665",
+        "C352",
+        "C353",
+        "C354",
+        "C355",
+        "C356",
+        "C357",
+        "C358",
+        "C359",
+        "C360",
+        "C361",
+        "C362"
+      ],
+      "unresolved_questions": [
+        "包装作为独立容器时如何挂接实物，如何排除原始液体和食品包装双计。",
+        "食用油与酱汁的内容物、容器及装填边界仍待定标；食盐和糖的颗粒表现场景由后续 Spec 界定。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C072",
+      "task_type": "CATEGORY_SEMANTICS",
+      "role": "Arbiter",
+      "decision": "keep",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "keep"
+        },
+        {
+          "role": "TaxonomyJudge",
+          "decision": "keep"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C072",
+        "db:q:18",
+        "db:q:19"
+      ],
+      "counterexamples": [
+        "可拆外壳的旋出式蜡笔与普通裸露蜡棒可能是同一用具的结构款；油画棒或粉笔不能仅凭棒形合并。",
+        "色号及等比例包装变化通常不构成新类型；蜡笔的蜡质色芯与石墨铅笔或墨水圆珠笔的工作方式不同。"
+      ],
+      "affected_ids": [
+        "C072"
+      ],
+      "unresolved_questions": [
+        "补定义及实物证据，说明裸露蜡棒、带纸套和旋出机构的排除包含边界。",
+        "补可核验产品例证，明确蜡笔、油画棒和可旋出蜡芯型的边界。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C1292",
+      "task_type": "CATEGORY_SEMANTICS",
+      "role": "Arbiter",
+      "decision": "pending",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        },
+        {
+          "role": "TaxonomyJudge",
+          "decision": "pending"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C1292"
+      ],
+      "counterexamples": [
+        "同名可能指独立落地服务支架，或宴会推车自带托盘支承。后者只允许记作部件。",
+        "折叠支架的主体可能用硬架和软束带组合，不能以“宴会”场景词直接另立物品类型。",
+        "独立可折的服务托盘架可为餐饮服务设备；一体式固定支撑或带轮餐车托盘组件需要沿父资产或不同类别审核。"
+      ],
+      "affected_ids": [
+        "C1292"
+      ],
+      "unresolved_questions": [
+        "是否存在可独立搬运和展开的成品，结构与已有通用托盘架有何差别？",
+        "收集至少一件服务托盘架实物以区分手提折架、固定支架和托盘车，检查与会场家具的主类交叉。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1111",
+      "task_type": "QCODE_VALIDITY",
+      "role": "Arbiter",
+      "decision": "broader",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "OntologyVerifier",
+          "decision": "broader"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "broader"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C1111",
+        "db:q:553"
+      ],
+      "counterexamples": [
+        "只读音频播放器的光学读取机构仍可能属于泛称 optical disc drive，却不自动成为电脑外设资产。",
+        "可独立播放媒体的光盘播放器与作为电脑输入输出设备的光驱形态可能相似，但实际使用边界不同。",
+        "同为光驱，机箱内嵌部件与外接整机可以使用候选实体描述，资产是否独立仍需另审。"
+      ],
+      "affected_ids": [
+        "C1111"
+      ],
+      "unresolved_questions": [
+        "明确是否覆盖内置和独立外置光驱，再决定可否按现有规则选用较宽 Q。",
+        "是否采用上位 Q4492，以及目录是否允许包含内置式光驱作为独立物品。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1802",
+      "task_type": "QCODE_VALIDITY",
+      "role": "Arbiter",
+      "decision": "pending",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "OntologyVerifier",
+          "decision": "pending"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C1802"
+      ],
+      "counterexamples": [
+        "若找到表示 air hockey 的运动或玩法条目，仍需另查表示桌体或设备的实体。",
+        "Wikidata Q17145887 定义为桌上曲棍球游戏，并收录杆式和罩式等玩法，不是具送风孔等机构的空气曲棍球实体桌。",
+        "相关运动器材或维基分类页面也不是精确物体条目。"
+      ],
+      "affected_ids": [
+        "C1802"
+      ],
+      "unresolved_questions": [
+        "查找 Wikidata 的实物设备实体及原始声明；若无法证实则保留缺号待定。",
+        "补空气曲棍球实体桌的精确条目证据，或由项目方确认未能精确匹配时的处理策略。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C476",
+      "task_type": "QCODE_VALIDITY",
+      "role": "Arbiter",
+      "decision": "exact",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "OntologyVerifier",
+          "decision": "exact"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "exact"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C476",
+        "db:q:474",
+        "db:q:475"
+      ],
+      "counterexamples": [
+        "冰箱储藏盒与保温袋也能装食品，但不一定以携带单份餐食为主要功能。",
+        "仅供存储食物的容器未必为便当盒；“饭盒”若用于柔性保温袋还需另做物体范围审核。"
+      ],
+      "affected_ids": [
+        "C476"
+      ],
+      "unresolved_questions": [
+        "具体资产需要确认其主要用途是携带餐食，跨界款不得直接继承验证结论。",
+        "在定义明确为携带餐食容器后由人确定交付映射，不用 Q 代替材质和范围判断。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "task_type": "QCODE_VALIDITY",
+      "role": "Arbiter",
+      "decision": "exact",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": true,
+      "independent_decisions": [
+        {
+          "role": "OntologyVerifier",
+          "decision": "exact"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C178",
+        "db:asset:ruler_triangular_scale",
+        "db:spec:1f097d2de86e2d73f44c889a64a91242487effcaddf80c9a2cf0669d692f8cc6",
+        "db:q:55",
+        "db:q:1486",
+        "db:evidence:104",
+        "db:q:54"
+      ],
+      "counterexamples": [
+        "普通直尺也有直边与刻线，但不一定支持固定比例换算；模型的三棱形只描述此资产款式，也不要求 Wikidata 项目只包括三棱结构。",
+        "普通直尺虽然也能读距离，等间距长度刻度无法体现该产品把图上距离换算到不同实际比例的功能。",
+        "相同产品目录含普通直尺和固定比例尺，URL 相同无法确定对象相同。"
+      ],
+      "affected_ids": [
+        "C178",
+        "ruler_triangular_scale"
+      ],
+      "unresolved_questions": [
+        "由人工复核是否选择更具体的 Q1257896 为此款交付 Q，原稿 Q104555 继续追溯。",
+        "Q1257896 官方条目的上位声明是 physical tool，本次没有看到条目对 Q104555 的直接子类声明，不能把语义上的宽窄当已证实的 P279 关系。",
+        "人工确认是否用更精确的 Q1257896 作为待批准映射，以及 Q104555 应只保留为原始 Q 还是另保留为广义关联。"
+      ],
+      "rationale": "初审与反证意见分歧，保留初审建议供人工比较。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1121",
+      "task_type": "SCOPE_BOUNDARY",
+      "role": "Arbiter",
+      "decision": "pending",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "PolicyJudge",
+          "decision": "pending"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C1121"
+      ],
+      "counterexamples": [
+        "带独立硬壳、电池和联网功能的随身热点设备可能有独立建模价值；手机中的热点开关只是功能，不能另计物品。",
+        "手机的热点设置是一项功能，手机已在同父组的 C555 作为完整物品。",
+        "独立的便携无线路由设备与既有 C558 网络路由器类别可能存在父类和子类型重叠。"
+      ],
+      "affected_ids": [
+        "C1121"
+      ],
+      "unresolved_questions": [
+        "类别是否专指独立移动热点硬件？",
+        "是否应排除手机共享网络功能、运营商服务和作为场景提供的无线接入点？",
+        "补充面向普通使用者的独立实物样例。",
+        "是否明确限定为独立便携蜂窝路由器，排除手机功能、无线网络服务及以其他物品为主功能的组合件？"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1271",
+      "task_type": "SCOPE_BOUNDARY",
+      "role": "Arbiter",
+      "decision": "pending",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "PolicyJudge",
+          "decision": "pending"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C1271"
+      ],
+      "counterexamples": [
+        "独立台面旋转陈列架可独立拿取和旋转；整面营业墙内的固定插槽可能只是陈列柜组件。",
+        "可独立旋转的台式展示架与直接装入门店货架的卡槽附件均能展示明信片，二者独立性不同。",
+        "展架若以可变形袋片为主体，还需按关键交互重新审。"
+      ],
+      "affected_ids": [
+        "C1271"
+      ],
+      "unresolved_questions": [
+        "提供候选实物及安装方式，确认是独立硬质陈列架、整柜还是配件。",
+        "确认目标为完整刚性展示架，并注明独立底座或墙挂完成件与插接件的区分。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C459",
+      "task_type": "SCOPE_BOUNDARY",
+      "role": "Arbiter",
+      "decision": "in_scope",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "PolicyJudge",
+          "decision": "in_scope"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "in_scope"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C459"
+      ],
+      "counterexamples": [
+        "食品配送附带的一次性柔软包材不应合并为餐匙，若有可折柔性主体款应另审。",
+        "一次性软纸匙或作为另一设备附件的量勺，不能直接继承普通餐匙的资产边界。",
+        "大型分餐勺与个人进食餐匙可能因旧别名“饭勺”混淆。"
+      ],
+      "affected_ids": [
+        "C459"
+      ],
+      "unresolved_questions": [
+        "每个新增款式仍需提供材质和具体形态依据。",
+        "将个人餐匙与分餐勺、量勺的功能边界写入说明。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+      "task_type": "SCOPE_BOUNDARY",
+      "role": "Arbiter",
+      "decision": "in_scope",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "PolicyJudge",
+          "decision": "in_scope"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "in_scope"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:food_processor_clips",
+        "db:spec:2a9cf64815b20a8becebc7f5bc1b8b08fb402115dee73506448309b972fa5cc8",
+        "db:evidence:1"
+      ],
+      "counterexamples": [
+        "只提交工作碗、碗盖、翻扣或模拟食材切削，需分别按父资产关系和仿真能力审查。",
+        "市场也可能单卖盖、扣件和刀盘，但在本资产中是整机的配套组件。",
+        "加工热液或真实切碎的效果不能由刚体模型保证。"
+      ],
+      "affected_ids": [
+        "C494",
+        "food_processor_clips"
+      ],
+      "unresolved_questions": [
+        "最终 Spec 是否呈现大推棒互锁？若涉及运行状态，需要据手册明确前置条件。",
+        "核对盖与大推棒的锁合前置条件是否应在 Spec 的刚体约束中显化。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SPEC_QA:blender_heated@1",
+      "task_type": "SPEC_QA",
+      "role": "Arbiter",
+      "decision": "needs_changes",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "needs_changes"
+        },
+        {
+          "role": "SpecJudge",
+          "decision": "needs_changes"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:blender_heated",
+        "db:spec:407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+        "db:evidence:93"
+      ],
+      "counterexamples": [
+        "壶底与座面贴合无法确定方向定位和刀组驱动状态；小盖与主盖也分别需要行程限制。",
+        "热饮是现实用途，规格不应将烹调、沸腾与传热效果作为已经实现的刚体交互。",
+        "简单垂直拔盖或任意方位回放会忽略手册的盖臂卡接及壶座定向。"
+      ],
+      "affected_ids": [
+        "C492",
+        "blender_heated",
+        "C493"
+      ],
+      "unresolved_questions": [
+        "区分主盖是否必须旋转到锁定位置与中央盖拆卸路径。",
+        "定位界面及驱动约束有无图示支持，哪些尺寸和角度应声明为建模设定？",
+        "是否建模电机启停、显示和刀具旋转？如超范围应说明仅呈现刚体取放和锁合。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SPEC_QA:food_processor_spiral@1",
+      "task_type": "SPEC_QA",
+      "role": "Arbiter",
+      "decision": "needs_changes",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": false,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "needs_changes"
+        },
+        {
+          "role": "SpecJudge",
+          "decision": "needs_changes"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C494",
+        "db:asset:food_processor_spiral",
+        "db:spec:f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+        "db:evidence:8"
+      ],
+      "counterexamples": [
+        "原厂手册记载碗和盖都须锁合才可运行，且只有螺旋刀转动。照目前的交互段可把碗视作永远固定，也可能把偏置切刀误绑定在电机的中心轴。",
+        "工序名称可描述真实用途，纯刚体建模不会自然生成真实食物切屑。",
+        "如果只交付无动力展示模型，应明确切刀只可拆卸或仅表示静态位置；如果交付会动的机构，需要定义轴、固定承盘与切刀的相对运动。"
+      ],
+      "affected_ids": [
+        "C494",
+        "food_processor_spiral"
+      ],
+      "unresolved_questions": [
+        "明确碗、盖、承盘、推棒、刀具各自的自由度与锁合状态。",
+        "刀所在工作孔与电机轴的偏置传动未在手册中充分展开。需要厂家细节或标注为设计设定。",
+        "明确仿真范围为开合、装卸和可标注的刚体转动。",
+        "是否需要模拟刀具旋转？如需要，给出与电机轴、固定承盘、锁盖状态和推棒底限的约束。",
+        "查明附件是否可直接向上取出且先于承盘，区分原厂装配流程和本资产的建模动作。"
+      ],
+      "rationale": "独立意见一致，仍进入 P1 人工校准。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "task_type": "SPEC_QA",
+      "role": "Arbiter",
+      "decision": "pass",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": true,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        },
+        {
+          "role": "SpecJudge",
+          "decision": "pass"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:ruler_clear_flat",
+        "db:spec:236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+        "db:evidence:103"
+      ],
+      "counterexamples": [
+        "现有 300 mm 量程与 315 mm 外包络并不矛盾，不能以数字差异推断事实冲突。",
+        "透灰材质并不能证明墨线边、圆形孔和实体款式是同一个目录产品。",
+        "若把 300 mm 刻度当成端到端长度，或把它换成可弯折软尺，便与本稿约束冲突。"
+      ],
+      "affected_ids": [
+        "C174",
+        "ruler_clear_flat"
+      ],
+      "unresolved_questions": [
+        "校对原目录第 148 页的具体型号、墨线边和挂孔。",
+        "若实际型号证明不含挂孔，明确其是否为合理设计设定或移除。",
+        "原链接大 PDF 超抓取限制，人工可回检实际颜色及挂孔图；相似 04-30F 与指定 04-30S 不宜互证全部细节。"
+      ],
+      "rationale": "初审与反证意见分歧，保留初审建议供人工比较。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "task_type": "SPEC_QA",
+      "role": "Arbiter",
+      "decision": "pass",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": true,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "needs_changes"
+        },
+        {
+          "role": "SpecJudge",
+          "decision": "pass"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:waffle_iron_square",
+        "db:spec:0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+        "db:evidence:38"
+      ],
+      "counterexamples": [
+        "产品页说明有锁盖，但这不能决定是前锁翻转、滑动或弹性卡扣，也不能证明可开到任何角度。",
+        "能制作四份食品说明是真实功能，模型仍需明确只定义开合和锁定等刚体动作。",
+        "如果模型需模拟加热、膨胀或烘烤，这份只写解锁翻盖和合盖的规格不支持相关功能。"
+      ],
+      "affected_ids": [
+        "C1096",
+        "waffle_iron_square"
+      ],
+      "unresolved_questions": [
+        "用原厂图或可定位设计设定确认锁件自由度、开盖角限及手柄与锁件间隙。",
+        "订正包络已注明约值但未明确有来源或为建模设定的问题。",
+        "进一步量测开盖限位或锁件动作时注明估值依据，避免直接把外包络当厂商标称。"
+      ],
+      "rationale": "初审与反证意见分歧，保留初审建议供人工比较。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    }
+  ],
+  "conflicts": [
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "task_type": "QCODE_VALIDITY",
+      "role": "Arbiter",
+      "decision": "exact",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": true,
+      "independent_decisions": [
+        {
+          "role": "OntologyVerifier",
+          "decision": "exact"
+        },
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        }
+      ],
+      "evidence_ids": [
+        "db:category:C178",
+        "db:asset:ruler_triangular_scale",
+        "db:spec:1f097d2de86e2d73f44c889a64a91242487effcaddf80c9a2cf0669d692f8cc6",
+        "db:q:55",
+        "db:q:1486",
+        "db:evidence:104",
+        "db:q:54"
+      ],
+      "counterexamples": [
+        "普通直尺也有直边与刻线，但不一定支持固定比例换算；模型的三棱形只描述此资产款式，也不要求 Wikidata 项目只包括三棱结构。",
+        "普通直尺虽然也能读距离，等间距长度刻度无法体现该产品把图上距离换算到不同实际比例的功能。",
+        "相同产品目录含普通直尺和固定比例尺，URL 相同无法确定对象相同。"
+      ],
+      "affected_ids": [
+        "C178",
+        "ruler_triangular_scale"
+      ],
+      "unresolved_questions": [
+        "由人工复核是否选择更具体的 Q1257896 为此款交付 Q，原稿 Q104555 继续追溯。",
+        "Q1257896 官方条目的上位声明是 physical tool，本次没有看到条目对 Q104555 的直接子类声明，不能把语义上的宽窄当已证实的 P279 关系。",
+        "人工确认是否用更精确的 Q1257896 作为待批准映射，以及 Q104555 应只保留为原始 Q 还是另保留为广义关联。"
+      ],
+      "rationale": "初审与反证意见分歧，保留初审建议供人工比较。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "task_type": "SPEC_QA",
+      "role": "Arbiter",
+      "decision": "pass",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": true,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "pending"
+        },
+        {
+          "role": "SpecJudge",
+          "decision": "pass"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:ruler_clear_flat",
+        "db:spec:236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+        "db:evidence:103"
+      ],
+      "counterexamples": [
+        "现有 300 mm 量程与 315 mm 外包络并不矛盾，不能以数字差异推断事实冲突。",
+        "透灰材质并不能证明墨线边、圆形孔和实体款式是同一个目录产品。",
+        "若把 300 mm 刻度当成端到端长度，或把它换成可弯折软尺，便与本稿约束冲突。"
+      ],
+      "affected_ids": [
+        "C174",
+        "ruler_clear_flat"
+      ],
+      "unresolved_questions": [
+        "校对原目录第 148 页的具体型号、墨线边和挂孔。",
+        "若实际型号证明不含挂孔，明确其是否为合理设计设定或移除。",
+        "原链接大 PDF 超抓取限制，人工可回检实际颜色及挂孔图；相似 04-30F 与指定 04-30S 不宜互证全部细节。"
+      ],
+      "rationale": "初审与反证意见分歧，保留初审建议供人工比较。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "task_type": "SPEC_QA",
+      "role": "Arbiter",
+      "decision": "pass",
+      "rule_version": "draft-20261123",
+      "db_snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "state": "human_required",
+      "requires_human": true,
+      "conflict": true,
+      "independent_decisions": [
+        {
+          "role": "Skeptic",
+          "decision": "needs_changes"
+        },
+        {
+          "role": "SpecJudge",
+          "decision": "pass"
+        }
+      ],
+      "evidence_ids": [
+        "db:asset:waffle_iron_square",
+        "db:spec:0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+        "db:evidence:38"
+      ],
+      "counterexamples": [
+        "产品页说明有锁盖，但这不能决定是前锁翻转、滑动或弹性卡扣，也不能证明可开到任何角度。",
+        "能制作四份食品说明是真实功能，模型仍需明确只定义开合和锁定等刚体动作。",
+        "如果模型需模拟加热、膨胀或烘烤，这份只写解锁翻盖和合盖的规格不支持相关功能。"
+      ],
+      "affected_ids": [
+        "C1096",
+        "waffle_iron_square"
+      ],
+      "unresolved_questions": [
+        "用原厂图或可定位设计设定确认锁件自由度、开盖角限及手柄与锁件间隙。",
+        "订正包络已注明约值但未明确有来源或为建模设定的问题。",
+        "进一步量测开盖限位或锁件动作时注明估值依据，避免直接把外包络当厂商标称。"
+      ],
+      "rationale": "初审与反证意见分歧，保留初审建议供人工比较。",
+      "cost_usd": null,
+      "cost_status": "unmetered"
+    }
+  ],
+  "provider_cost_usd": null,
+  "cost_status": "Codex 子 Agent 调用真实发生，接口未返回逐次账单"
+}

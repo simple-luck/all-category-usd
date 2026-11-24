@@ -1,5 +1,0 @@
-{"line":1,"name":"穿衣镜","id":"C1016","decision":"新增","reason":"家庭玄关更衣、归置和日常防虫复查。穿衣镜按功能归属，墙面装饰镜按装饰用途归属。","node":{"id":"C1016","parent_id":"C008","name":"穿衣镜","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"雨伞架","id":"C1017","decision":"新增","reason":"家庭玄关更衣、归置和日常防虫复查。穿衣镜按功能归属，墙面装饰镜按装饰用途归属。","node":{"id":"C1017","parent_id":"C008","name":"雨伞架","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"鞋拔","id":"C1018","decision":"新增","reason":"家庭玄关更衣、归置和日常防虫复查。穿衣镜按功能归属，墙面装饰镜按装饰用途归属。","node":{"id":"C1018","parent_id":"C008","name":"鞋拔","status":"confirmed","aliases":"鞋拔子","note":""}}
-{"line":4,"name":"家庭防虫用具","id":"C1019","decision":"新增","reason":"家庭玄关更衣、归置和日常防虫复查。穿衣镜按功能归属，墙面装饰镜按装饰用途归属。","node":{"id":"C1019","parent_id":"C008","name":"家庭防虫用具","status":"pending","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":"家庭玄关更衣、归置和日常防虫复查。穿衣镜按功能归属，墙面装饰镜按装饰用途归属。"}

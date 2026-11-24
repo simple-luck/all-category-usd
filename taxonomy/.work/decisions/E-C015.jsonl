@@ -1,6 +1,0 @@
-{"line":1,"name":"家居灯具","id":"C777","decision":"新增","reason":"按照明装置的典型使用位置与方式识别台灯、落地灯、吸顶灯、吊灯、壁灯等完整物品。","node":{"id":"C777","parent_id":"C015","name":"家居灯具","status":"pending","aliases":"","note":""}}
-{"line":2,"name":"计时摆设","id":"C778","decision":"新增","reason":"按家中摆放及使用方式识别挂钟、桌面闹钟、落地钟及沙漏等；专用烹饪计时器归餐厨用具，可穿戴计时装置另归其专类。","node":{"id":"C778","parent_id":"C015","name":"计时摆设","status":"pending","aliases":"","note":""}}
-{"line":3,"name":"装饰摆件","id":"C779","decision":"新增","reason":"按独立陈列的装饰对象识别花瓶、烛台、装饰雕塑、仿真植物等，限形态稳定的对象。","node":{"id":"C779","parent_id":"C015","name":"装饰摆件","status":"pending","aliases":"","note":""}}
-{"line":4,"name":"墙面装饰用品","id":"C780","decision":"新增","reason":"按独立展示或装框的墙面对象识别装框挂画、墙面饰牌、壁挂相框、悬挂式装饰镜等；主要用于梳妆照面的镜子建议放家居日用品。","node":{"id":"C780","parent_id":"C015","name":"墙面装饰用品","status":"pending","aliases":"","note":""}}
-{"line":5,"name":"镜子、相框与书挡","decision":"已覆盖","reason":"单一相框类归装饰摆件，可挂可摆；穿衣镜归家居日用品，墙饰镜归墙面装饰，书挡归文具。由场景复查当批执行。"}
-{"line":6,"decision":"完成","remaining":[],"review":""}

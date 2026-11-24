@@ -1,5 +1,0 @@
-{"line":1,"name":"运动头盔","id":"C705","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C705","parent_id":"C144","name":"运动头盔","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"硬壳运动护膝","id":"C706","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C706","parent_id":"C144","name":"硬壳运动护膝","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"硬壳运动护肘","id":"C707","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C707","parent_id":"C144","name":"硬壳运动护肘","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"护齿器","id":"C708","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C708","parent_id":"C144","name":"护齿器","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

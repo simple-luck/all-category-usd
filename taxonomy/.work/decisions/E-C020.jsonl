@@ -1,6 +1,0 @@
-{"line":1,"name":"弦乐器","id":"C944","decision":"新增","reason":"按直接拨弦、擦弦或击弦的演奏方式展开，例如吉他、尤克里里、小提琴、二胡和扬琴。演奏者通过键盘控制发声的乐器归键盘乐器。","node":{"id":"C944","parent_id":"C020","name":"弦乐器","status":"pending","aliases":"","note":""}}
-{"line":2,"name":"管乐器","id":"C945","decision":"新增","reason":"按直接吹气及管体、簧片或吹口产生音高的演奏方式展开，例如长笛、单簧管、小号、竖笛和口琴。","node":{"id":"C945","parent_id":"C020","name":"管乐器","status":"pending","aliases":"","note":""}}
-{"line":3,"name":"键盘乐器","id":"C946","decision":"新增","reason":"按键盘作为主要演奏界面展开，例如钢琴、电子琴和带键盘的手风琴，可覆盖不同发声原理。注重日常家庭、教室可摆放的完整乐器。","node":{"id":"C946","parent_id":"C020","name":"键盘乐器","status":"pending","aliases":"","note":""}}
-{"line":4,"name":"打击乐器","id":"C947","decision":"新增","reason":"按敲、拍、摇或擦等演奏方式展开，例如架子鼓、手鼓、三角铁、响板和木琴。玩具按实际用途判定，能够作为正常演奏乐器使用的入本支。","node":{"id":"C947","parent_id":"C020","name":"打击乐器","status":"pending","aliases":"","note":""}}
-{"line":5,"name":"钢琴和手风琴的操作归属","decision":"已覆盖","reason":"钢琴和键盘式手风琴按主要演奏界面归键盘乐器；直接吹奏的口琴归管乐器。"}
-{"line":6,"decision":"完成","remaining":["以主要演奏界面优先的重叠裁定待主控确认。"],"review":""}

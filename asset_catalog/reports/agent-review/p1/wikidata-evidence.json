@@ -1,0 +1,28 @@
+[
+  {
+    "qcode":"Q104555","url":"https://www.wikidata.org/wiki/Q104555",
+    "retrieved_at":"2026-11-23T12:29:35Z","status":"pending_review","method":"Codex web tool, Wikidata entity page",
+    "label":"ruler","description":"用于沿直线画线或测量距离的工具",
+    "subclass_of":["Q2041172"],"instance_of":[],
+    "claim_scope":"摘录 P279 中的 measuring instrument，未穷举声明。"
+  },
+  {
+    "qcode":"Q1257896","url":"https://www.wikidata.org/wiki/Q1257896",
+    "retrieved_at":"2026-11-23T12:29:35Z","status":"pending_review","method":"Codex web tool, Wikidata entity page",
+    "label":"scale ruler","description":"用于按固定比例测量的工具",
+    "subclass_of":["Q39546"],"instance_of":["Q2041172"],
+    "claim_scope":"P31 measuring instrument；P279 physical tool。覆盖范围仍待业务裁定。"
+  },
+  {
+    "qcode":"Q694311","url":"https://www.wikidata.org/wiki/Q694311",
+    "retrieved_at":"2026-11-23T12:30:00Z","status":"pending_review","method":"Codex web tool, Wikidata entity page",
+    "label":"lunch box","description":"用于携带餐食的容器",
+    "subclass_of":["Q60739826"],"instance_of":[]
+  },
+  {
+    "qcode":"Q4492","url":"https://www.wikidata.org/wiki/Q4492",
+    "retrieved_at":"2026-11-23T12:30:00Z","status":"pending_review","method":"Codex web tool, Wikidata entity page",
+    "label":"optical disc drive","description":"使用光学方式读取或写入数据的磁盘驱动装置",
+    "subclass_of":[],"instance_of":[],"claim_scope":"本次缓存摘录英文标签和描述，未编码 P279。"
+  }
+]

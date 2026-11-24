@@ -1,8 +1,0 @@
-{"action":"add","parent_id":"C038","name":"猫抓板","aliases":["猫挠板"],"expand":false,"reason":"提供固定抓挠面。"}
-{"action":"add","parent_id":"C038","name":"逗猫棒","aliases":[],"expand":false,"reason":"握持刚性长杆引导追扑。"}
-{"action":"add","parent_id":"C038","name":"宠物玩具球","aliases":[],"expand":false,"reason":"以滚动或抛接供宠物追逐，限形态稳定的主体。"}
-{"action":"add","parent_id":"C038","name":"宠物飞盘","aliases":[],"expand":false,"reason":"以飞行投接供宠物追逐，限形态稳定的主体。"}
-{"action":"add","parent_id":"C038","name":"宠物咬嚼玩具","aliases":[],"expand":false,"reason":"以咬嚼为主要用途，限形态稳定的不可食用玩具。"}
-{"action":"add","parent_id":"C038","name":"宠物漏食玩具","aliases":[],"expand":false,"reason":"由宠物拨动、推滚或翻找以取得食物，以玩耍为主。"}
-{"action":"add","parent_id":"C038","name":"宠物跑轮","aliases":[],"expand":false,"reason":"宠物在轮面踏跑并带动轮体旋转。"}
-{"action":"done","parent_id":"C038","remaining":[]}

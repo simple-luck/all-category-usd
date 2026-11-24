@@ -1,6 +1,0 @@
-{"action":"add","parent_id":"C020","name":"弦乐器","aliases":[],"expand":true,"reason":"按直接拨弦、擦弦或击弦的演奏方式展开，例如吉他、尤克里里、小提琴、二胡和扬琴。演奏者通过键盘控制发声的乐器归键盘乐器。"}
-{"action":"add","parent_id":"C020","name":"管乐器","aliases":[],"expand":true,"reason":"按直接吹气及管体、簧片或吹口产生音高的演奏方式展开，例如长笛、单簧管、小号、竖笛和口琴。"}
-{"action":"add","parent_id":"C020","name":"键盘乐器","aliases":[],"expand":true,"reason":"按键盘作为主要演奏界面展开，例如钢琴、电子琴和带键盘的手风琴，可覆盖不同发声原理。注重日常家庭、教室可摆放的完整乐器。"}
-{"action":"add","parent_id":"C020","name":"打击乐器","aliases":[],"expand":true,"reason":"按敲、拍、摇或擦等演奏方式展开，例如架子鼓、手鼓、三角铁、响板和木琴。玩具按实际用途判定，能够作为正常演奏乐器使用的入本支。"}
-{"action":"review","parent_id":"C020","name":"钢琴和手风琴的操作归属","reason":"钢琴同时符合弦鸣原理，手风琴同时符合气流驱动簧片原理。建议统一以主要演奏界面优先，二者尽数归键盘乐器，弦乐与管乐下保留以直接演奏动作控制的类别。https://www.walmart.com/browse/musical-instruments/musical-instruments/7796869_1858837"}
-{"action":"done","parent_id":"C020","remaining":["以主要演奏界面优先的重叠裁定待主控确认。"]}

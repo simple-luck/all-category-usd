@@ -12,6 +12,7 @@ import {pilot,publish,render} from '../src/delivery.mjs';
 import {lookup} from '../src/wikidata.mjs';
 import {auditQ} from '../src/q-audit.mjs';
 import {auditTree} from '../src/tree-audit.mjs';
+import {migrateTreeReview} from '../src/tree-migration.mjs';
 
 const source = readFileSync(new URL('../../docs/category_tree (2)(2).html',import.meta.url));
 function fixture(t) {
@@ -143,6 +144,30 @@ test('全树审查逐组覆盖，Q 候选仍待审，重复信号不改变主库
   assert.equal(get(db,"SELECT count(*) n FROM q_mappings WHERE origin='delivery'").n,0);
   assert.deepEqual(auditTree(db,out),result);
 });
+test('审查迁移只重组现行目录，保留历史、Q 审批与款式数量',t => {
+  const {db,out}=fixture(t);
+  const baseline=importLegacy(db,source);
+  propose(db,out,out);
+  const preview=migrateTreeReview(db);
+  assert.equal(preview.state,'preview');
+  assert.equal(preview.changes.length,10);
+  assert.equal(get(db,"SELECT parent_id FROM category_nodes WHERE id='C1825'").parent_id,'C042');
+  assert.equal(get(db,"SELECT count(*) n FROM reviews").n,0);
+  const applied=migrateTreeReview(db,{apply:true});
+  assert.equal(applied.state,'applied');
+  assert.equal(get(db,"SELECT parent_id FROM category_nodes WHERE id='C1825'").parent_id,'C041');
+  assert.equal(get(db,"SELECT name FROM category_nodes WHERE id='C450'").name,'碗');
+  assert.equal(get(db,"SELECT approved_target FROM category_mappings WHERE legacy_id='C187'").approved_target,'C450');
+  assert.equal(get(db,"SELECT parent_id FROM category_nodes WHERE id='C187'").parent_id,'C037');
+  assert.equal(get(db,"SELECT count(*) n FROM q_mappings WHERE origin='delivery'").n,0);
+  assert.equal(get(db,"SELECT count(*) n FROM q_mappings WHERE origin='tree_review_candidate' AND verification='unchecked'").n,applied.pending_q_candidates);
+  assert.equal(get(db,'SELECT count(*) n FROM taxonomy_revision_overlaps').n,18);
+  auditTree(db,out);
+  assert.match(readFileSync(join(out,'q_search_queue.csv'),'utf8'),/"C450".*"Q153988","通用碗候选，交付待审"/);
+  assert.deepEqual(verifyPreservation(db),baseline);
+  assert.equal(migrateTreeReview(db,{apply:true}).state,'already_applied');
+  assert.equal(get(db,'SELECT count(*) n FROM reviews').n,10);
+});
 test('确认的目录整理可重放，搅拌机款式共用 Q，登高凳等待交付 Q 审查',t => {
   const {db,out} = fixture(t);
   const baseline = importLegacy(db,source);
@@ -272,6 +297,11 @@ test('P5–P7 隔离最小试点、按哈希验收、版本失效、渲染和发
   const snapshot=JSON.parse(html.match(/id="snapshot" type="application\/json">([\s\S]+?)<\/script>/)[1]);
   assert.equal(snapshot.counts.published,1);
   assert.equal(snapshot.pilot.length,1);
+  assert.deepEqual(snapshot.coverage,{types:1,with_specs:1});
+  const specPage=readFileSync(join(site,snapshot.assets[0].spec_path),'utf8');
+  assert.match(specPage,/<h2>关键约束<\/h2>/);
+  assert.match(specPage,/平底维持稳定/);
+  assert.match(specPage,/查看原始 Markdown/);
   const updated=md(a.id,'新版本描述一件具有稳定形态的刚体物品，并记录了修改。');
   assert.equal(addSpec(db,a.id,updated),2);
   assert.equal(addSpec(db,a.id,updated),2);

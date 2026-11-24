@@ -1,5 +1,0 @@
-{"line":1,"name":"家用割草机","id":"C794","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C794","parent_id":"C771","name":"家用割草机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"绿篱机","id":"C795","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C795","parent_id":"C771","name":"绿篱机","status":"confirmed","aliases":"修篱机","note":""}}
-{"line":3,"name":"吹叶机","id":"C796","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C796","parent_id":"C771","name":"吹叶机","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"草坪修边机","id":"C797","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C797","parent_id":"C771","name":"草坪修边机","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

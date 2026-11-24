@@ -1,5 +1,0 @@
-{"line":1,"name":"挂锁","id":"C752","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C752","parent_id":"C151","name":"挂锁","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"自行车锁","id":"C753","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C753","parent_id":"C151","name":"自行车锁","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"门锁","id":"C754","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C754","parent_id":"C151","name":"门锁","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"密码钥匙盒","id":"C755","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C755","parent_id":"C151","name":"密码钥匙盒","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

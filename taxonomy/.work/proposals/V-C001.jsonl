@@ -1,4 +1,0 @@
-{"action":"add","parent_id":"C001","name":"计算器","aliases":[],"expand":false,"reason":"课堂及家庭学习中可独立按键使用的计算设备。目录有基本和绘图计算器，可先在通用对象层停止，按键布局和计算能力留待各款。","note":"限独立使用的整机。"}
-{"action":"add","parent_id":"C001","name":"美术绘画用具","aliases":[],"expand":true,"reason":"课堂要求承托画面、调色和上色，宜从相同口径补画架、调色盘、绘画笔刷等整件用具。","note":"以美术绘画中的承托、调色或施画用具为主。水彩笔、蜡笔和彩色铅笔随笔类。"}
-{"action":"review","parent_id":"C001","name":"书挡","suggested_parent_id":"C024","reason":"主站列 Bookends。当前文具收纳用品 C024 下已有笔筒、铅笔盒和桌面文件托盘，书挡是用于支撑成排书籍的独立用品，建议按收纳功能挂入 C024，标准名「书挡」、别名「书立」。https://www.walmart.com/c/kp/products-school"}
-{"action":"done","parent_id":"C001","remaining":["派发美术绘画用具子类任务并在文具收纳用品 C024 单独补入书挡。"]}

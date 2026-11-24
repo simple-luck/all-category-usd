@@ -52,3 +52,16 @@ node asset_catalog/catalog.mjs publish --out asset_catalog/data/exports/pilot_01
 ```
 
 `validate` 允许登记后尚未编写规格的候选，`--strict` 将已批准候选的发布前阻断项报告为失败。发布到新的版本目录，已发布目录可用同一命令复核清单和哈希。新版本或撤销审批使当前计数回退，历史发布保留以供追溯。
+
+## 扩展目录审查批次
+
+每批计划在 `data/reviews` 保存一个 JSON，在 `data/migrations` 保存同名 SQL。以现有 [迁移计划](../data/reviews/tree_review_20261122.json) 为例，`changes` 写稳定 ID、预期的 `oldParent`、要调整的名称、父级、类型或映射目标，以及已确认的理由。不同批次使用各自的 `revision`。需要使用新版证据表时，通过计划里的 `inputs.families`、`inputs.proposals`、`inputs.overlaps` 指向本批次使用的 TSV 文件。
+
+没有 `--apply` 时命令只读检查并输出前后差异。审批后加 `--apply` 提交。建议在正式提交前用 `--db` 指向备份副本演练。已应用的批次由输入哈希锁定，后续调整采用新批次。分类结构、Q 候选和交付审核分别记录。
+
+```powershell
+node asset_catalog/catalog.mjs migrate-tree-review --revision tree_review_20261122 --out asset_catalog/reports/tree-migration-preview.json
+node asset_catalog/catalog.mjs migrate-tree-review --revision tree_review_20261122 --apply --out asset_catalog/reports/tree-migration-applied.json
+node asset_catalog/catalog.mjs audit-tree
+node asset_catalog/catalog.mjs render-site
+```

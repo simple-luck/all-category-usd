@@ -1,8 +1,0 @@
-{"line":1,"name":"餐盘","id":"C449","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C449","parent_id":"C103","name":"餐盘","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"饭碗","id":"C450","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C450","parent_id":"C103","name":"饭碗","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"汤碗","id":"C451","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C451","parent_id":"C103","name":"汤碗","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"盛菜盆","id":"C452","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C452","parent_id":"C103","name":"盛菜盆","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"沙拉碗","id":"C453","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C453","parent_id":"C103","name":"沙拉碗","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"上菜托盘","id":"C454","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C454","parent_id":"C103","name":"上菜托盘","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"酱料碟","id":"C455","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C455","parent_id":"C103","name":"酱料碟","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

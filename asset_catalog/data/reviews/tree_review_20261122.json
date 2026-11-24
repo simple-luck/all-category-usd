@@ -1,0 +1,16 @@
+{
+  "revision": "tree-review-20261122",
+  "approval_basis": "用户要求按审查规则和修改重构 SQLite；食盆、水碗以普通碗的结构归属为准；原始 Q 与边界例外保留审查。",
+  "changes": [
+    {"id":"C037","oldParent":"C002","name":"宠物喂饮与储粮用具","kind":"group","reason":"导航范围明确覆盖喂食、供水和储粮。"},
+    {"id":"C450","oldParent":"C103","name":"碗","kind":"object_type","reason":"复用饭碗旧 ID 作为通用碗，盛饭或宠物喂饮作为用途。"},
+    {"id":"C187","oldParent":"C037","kind":"legacy_subtype","target":"C450","subtype":"宠物喂饮","reason":"普通食盆、水碗可归通用碗；保留旧宠物目录中的索引，设备与组件边界另审。"},
+    {"id":"C188","oldParent":"C037","kind":"object_type","reason":"具供水机构的完整饮水器。"},
+    {"id":"C189","oldParent":"C037","kind":"object_type","reason":"主动定时、定量或识别给粮的完整设备。"},
+    {"id":"C190","oldParent":"C037","kind":"object_type","reason":"栖杆、啄食口和笼装等形成专用结构。"},
+    {"id":"C1473","oldParent":"C037","kind":"object_type","reason":"储藏为主功能；与 C475 的通用容器继续按实物去重。"},
+    {"id":"C1474","oldParent":"C037","kind":"object_type","reason":"夹装及定向落料为鱼缸专用结构。"},
+    {"id":"C1825","oldParent":"C042","parent":"C041","reason":"洗脚是清洁功能，款式的柔性部件范围仍待审。"},
+    {"id":"C1476","oldParent":"C043","parent":"C041","reason":"刮藻属于清洁维护，区别于过滤、加热和增氧。"}
+  ]
+}

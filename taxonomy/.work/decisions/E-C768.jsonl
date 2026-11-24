@@ -1,4 +1,0 @@
-{"line":1,"name":"花盆","id":"C781","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C781","parent_id":"C768","name":"花盆","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"育苗盘","id":"C782","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C782","parent_id":"C768","name":"育苗盘","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"花槽","id":"C783","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C783","parent_id":"C768","name":"花槽","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

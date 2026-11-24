@@ -1,0 +1,143 @@
+[
+  {
+    "case_id": "CATEGORY_SEMANTICS:C021",
+    "role": "TaxonomyJudge",
+    "decision": "keep",
+    "evidence_ids": [
+      "db:category:C021",
+      "db:evidence:117",
+      "db:evidence:105",
+      "db:evidence:122"
+    ],
+    "counterexamples": [
+      "三种荧光笔的外形或液窗差异可作款式；压动或摇动出芯的机械铅笔、固定石墨芯和无笔身的粉笔不能仅按外观统一成同一交付物品类型。"
+    ],
+    "affected_ids": [
+      "C021",
+      "C059",
+      "C060",
+      "C061",
+      "C062",
+      "C063",
+      "C064",
+      "C065",
+      "C066",
+      "C067",
+      "C068",
+      "C069",
+      "C070",
+      "C071",
+      "C072",
+      "highlighter_flat_mini",
+      "highlighter_flat_wide",
+      "highlighter_liquid_window",
+      "pencil_carpenter_flat",
+      "pencil_eraser_tip",
+      "pencil_hexagonal",
+      "pencil_jumbo_triangle",
+      "real_b_shaker_clip_lock_pencil"
+    ],
+    "unresolved_questions": [
+      "若普通圆珠笔与走珠笔的口径按墨水选型区分，须明确共同实体或真实结构差异及去重边界。",
+      "毛笔、粉笔和蜡笔是否都留在同一导航层，需与绘画工具路径一起复核。"
+    ],
+    "rationale": "保留 C021 为覆盖书写、标记、描绘器具的导航组。卡片显示七份规格实际落在荧光笔和固定芯铅笔，另有出芯机构原型。结构与独立用途的差异发生在子类型或款式层，父节点本身作为交付类型会把现有落点及用途区别揉在一起。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SCOPE_BOUNDARY:C1121",
+    "role": "PolicyJudge",
+    "decision": "pending",
+    "evidence_ids": [
+      "db:category:C1121"
+    ],
+    "counterexamples": [
+      "带独立硬壳、电池和联网功能的随身热点设备可能有独立建模价值；手机中的热点开关只是功能，不能另计物品。"
+    ],
+    "affected_ids": [
+      "C1121"
+    ],
+    "unresolved_questions": [
+      "类别是否专指独立移动热点硬件？",
+      "是否应排除手机共享网络功能、运营商服务和作为场景提供的无线接入点？",
+      "补充面向普通使用者的独立实物样例。"
+    ],
+    "rationale": "节点无子类、关联资产或实物证据，名称不能区分实体和通信功能。先收窄范围到独立消费级硬件再判断可纳入。",
+    "requires_human": true
+  },
+  {
+    "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+    "role": "OntologyVerifier",
+    "decision": "exact",
+    "evidence_ids": [
+      "db:category:C178",
+      "db:asset:ruler_triangular_scale",
+      "db:spec:1f097d2de86e2d73f44c889a64a91242487effcaddf80c9a2cf0669d692f8cc6",
+      "db:q:55",
+      "db:q:1486",
+      "db:evidence:104"
+    ],
+    "counterexamples": [
+      "普通直尺也有直边与刻线，但不一定支持固定比例换算；模型的三棱形只描述此资产款式，也不要求 Wikidata 项目只包括三棱结构。"
+    ],
+    "affected_ids": [
+      "C178",
+      "ruler_triangular_scale"
+    ],
+    "unresolved_questions": [
+      "由人工复核是否选择更具体的 Q1257896 为此款交付 Q，原稿 Q104555 继续追溯。",
+      "Q1257896 官方条目的上位声明是 physical tool，本次没有看到条目对 Q104555 的直接子类声明，不能把语义上的宽窄当已证实的 P279 关系。"
+    ],
+    "rationale": "2026-11-23 查阅 Wikidata 官方条目 https://www.wikidata.org/wiki/Q1257896 和 https://www.wikidata.org/wiki/Q104555。前者是按固定比例测量的 scale ruler，后者是描画或测量直线距离的泛指 ruler。Spec 明列编号1的六种比例固定刻线，故就本资产而言建议 Q1257896 为语义准确候选，Q104555 为较宽的既有描述，保持原稿、参考与交付记录分离。",
+    "requires_human": true
+  },
+  {
+    "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+    "role": "IdentityJudge",
+    "decision": "variant",
+    "evidence_ids": [
+      "db:asset:coffee_grinder_cradle",
+      "db:asset:coffee_grinder_doser",
+      "db:spec:9c1be440b5798a74f0c2535f49e04ac1211f28458d12080bf0c68f5f72727697",
+      "db:spec:9704e74024d7171cc7d05775ad517dd83df252b9cf41383b72268436ee91003a",
+      "db:evidence:24",
+      "db:evidence:25"
+    ],
+    "counterexamples": [
+      "两者均有前托叉与可插拔滤杯，不能凭交互相似就合并。Rocky SD 的直落操作也不能代替带机械分粉仓的 Rocky 作证。"
+    ],
+    "affected_ids": [
+      "C1101",
+      "coffee_grinder_cradle",
+      "coffee_grinder_doser"
+    ],
+    "unresolved_questions": [
+      "检查人工最终选择的 Rocky 实物图只属于带分粉杆型号；估算外形尺寸应与真实量测含义区分。"
+    ],
+    "rationale": "同类但有可建模的机构差异。2026-11-23 原厂 https://www.breville.com/en-us/product/bcg820 描述直接研磨落入滤杯，https://www.ranciliogroupna.com/wp-content/uploads/2025/07/46900111_MA_Rocky_AK_2023-01.pdf 的 Rocky 操作节描述把滤杯放到托叉后搬动分粉拨杆。独立分粉仓与绕轴侧拨会增加一个物理部件及运动链，建议为同类不同款。",
+    "requires_human": true
+  },
+  {
+    "case_id": "SPEC_QA:food_processor_spiral@1",
+    "role": "SpecJudge",
+    "decision": "needs_changes",
+    "evidence_ids": [
+      "db:asset:food_processor_spiral",
+      "db:spec:f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+      "db:evidence:8"
+    ],
+    "counterexamples": [
+      "如果只交付无动力展示模型，应明确切刀只可拆卸或仅表示静态位置；如果交付会动的机构，需要定义轴、固定承盘与切刀的相对运动。"
+    ],
+    "affected_ids": [
+      "C494",
+      "food_processor_spiral"
+    ],
+    "unresolved_questions": [
+      "是否需要模拟刀具旋转？如需要，给出与电机轴、固定承盘、锁盖状态和推棒底限的约束。",
+      "查明附件是否可直接向上取出且先于承盘，区分原厂装配流程和本资产的建模动作。"
+    ],
+    "rationale": "现有正文有外包络、推棒和拆卸步骤，关键约束也写明固定承盘。2026-11-23 核对原厂 https://useandcares.hamiltonbeach.com/files/840340902.pdf 物理第5页，盘耳对齐、小孔对电机轴以及切刀入工作孔都有装配证据。当前将刀具运动只写在参考依据，交互段不说明该运动是否建模。建议把运动、刚体限位和不模拟切削的范围写入正文后复审。",
+    "requires_human": true
+  }
+]

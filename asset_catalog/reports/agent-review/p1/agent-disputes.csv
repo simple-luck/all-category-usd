@@ -1,0 +1,4 @@
+﻿case_id,state,opinions,issues
+"QCODE_VALIDITY:ruler_triangular_scale","human_required","OntologyVerifier=exact；Skeptic=pending","由人工复核是否选择更具体的 Q1257896 为此款交付 Q，原稿 Q104555 继续追溯。；Q1257896 官方条目的上位声明是 physical tool，本次没有看到条目对 Q104555 的直接子类声明，不能把语义上的宽窄当已证实的 P279 关系。；人工确认是否用更精确的 Q1257896 作为待批准映射，以及 Q104555 应只保留为原始 Q 还是另保留为广义关联。"
+"SPEC_QA:ruler_clear_flat@1","human_required","Skeptic=pending；SpecJudge=pass","校对原目录第 148 页的具体型号、墨线边和挂孔。；若实际型号证明不含挂孔，明确其是否为合理设计设定或移除。；原链接大 PDF 超抓取限制，人工可回检实际颜色及挂孔图；相似 04-30F 与指定 04-30S 不宜互证全部细节。"
+"SPEC_QA:waffle_iron_square@1","human_required","Skeptic=needs_changes；SpecJudge=pass","用原厂图或可定位设计设定确认锁件自由度、开盖角限及手柄与锁件间隙。；订正包络已注明约值但未明确有来源或为建模设定的问题。；进一步量测开盖限位或锁件动作时注明估值依据，避免直接把外包络当厂商标称。"

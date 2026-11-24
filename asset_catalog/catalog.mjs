@@ -8,6 +8,7 @@ import {duplicateQueue,pilot,publish,quality,render} from './src/delivery.mjs';
 import {lookup} from './src/wikidata.mjs';
 import {auditQ} from './src/q-audit.mjs';
 import {auditTree} from './src/tree-audit.mjs';
+import {migrateTreeReview} from './src/tree-migration.mjs';
 
 const root=dirname(fileURLToPath(import.meta.url));
 const defaults={db:join(root,'data','catalog.sqlite'),raw:join(root,'data','raw'),reports:join(root,'reports'),
@@ -18,7 +19,8 @@ const specs={
   validate:['db','out','reviews','strict'], 'render-site':['db','out'], 'pilot-sample':['db','out','seed','input'],
   'stage-candidates':['db','input','batch'], 'add-spec':['db','input','id'],
   'review-import':['db','input','reviewer'], publish:['db','out','dry-run','report'],
-  'q-lookup':['qcodes','cache','online'], 'audit-q':['db','out'], 'audit-tree':['db','out']
+  'q-lookup':['qcodes','cache','online'], 'audit-q':['db','out'], 'audit-tree':['db','out'],
+  'migrate-tree-review':['db','out','apply','revision']
 };
 const [command,...args]=process.argv.slice(2);
 if (!command || command==='--help' || args.includes('--help')) {
@@ -38,7 +40,7 @@ try {
   for (let i=0;i<args.length;i++) {
     const arg=args[i], key=arg.slice(2);
     check(arg.startsWith('--') && specs[command].includes(key) && !Object.hasOwn(options,key),'未知或重复参数 '+arg);
-    options[key]=['strict','dry-run','online'].includes(key) ? true : args[++i];
+    options[key]=['strict','dry-run','online','apply'].includes(key) ? true : args[++i];
     check(options[key] && (options[key]===true || !options[key].startsWith('--')),'缺少参数值 '+arg);
   }
   const input=() => {
@@ -65,6 +67,12 @@ try {
   } else if (command==='audit-tree') {
     db=open(options.db ?? defaults.db,{readOnly:true});
     result=auditTree(db,options.out ?? join(defaults.reports,'tree-audit'));
+  } else if (command==='migrate-tree-review') {
+    const path=options.db ?? defaults.db;
+    check(readFileSync(path).subarray(0,16).toString()==='SQLite format 3\0','需要已初始化 SQLite 主库');
+    db=open(path,{readOnly:!options.apply});
+    result=migrateTreeReview(db,{apply:options.apply,revision:options.revision});
+    if (options.out) write(options.out,JSON.stringify(result,null,2)+'\n');
   } else {
     const path=options.db ?? defaults.db;
     const initializing=['init-db','import-legacy'].includes(command);

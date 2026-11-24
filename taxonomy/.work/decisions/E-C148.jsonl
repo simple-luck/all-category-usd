@@ -1,8 +1,0 @@
-{"line":1,"name":"家用电钻","id":"C734","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C734","parent_id":"C148","name":"家用电钻","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"电动螺丝刀","id":"C735","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C735","parent_id":"C148","name":"电动螺丝刀","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"电动打磨机","id":"C736","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C736","parent_id":"C148","name":"电动打磨机","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"家用电锯","id":"C737","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C737","parent_id":"C148","name":"家用电锯","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"电烙铁","id":"C738","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C738","parent_id":"C148","name":"电烙铁","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"热风枪","id":"C739","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C739","parent_id":"C148","name":"热风枪","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"热熔胶枪","id":"C740","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C740","parent_id":"C148","name":"热熔胶枪","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

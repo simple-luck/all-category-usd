@@ -1,8 +1,0 @@
-{"line":1,"name":"插线板","id":"C756","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C756","parent_id":"C152","name":"插线板","status":"confirmed","aliases":"排插","note":""}}
-{"line":2,"name":"插头转换器","id":"C757","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C757","parent_id":"C152","name":"插头转换器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"充电器","id":"C758","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C758","parent_id":"C152","name":"充电器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"干电池","id":"C759","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C759","parent_id":"C152","name":"干电池","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"墙面开关","id":"C760","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C760","parent_id":"C152","name":"墙面开关","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"墙面插座","id":"C761","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C761","parent_id":"C152","name":"墙面插座","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"家用配电箱","id":"C762","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C762","parent_id":"C152","name":"家用配电箱","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

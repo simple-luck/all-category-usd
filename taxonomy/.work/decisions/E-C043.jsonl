@@ -1,5 +1,0 @@
-{"line":1,"name":"水族过滤器","id":"C205","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C205","parent_id":"C043","name":"水族过滤器","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"水族加热器","id":"C206","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C206","parent_id":"C043","name":"水族加热器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"水族增氧泵","id":"C207","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C207","parent_id":"C043","name":"水族增氧泵","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"水族灯","id":"C208","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C208","parent_id":"C043","name":"水族灯","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

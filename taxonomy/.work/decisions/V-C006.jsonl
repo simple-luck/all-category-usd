@@ -1,2 +1,0 @@
-{"line":1,"name":"家用缝纫机","id":"C1025","decision":"新增","reason":"家庭衣物日常维护复查。保留整机物品类。","node":{"id":"C1025","parent_id":"C006","name":"家用缝纫机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"decision":"完成","remaining":[],"review":"家庭衣物日常维护复查。保留整机物品类。"}

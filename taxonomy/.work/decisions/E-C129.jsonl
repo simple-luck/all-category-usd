@@ -1,5 +1,0 @@
-{"line":1,"name":"手动牙刷","id":"C615","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C615","parent_id":"C129","name":"手动牙刷","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"电动牙刷","id":"C616","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C616","parent_id":"C129","name":"电动牙刷","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"冲牙器","id":"C617","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C617","parent_id":"C129","name":"冲牙器","status":"confirmed","aliases":"水牙线","note":""}}
-{"line":4,"name":"刮舌器","id":"C618","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C618","parent_id":"C129","name":"刮舌器","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

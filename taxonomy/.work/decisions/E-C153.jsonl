@@ -1,6 +1,0 @@
-{"line":1,"name":"家用水龙头","id":"C763","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C763","parent_id":"C153","name":"家用水龙头","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"洗手盆","id":"C764","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C764","parent_id":"C153","name":"洗手盆","status":"confirmed","aliases":"盥洗盆","note":""}}
-{"line":3,"name":"家用坐便器","id":"C765","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C765","parent_id":"C153","name":"家用坐便器","status":"confirmed","aliases":"马桶","note":""}}
-{"line":4,"name":"淋浴喷头","id":"C766","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C766","parent_id":"C153","name":"淋浴喷头","status":"confirmed","aliases":"花洒","note":""}}
-{"line":5,"name":"门挡","id":"C767","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C767","parent_id":"C153","name":"门挡","status":"confirmed","aliases":"门楔","note":""}}
-{"line":6,"decision":"完成","remaining":[],"review":""}

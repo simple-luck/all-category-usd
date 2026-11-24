@@ -1,5 +1,0 @@
-{"line":1,"name":"挂钟","id":"C835","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C835","parent_id":"C778","name":"挂钟","status":"confirmed","aliases":"壁钟","note":""}}
-{"line":2,"name":"闹钟","id":"C836","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C836","parent_id":"C778","name":"闹钟","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"座钟","id":"C837","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C837","parent_id":"C778","name":"座钟","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"沙漏","id":"C838","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C838","parent_id":"C778","name":"沙漏","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

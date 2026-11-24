@@ -1,8 +1,0 @@
-{"action":"add","parent_id":"C123","name":"储物箱","aliases":["整理箱"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C123","name":"储物篮","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C123","name":"储物托盘","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C123","name":"分格收纳盒","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C123","name":"防潮箱","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C123","name":"药品分装盒","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C123","name":"家用保险箱","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"done","parent_id":"C123","remaining":[]}

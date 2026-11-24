@@ -1,3 +1,0 @@
-{"line":1,"name":"台历","id":"C185","decision":"新增","reason":"独立支撑摆放，与挂历区分。","node":{"id":"C185","parent_id":"C029","name":"台历","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"挂历","id":"C186","decision":"新增","reason":"垂直悬挂使用，与台历区分。","node":{"id":"C186","parent_id":"C029","name":"挂历","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":""}

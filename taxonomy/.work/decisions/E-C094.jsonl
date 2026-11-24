@@ -1,4 +1,0 @@
-{"line":1,"name":"固定式直排沙发","id":"C393","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C393","parent_id":"C094","name":"固定式直排沙发","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"固定式转角沙发","id":"C394","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C394","parent_id":"C094","name":"固定式转角沙发","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"沙发床","id":"C395","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C395","parent_id":"C094","name":"沙发床","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

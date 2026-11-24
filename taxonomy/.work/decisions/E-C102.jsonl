@@ -1,8 +1,0 @@
-{"line":1,"name":"锅铲","id":"C442","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C442","parent_id":"C102","name":"锅铲","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"汤勺","id":"C443","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C443","parent_id":"C102","name":"汤勺","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"漏勺","id":"C444","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C444","parent_id":"C102","name":"漏勺","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"食物夹","id":"C445","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C445","parent_id":"C102","name":"食物夹","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"食品温度计","id":"C446","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C446","parent_id":"C102","name":"食品温度计","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"锅垫","id":"C447","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C447","parent_id":"C102","name":"锅垫","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"捞面勺","id":"C448","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C448","parent_id":"C102","name":"捞面勺","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

@@ -1,3 +1,0 @@
-{"line":1,"name":"宠物航空箱","id":"C197","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C197","parent_id":"C040","name":"宠物航空箱","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"宠物推车","id":"C198","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C198","parent_id":"C040","name":"宠物推车","status":"confirmed","aliases":"","note":""}}
-{"line":3,"decision":"完成","remaining":[],"review":""}

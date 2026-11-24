@@ -1,9 +1,0 @@
-{"action":"add","parent_id":"C007","name":"个人计算设备","aliases":[],"expand":true,"reason":"个人能独立运行的通用信息处理终端，可拆台式电脑、笔记本电脑、平板电脑、电子书阅读器。"}
-{"action":"add","parent_id":"C007","name":"计算机外设","aliases":[],"expand":true,"reason":"部署在通用计算设备外部且具有独立交互用途，后续可拆显示器、键盘、鼠标、扫描仪、打印机及独立数据存储设备。","note":"商店专用的收银终端和条码扫描器归商用日常设备。"}
-{"action":"add","parent_id":"C007","name":"影音设备","aliases":[],"expand":true,"reason":"按播放、接收、视听呈现或音频采集功能，可拆电视机、投影仪、音箱、耳机、收音机、麦克风等。","note":"计算机显示器归计算机外设，监看或取景系统随设备类型各自归属。"}
-{"action":"add","parent_id":"C007","name":"通信与网络设备","aliases":[],"expand":true,"reason":"从日常信息联络和网络连接切分，可拆手机、固定电话、对讲机、调制解调器及路由器等。","note":"智能家居网关按网络连接功能归入，具体终端依主要用途归属。"}
-{"action":"add","parent_id":"C007","name":"摄影摄像设备","aliases":[],"expand":true,"reason":"按独立设备的主要拍摄用途区分照相机、摄像机、运动相机、网络摄像头、家用监控摄像机等。","note":"具独立成套拍摄功能的航拍无人机可在此归属，娱乐遥控飞行器归玩具。"}
-{"action":"add","parent_id":"C007","name":"游戏电子设备","aliases":[],"expand":true,"reason":"按电子游戏专用设备区分家用游戏机、掌上游戏机、游戏手柄等。","note":"通用个人电脑按计算设备归类，独立数字游戏平台附件依用途判断。"}
-{"action":"add","parent_id":"C007","name":"穿戴电子设备","aliases":[],"expand":true,"reason":"面向个人日常佩戴的独立电子整机，可拆智能手表、运动手环等。","note":"独立医学用途设备归医疗与助行用品。"}
-{"action":"review","parent_id":"C007","name":"智能家居设备","reason":"主站将 Smart home 作为导购入口，内部混有灯具、门锁、网关和摄像设备。建议按各物件的主要功能分别归属。https://www.walmart.com/browse/electronics/3944"}
-{"action":"done","parent_id":"C007","remaining":["主控复核家用监控、智能家居网关及电子游戏用与通用外设的归属。"]}

@@ -1,4 +1,0 @@
-{"line":1,"name":"饮水机","id":"C526","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C526","parent_id":"C115","name":"饮水机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"家用净水器","id":"C527","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C527","parent_id":"C115","name":"家用净水器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"家用热水器","id":"C528","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C528","parent_id":"C115","name":"家用热水器","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

@@ -1,6 +1,0 @@
-{"line":1,"name":"露营灯","id":"C695","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C695","parent_id":"C142","name":"露营灯","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"户外炉具","id":"C696","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C696","parent_id":"C142","name":"户外炉具","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"露营保冷箱","id":"C697","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C697","parent_id":"C142","name":"露营保冷箱","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"野餐篮","id":"C698","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C698","parent_id":"C142","name":"野餐篮","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"防风点火器","id":"C699","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C699","parent_id":"C142","name":"防风点火器","status":"confirmed","aliases":"","note":""}}
-{"line":6,"decision":"完成","remaining":[],"review":""}

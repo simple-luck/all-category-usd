@@ -1,3 +1,0 @@
-{"line":1,"name":"相框","id":"C840","decision":"已覆盖","reason":"复查装饰物和独立容器的主要用途。","previous":{"id":"C840","parent_id":"C779","name":"相框","status":"confirmed","aliases":"","note":""},"node":{"id":"C840","parent_id":"C779","name":"相框","status":"confirmed","aliases":"","note":"收录摆放与挂墙使用的相框。"}}
-{"line":2,"name":"仿真花束","id":"C842","decision":"已覆盖","reason":"复查装饰物和独立容器的主要用途。","previous":{"id":"C842","parent_id":"C779","name":"仿真花束","status":"confirmed","aliases":"","note":""},"node":{"id":"C842","parent_id":"C779","name":"仿真花束","status":"confirmed","aliases":"","note":"仅收独立站立或具有形态稳定主体的人工植物装饰。"}}
-{"line":3,"decision":"完成","remaining":[],"review":"复查装饰物和独立容器的主要用途。"}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>资产审核工作台</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body><main>
+<header class="masthead"><div><h1>资产审核工作台</h1><p id="version">Gold Case 人工标注</p></div>
+<button id="export" type="button" hidden>导出我的审核</button></header>
+<section id="login" class="card"><h2>进入审核</h2>
+<p id="boot-hint">请通过 <a href="http://127.0.0.1:8787/">本地审核服务</a>打开此页面。</p>
+<form id="login-form"><label>审核人标识 <input id="reviewer" required maxlength="60" autocomplete="username"></label>
+<button>开始或继续审核</button>
+<details><summary>盲测访问</summary><label>保管人访问密钥 <input id="blind-key" type="password" autocomplete="off"></label></details></form>
+<noscript>请启用 JavaScript 并通过审核服务打开。</noscript></section>
+<p role="status" id="message" aria-live="polite"></p>
+<section id="workspace" hidden>
+<div id="metrics" class="metrics" aria-label="审核进度"></div>
+<div class="filters">
+<label>任务 <select id="type"></select></label>
+<label>阶段 <select id="split"></select></label>
+<label>风险 <select id="risk"></select></label>
+<label>状态 <select id="status"></select></label>
+<label>搜索 <input id="search" type="search" placeholder="物品、类别或编号"></label>
+</div>
+<nav id="navigation" aria-label="案例导航"><button id="prev">上一条</button><label>案例 <select id="case-list"></select></label><button id="next">下一条</button></nav>
+<article id="case" class="card"></article>
+</section>
+</main></body></html>

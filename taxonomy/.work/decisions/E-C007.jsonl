@@ -1,9 +1,0 @@
-{"line":1,"name":"个人计算设备","id":"C116","decision":"新增","reason":"个人能独立运行的通用信息处理终端，可拆台式电脑、笔记本电脑、平板电脑、电子书阅读器。","node":{"id":"C116","parent_id":"C007","name":"个人计算设备","status":"pending","aliases":"","note":""}}
-{"line":2,"name":"计算机外设","id":"C117","decision":"新增","reason":"部署在通用计算设备外部且具有独立交互用途，后续可拆显示器、键盘、鼠标、扫描仪、打印机及独立数据存储设备。","node":{"id":"C117","parent_id":"C007","name":"计算机外设","status":"pending","aliases":"","note":"商店专用的收银终端和条码扫描器归商用日常设备。"}}
-{"line":3,"name":"影音设备","id":"C118","decision":"新增","reason":"按播放、接收、视听呈现或音频采集功能，可拆电视机、投影仪、音箱、耳机、收音机、麦克风等。","node":{"id":"C118","parent_id":"C007","name":"影音设备","status":"pending","aliases":"","note":"计算机显示器归计算机外设，监看或取景系统随设备类型各自归属。"}}
-{"line":4,"name":"通信与网络设备","id":"C119","decision":"新增","reason":"从日常信息联络和网络连接切分，可拆手机、固定电话、对讲机、调制解调器及路由器等。","node":{"id":"C119","parent_id":"C007","name":"通信与网络设备","status":"pending","aliases":"","note":"智能家居网关按网络连接功能归入，具体终端依主要用途归属。"}}
-{"line":5,"name":"摄影摄像设备","id":"C120","decision":"新增","reason":"按独立设备的主要拍摄用途区分照相机、摄像机、运动相机、网络摄像头、家用监控摄像机等。","node":{"id":"C120","parent_id":"C007","name":"摄影摄像设备","status":"pending","aliases":"","note":"具独立成套拍摄功能的航拍无人机可在此归属，娱乐遥控飞行器归玩具。"}}
-{"line":6,"name":"游戏电子设备","id":"C121","decision":"新增","reason":"按电子游戏专用设备区分家用游戏机、掌上游戏机、游戏手柄等。","node":{"id":"C121","parent_id":"C007","name":"游戏电子设备","status":"pending","aliases":"","note":"通用个人电脑按计算设备归类，独立数字游戏平台附件依用途判断。"}}
-{"line":7,"name":"穿戴电子设备","id":"C122","decision":"新增","reason":"面向个人日常佩戴的独立电子整机，可拆智能手表、运动手环等。","node":{"id":"C122","parent_id":"C007","name":"穿戴电子设备","status":"pending","aliases":"","note":"独立医学用途设备归医疗与助行用品。"}}
-{"line":8,"name":"智能家居设备","decision":"已覆盖","reason":"按主要用途归属。安防监控和网关进入其各自家族复查。"}
-{"line":9,"decision":"完成","remaining":["主控复核家用监控、智能家居网关及电子游戏用与通用外设的归属。"],"review":""}

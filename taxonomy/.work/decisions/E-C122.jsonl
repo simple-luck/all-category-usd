@@ -1,4 +1,0 @@
-{"line":1,"name":"智能手表","id":"C575","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C575","parent_id":"C122","name":"智能手表","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"智能手环","id":"C576","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C576","parent_id":"C122","name":"智能手环","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"智能眼镜","id":"C577","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C577","parent_id":"C122","name":"智能眼镜","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

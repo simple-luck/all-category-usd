@@ -1,9 +1,0 @@
-{"line":1,"name":"交通设施","id":"C859","decision":"新增","reason":"道路和站外通行指引、警示、隔离或停车组织的物品，例如交通信号灯、交通标志牌、交通锥、路障和自行车停放架。","node":{"id":"C859","parent_id":"C018","name":"交通设施","status":"pending","aliases":"","note":""}}
-{"line":2,"name":"公共场地家具","id":"C860","decision":"新增","reason":"公共场地中供等候、停留和陈设的完整设施，例如公共长椅、公共桌椅、公园花箱和候车亭；家用家具归家具。","node":{"id":"C860","parent_id":"C018","name":"公共场地家具","status":"pending","aliases":"","note":""}}
-{"line":3,"name":"公共照明设施","id":"C861","decision":"新增","reason":"道路、公园或公共广场用于照明的完整设施，例如道路路灯、步道灯和公共场地投光灯；交通信号灯归交通设施。","node":{"id":"C861","parent_id":"C018","name":"公共照明设施","status":"pending","aliases":"","note":""}}
-{"line":4,"name":"公共服务终端","id":"C862","decision":"新增","reason":"设在公共场所供人直接完成查询、交易或验票的设施，例如自动售票机、检票闸机、自助查询机和自动柜员机；商业场所专用零售收银设备归商用日常设备。","node":{"id":"C862","parent_id":"C018","name":"公共服务终端","status":"pending","aliases":"","note":""}}
-{"line":5,"name":"公共安全设施","id":"C863","decision":"新增","reason":"公共区域的应急求助、急救与消防固定设施，例如应急呼叫柱、公共急救柜、消火栓。消防及急救设备本体按主要独立用途定归属。","node":{"id":"C863","parent_id":"C018","name":"公共安全设施","status":"pending","aliases":"","note":""}}
-{"line":6,"name":"公共卫生设施","id":"C864","decision":"新增","reason":"供公共场地清洁、卫生和饮水使用的完整设施，例如公共垃圾箱、分类回收站、公共饮水台和公共洗手台。","node":{"id":"C864","parent_id":"C018","name":"公共卫生设施","status":"pending","aliases":"","note":""}}
-{"line":7,"name":"公共游乐设施","decision":"已覆盖","reason":"转场景复查 V-C018，新增固定公共游乐家族；家用活动玩具保留原归属。"}
-{"line":8,"name":"公共设施目录缺口","decision":"已覆盖","reason":"专业目录补证纳入后续交通、终端、安全与卫生家族任务。"}
-{"line":9,"decision":"完成","remaining":["覆盖复查公共游乐设施的独立子类。"],"review":""}

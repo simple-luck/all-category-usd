@@ -1,0 +1,13 @@
+/debug.log
+/taxonomy/
+/furniture-pilot/
+/furniture-delivery-100/
+/furniture-research/
+/outputs/scope-planning/
+/asset_catalog/data/raw/
+/asset_catalog/data/backups/
+/asset_catalog/data/catalog.sqlite*
+/docs/category_tree (2)(2).html
+/asset_catalog/reports/agent-review/**/*.sqlite*
+/asset_catalog/reports/agent-review/p1/holdout/
+/asset_catalog/reports/agent-review/p1/candidate_pool.jsonl

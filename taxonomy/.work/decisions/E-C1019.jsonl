@@ -1,4 +1,0 @@
-{"line":1,"name":"捕蝇器","id":"C1049","decision":"新增","reason":"家庭防虫用品，按捕集、灯光诱捕及手持驱赶的完整物件区分。","node":{"id":"C1049","parent_id":"C1019","name":"捕蝇器","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"捕虫灯","id":"C1050","decision":"新增","reason":"家庭防虫用品，按捕集、灯光诱捕及手持驱赶的完整物件区分。","node":{"id":"C1050","parent_id":"C1019","name":"捕虫灯","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"电蚊拍","id":"C1051","decision":"新增","reason":"家庭防虫用品，按捕集、灯光诱捕及手持驱赶的完整物件区分。","node":{"id":"C1051","parent_id":"C1019","name":"电蚊拍","status":"confirmed","aliases":"","note":""}}
-{"line":4,"decision":"完成","remaining":[],"review":""}

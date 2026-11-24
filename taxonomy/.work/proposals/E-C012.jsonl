@@ -1,9 +1,0 @@
-{"action":"add","parent_id":"C012","name":"手动工具","aliases":[],"expand":true,"reason":"整理螺丝刀、扳手、榔头、钳子、手锯等用于施力加工或拆装的完整手工具；用于持续夹紧工件的设备归夹持与支撑工具。"}
-{"action":"add","parent_id":"C012","name":"家用电动工具","aliases":[],"expand":true,"reason":"整理电钻、电动螺丝刀、家用电锯、砂磨机、热熔胶枪等常见家庭维修机具；专用于修剪或维护园林的器具归园艺用品。"}
-{"action":"add","parent_id":"C012","name":"测量与检测工具","aliases":[],"expand":true,"reason":"整理卷尺、水平尺、游标卡尺、激光测距仪、测电笔等以判断尺寸、位置或状态为主的维修工具。"}
-{"action":"add","parent_id":"C012","name":"夹持与支撑工具","aliases":[],"expand":true,"reason":"整理台钳、木工夹、支撑架等以固定工件或提供维修作业支撑为主的独立器具。"}
-{"action":"add","parent_id":"C012","name":"锁具","aliases":[],"expand":true,"reason":"整理挂锁、门锁、链条锁等能够独立识别的锁具；随锁配套的锁芯、锁舌等部件随完整锁具。"}
-{"action":"add","parent_id":"C012","name":"家用电气用品","aliases":[],"expand":true,"reason":"整理插线板、电源转换插头、延长线、插座、开关等供电或控制回路的完整装置。"}
-{"action":"add","parent_id":"C012","name":"家装设施","aliases":[],"expand":true,"reason":"整理水龙头、淋浴器、洗手盆、坐便器、完整家装门等家庭装修中按独立设施安装与使用的对象。"}
-{"action":"review","parent_id":"C012","name":"连接件与配套部件","reason":"主站 https://www.walmart.com/cp/home-improvement/1072864 的五金和管件类含大量配套零件、连接件和建材，建议只从中收录可独立操作且具明确用途的完整锁具、接电用品和设施。"}
-{"action":"done","parent_id":"C012","remaining":[]}

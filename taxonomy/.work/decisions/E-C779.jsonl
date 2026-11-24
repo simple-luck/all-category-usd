@@ -1,9 +1,0 @@
-{"line":1,"name":"花瓶","id":"C839","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C839","parent_id":"C779","name":"花瓶","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"相框","id":"C840","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C840","parent_id":"C779","name":"相框","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"装饰雕塑","id":"C841","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C841","parent_id":"C779","name":"装饰雕塑","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"仿真花束","id":"C842","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C842","parent_id":"C779","name":"仿真花束","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"雪球摆件","id":"C843","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C843","parent_id":"C779","name":"雪球摆件","status":"confirmed","aliases":"水晶球摆件","note":""}}
-{"line":6,"name":"烛台","id":"C844","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C844","parent_id":"C779","name":"烛台","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"香薰炉","id":"C845","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C845","parent_id":"C779","name":"香薰炉","status":"confirmed","aliases":"","note":""}}
-{"line":8,"name":"装饰地球仪","id":"C846","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C846","parent_id":"C779","name":"装饰地球仪","status":"confirmed","aliases":"","note":""}}
-{"line":9,"decision":"完成","remaining":[],"review":""}

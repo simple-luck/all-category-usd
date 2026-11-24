@@ -1,8 +1,0 @@
-{"line":1,"name":"茶壶","id":"C467","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C467","parent_id":"C106","name":"茶壶","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"茶滤","id":"C468","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C468","parent_id":"C106","name":"茶滤","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"法压壶","id":"C469","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C469","parent_id":"C106","name":"法压壶","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"摩卡壶","id":"C470","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C470","parent_id":"C106","name":"摩卡壶","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"手冲咖啡滤杯","id":"C471","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C471","parent_id":"C106","name":"手冲咖啡滤杯","status":"confirmed","aliases":"","note":""}}
-{"line":6,"name":"手摇咖啡研磨机","id":"C472","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C472","parent_id":"C106","name":"手摇咖啡研磨机","status":"confirmed","aliases":"","note":""}}
-{"line":7,"name":"手动榨汁器","id":"C473","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C473","parent_id":"C106","name":"手动榨汁器","status":"confirmed","aliases":"","note":""}}
-{"line":8,"decision":"完成","remaining":[],"review":""}

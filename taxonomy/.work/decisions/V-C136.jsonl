@@ -1,2 +1,0 @@
-{"line":1,"name":"硬质人偶","id":"C651","decision":"已覆盖","reason":"复查人物、动物以及可摆弄的玩具机器人。","previous":{"id":"C651","parent_id":"C136","name":"硬质人偶","status":"confirmed","aliases":"","note":""},"node":{"id":"C651","parent_id":"C136","name":"人物玩偶","status":"confirmed","aliases":"","note":"限形态稳定主体；材质为类内属性。"}}
-{"line":2,"decision":"完成","remaining":[],"review":"复查人物、动物以及可摆弄的玩具机器人。"}

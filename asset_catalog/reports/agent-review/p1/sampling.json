@@ -1,0 +1,58 @@
+{
+  "seed": "20261123-gold-v1",
+  "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+  "pool": 6157,
+  "distribution": [
+    {
+      "task_type": "CATEGORY_SEMANTICS",
+      "definition": 11,
+      "calibration": 28,
+      "holdout": 16,
+      "typical": 14,
+      "boundary": 14,
+      "counterexample": 14,
+      "pending": 13
+    },
+    {
+      "task_type": "SCOPE_BOUNDARY",
+      "definition": 3,
+      "calibration": 7,
+      "holdout": 5,
+      "typical": 4,
+      "boundary": 4,
+      "counterexample": 4,
+      "pending": 3
+    },
+    {
+      "task_type": "QCODE_VALIDITY",
+      "definition": 2,
+      "calibration": 5,
+      "holdout": 3,
+      "typical": 3,
+      "boundary": 3,
+      "counterexample": 1,
+      "pending": 3
+    },
+    {
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "definition": 2,
+      "calibration": 5,
+      "holdout": 3,
+      "typical": 3,
+      "boundary": 3,
+      "counterexample": 2,
+      "pending": 2
+    },
+    {
+      "task_type": "SPEC_QA",
+      "definition": 2,
+      "calibration": 5,
+      "holdout": 3,
+      "typical": 3,
+      "boundary": 3,
+      "counterexample": 2,
+      "pending": 2
+    }
+  ],
+  "method": "固定 SHA-256 排序；按任务和组别配额，在轮换风险层内取样；无相同主体键跨组；保留组单独导出"
+}

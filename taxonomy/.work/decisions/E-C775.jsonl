@@ -1,6 +1,0 @@
-{"line":1,"name":"婴儿浴盆","id":"C817","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C817","parent_id":"C775","name":"婴儿浴盆","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"手动吸鼻器","id":"C818","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C818","parent_id":"C775","name":"手动吸鼻器","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"婴儿护理秤","id":"C819","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C819","parent_id":"C775","name":"婴儿护理秤","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"婴儿监护器","id":"C820","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C820","parent_id":"C775","name":"婴儿监护器","status":"confirmed","aliases":"","note":""}}
-{"line":5,"name":"儿童便盆","id":"C821","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C821","parent_id":"C775","name":"儿童便盆","status":"confirmed","aliases":"","note":""}}
-{"line":6,"decision":"完成","remaining":[],"review":""}

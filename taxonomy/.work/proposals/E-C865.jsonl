@@ -1,4 +1,0 @@
-{"action":"add","parent_id":"C865","name":"实体印刷读物","aliases":[],"expand":true,"reason":"按可翻阅的实体出版形式展开书籍、杂志和报纸。空白书写本归文具，电子书阅读器归消费电子。"}
-{"action":"add","parent_id":"C865","name":"实体音像媒介","aliases":[],"expand":true,"reason":"按记录和播放的实体载体展开黑胶唱片、光盘、盒式磁带等。播放机随消费电子，音像内容或裸包装盒另按范围裁定。"}
-{"action":"review","parent_id":"C865","name":"书籍体裁与音像题材","reason":"主站 https://www.walmart.com/all-departments?rm=false 按读者群、书籍体裁和音乐风格提供导购入口。建议按可持用的媒介形式归类，读者群、题材、体裁和版本作为对象属性。"}
-{"action":"done","parent_id":"C865","remaining":[]}

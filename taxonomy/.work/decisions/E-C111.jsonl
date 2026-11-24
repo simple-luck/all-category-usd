@@ -1,5 +1,0 @@
-{"line":1,"name":"洗碗机","id":"C505","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C505","parent_id":"C111","name":"洗碗机","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"吸油烟机","id":"C506","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C506","parent_id":"C111","name":"吸油烟机","status":"confirmed","aliases":"抽油烟机","note":""}}
-{"line":3,"name":"餐具消毒柜","id":"C507","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C507","parent_id":"C111","name":"餐具消毒柜","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"家用厨余粉碎机","id":"C508","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C508","parent_id":"C111","name":"家用厨余粉碎机","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}

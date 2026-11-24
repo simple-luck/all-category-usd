@@ -1,0 +1,3564 @@
+{
+  "run_version": "p1-mechanical-v1-68efdce913f0",
+  "cases": 20,
+  "opinions": [
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C021",
+        "C059",
+        "C060",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C065",
+        "C066",
+        "C067",
+        "C068",
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "highlighter_flat_mini",
+        "highlighter_flat_wide",
+        "highlighter_liquid_window",
+        "pencil_carpenter_flat",
+        "pencil_eraser_tip",
+        "pencil_hexagonal",
+        "pencil_jumbo_triangle",
+        "real_b_shaker_clip_lock_pencil"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "TaxonomyJudge",
+      "role": "TaxonomyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C021"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？"
+      ],
+      "rationale": "核对父链、子项和同名邻居，归属仍需完整物品功能及边界证据。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C021",
+        "C059",
+        "C060",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C065",
+        "C066",
+        "C067",
+        "C068",
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "highlighter_flat_mini",
+        "highlighter_flat_wide",
+        "highlighter_liquid_window",
+        "pencil_carpenter_flat",
+        "pencil_eraser_tip",
+        "pencil_hexagonal",
+        "pencil_jumbo_triangle",
+        "real_b_shaker_clip_lock_pencil"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C021"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C021",
+        "C059",
+        "C060",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C065",
+        "C066",
+        "C067",
+        "C068",
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "highlighter_flat_mini",
+        "highlighter_flat_wide",
+        "highlighter_liquid_window",
+        "pencil_carpenter_flat",
+        "pencil_eraser_tip",
+        "pencil_hexagonal",
+        "pencil_jumbo_triangle",
+        "real_b_shaker_clip_lock_pencil"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "contested",
+      "conflict": true,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C021"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。",
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "观察到差异或反例，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C459",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C459"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "PolicyJudge",
+      "role": "PolicyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C459"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。"
+      ],
+      "rationale": "记录缺少可追溯的主体材料及关键交互特征。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C459",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C459"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C459"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C459",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C459"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C459"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C178",
+        "ruler_triangular_scale"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "OntologyVerifier",
+      "role": "OntologyVerifier",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:54",
+        "db:q:55",
+        "db:q:1486",
+        "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c",
+        "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c",
+        "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+      ],
+      "counterexamples": [
+        "记录关联多个 Q：Q104555、Q1257896"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？"
+      ],
+      "rationale": "工具证据确认条目存在及已读取的标签，交付语义关系仍待复核。",
+      "entity_evidence": [
+        {
+          "qcode": "Q104555",
+          "url": "https://www.wikidata.org/wiki/Q104555",
+          "retrieved_at": "2026-11-23T12:29:35Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "ruler",
+          "description": "用于沿直线画线或测量距离的工具",
+          "subclass_of": [
+            "Q2041172"
+          ],
+          "instance_of": [],
+          "claim_scope": "摘录 P279 中的 measuring instrument，未穷举声明。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c"
+        },
+        {
+          "qcode": "Q1257896",
+          "url": "https://www.wikidata.org/wiki/Q1257896",
+          "retrieved_at": "2026-11-23T12:29:35Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "scale ruler",
+          "description": "用于按固定比例测量的工具",
+          "subclass_of": [
+            "Q39546"
+          ],
+          "instance_of": [
+            "Q2041172"
+          ],
+          "claim_scope": "P31 measuring instrument；P279 physical tool。覆盖范围仍待业务裁定。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C178",
+        "ruler_triangular_scale"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C178",
+        "db:asset:ruler_triangular_scale"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C178",
+        "ruler_triangular_scale"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "contested",
+      "conflict": true,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:54",
+        "db:q:55",
+        "db:q:1486",
+        "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c",
+        "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646",
+        "db:category:C178",
+        "db:asset:ruler_triangular_scale"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c",
+        "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+      ],
+      "counterexamples": [
+        "记录关联多个 Q：Q104555、Q1257896",
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "观察到差异或反例，送人工核对。",
+      "entity_evidence": [
+        {
+          "qcode": "Q104555",
+          "url": "https://www.wikidata.org/wiki/Q104555",
+          "retrieved_at": "2026-11-23T12:29:35Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "ruler",
+          "description": "用于沿直线画线或测量距离的工具",
+          "subclass_of": [
+            "Q2041172"
+          ],
+          "instance_of": [],
+          "claim_scope": "摘录 P279 中的 measuring instrument，未穷举声明。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c"
+        },
+        {
+          "qcode": "Q1257896",
+          "url": "https://www.wikidata.org/wiki/Q1257896",
+          "retrieved_at": "2026-11-23T12:29:35Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "scale ruler",
+          "description": "用于按固定比例测量的工具",
+          "subclass_of": [
+            "Q39546"
+          ],
+          "instance_of": [
+            "Q2041172"
+          ],
+          "claim_scope": "P31 measuring instrument；P279 physical tool。覆盖范围仍待业务裁定。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_bin",
+        "C479",
+        "microwave_push"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "IdentityJudge",
+      "role": "IdentityJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:coffee_grinder_bin",
+        "db:asset:microwave_push"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。"
+      ],
+      "rationale": "仅凭目录、标题或共用文档不能建立物理身份。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_bin",
+        "C479",
+        "microwave_push"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:category:C1101",
+        "db:asset:coffee_grinder_bin",
+        "db:asset:microwave_push"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_bin",
+        "C479",
+        "microwave_push"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:coffee_grinder_bin",
+        "db:asset:microwave_push",
+        "db:category:C1101"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:blender_heated@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C492",
+        "C493",
+        "blender_heated"
+      ],
+      "spec_sha256": "407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "SpecJudge",
+      "role": "SpecJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。"
+      ],
+      "rationale": "元数据和章节机械检查通过，建模和物理承诺仍待独立研判。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "SPEC_QA:blender_heated@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C492",
+        "C493",
+        "blender_heated"
+      ],
+      "spec_sha256": "407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C492",
+        "db:asset:blender_heated"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "SPEC_QA:blender_heated@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C492",
+        "C493",
+        "blender_heated"
+      ],
+      "spec_sha256": "407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+        "db:category:C492",
+        "db:asset:blender_heated"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C1292",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1292"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "TaxonomyJudge",
+      "role": "TaxonomyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1292"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？"
+      ],
+      "rationale": "核对父链、子项和同名邻居，归属仍需完整物品功能及边界证据。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C1292",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1292"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1292"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C1292",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1292"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1292"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_clips"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "PolicyJudge",
+      "role": "PolicyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:asset:food_processor_clips"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。"
+      ],
+      "rationale": "记录缺少可追溯的主体材料及关键交互特征。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_clips"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C494",
+        "db:asset:food_processor_clips"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_clips"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:asset:food_processor_clips",
+        "db:category:C494"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C476",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C476"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "OntologyVerifier",
+      "role": "OntologyVerifier",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:474",
+        "db:q:475",
+        "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+      ],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？"
+      ],
+      "rationale": "工具证据确认条目存在及已读取的标签，交付语义关系仍待复核。",
+      "entity_evidence": [
+        {
+          "qcode": "Q694311",
+          "url": "https://www.wikidata.org/wiki/Q694311",
+          "retrieved_at": "2026-11-23T12:30:00Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "lunch box",
+          "description": "用于携带餐食的容器",
+          "subclass_of": [
+            "Q60739826"
+          ],
+          "instance_of": [],
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C476",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C476"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C476"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C476",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C476"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:474",
+        "db:q:475",
+        "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc",
+        "db:category:C476"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+      ],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "entity_evidence": [
+        {
+          "qcode": "Q694311",
+          "url": "https://www.wikidata.org/wiki/Q694311",
+          "retrieved_at": "2026-11-23T12:30:00Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "lunch box",
+          "description": "用于携带餐食的容器",
+          "subclass_of": [
+            "Q60739826"
+          ],
+          "instance_of": [],
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C063",
+        "pencil_eraser_tip",
+        "C031",
+        "sharpener_single_metal"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "IdentityJudge",
+      "role": "IdentityJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:pencil_eraser_tip",
+        "db:asset:sharpener_single_metal"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。"
+      ],
+      "rationale": "仅凭目录、标题或共用文档不能建立物理身份。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C063",
+        "pencil_eraser_tip",
+        "C031",
+        "sharpener_single_metal"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:category:C063",
+        "db:asset:pencil_eraser_tip",
+        "db:asset:sharpener_single_metal"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C063",
+        "pencil_eraser_tip",
+        "C031",
+        "sharpener_single_metal"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:pencil_eraser_tip",
+        "db:asset:sharpener_single_metal",
+        "db:category:C063"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C174",
+        "ruler_clear_flat"
+      ],
+      "spec_sha256": "236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "SpecJudge",
+      "role": "SpecJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。"
+      ],
+      "rationale": "元数据和章节机械检查通过，建模和物理承诺仍待独立研判。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C174",
+        "ruler_clear_flat"
+      ],
+      "spec_sha256": "236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C174",
+        "db:asset:ruler_clear_flat"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C174",
+        "ruler_clear_flat"
+      ],
+      "spec_sha256": "236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+        "db:category:C174",
+        "db:asset:ruler_clear_flat"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C072",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C072"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "TaxonomyJudge",
+      "role": "TaxonomyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C072"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？"
+      ],
+      "rationale": "核对父链、子项和同名邻居，归属仍需完整物品功能及边界证据。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C072",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C072"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C072"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C072",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C072"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C072"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1121",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1121"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "PolicyJudge",
+      "role": "PolicyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1121"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。"
+      ],
+      "rationale": "记录缺少可追溯的主体材料及关键交互特征。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1121",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1121"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1121"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1121",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1121"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1121"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1111",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1111"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "OntologyVerifier",
+      "role": "OntologyVerifier",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:553",
+        "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+      ],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？"
+      ],
+      "rationale": "工具证据确认条目存在及已读取的标签，交付语义关系仍待复核。",
+      "entity_evidence": [
+        {
+          "qcode": "Q4492",
+          "url": "https://www.wikidata.org/wiki/Q4492",
+          "retrieved_at": "2026-11-23T12:30:00Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "optical disc drive",
+          "description": "使用光学方式读取或写入数据的磁盘驱动装置",
+          "subclass_of": [],
+          "instance_of": [],
+          "claim_scope": "本次缓存摘录英文标签和描述，未编码 P279。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1111",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1111"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1111"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1111",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1111"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:553",
+        "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1",
+        "db:category:C1111"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+      ],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "entity_evidence": [
+        {
+          "qcode": "Q4492",
+          "url": "https://www.wikidata.org/wiki/Q4492",
+          "retrieved_at": "2026-11-23T12:30:00Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "optical disc drive",
+          "description": "使用光学方式读取或写入数据的磁盘驱动装置",
+          "subclass_of": [],
+          "instance_of": [],
+          "claim_scope": "本次缓存摘录英文标签和描述，未编码 P279。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_cradle",
+        "coffee_grinder_doser"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "IdentityJudge",
+      "role": "IdentityJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:coffee_grinder_cradle",
+        "db:asset:coffee_grinder_doser"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。"
+      ],
+      "rationale": "仅凭目录、标题或共用文档不能建立物理身份。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_cradle",
+        "coffee_grinder_doser"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:category:C1101",
+        "db:asset:coffee_grinder_cradle",
+        "db:asset:coffee_grinder_doser"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_cradle",
+        "coffee_grinder_doser"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:coffee_grinder_cradle",
+        "db:asset:coffee_grinder_doser",
+        "db:category:C1101"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:food_processor_spiral@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_spiral"
+      ],
+      "spec_sha256": "f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "SpecJudge",
+      "role": "SpecJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。"
+      ],
+      "rationale": "元数据和章节机械检查通过，建模和物理承诺仍待独立研判。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:food_processor_spiral@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_spiral"
+      ],
+      "spec_sha256": "f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C494",
+        "db:asset:food_processor_spiral"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:food_processor_spiral@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_spiral"
+      ],
+      "spec_sha256": "f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+        "db:category:C494",
+        "db:asset:food_processor_spiral"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C057",
+        "C1663",
+        "C1664",
+        "C1665",
+        "C352",
+        "C353",
+        "C354",
+        "C355",
+        "C356",
+        "C357",
+        "C358",
+        "C359",
+        "C360",
+        "C361",
+        "C362"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "TaxonomyJudge",
+      "role": "TaxonomyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C057"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？"
+      ],
+      "rationale": "核对父链、子项和同名邻居，归属仍需完整物品功能及边界证据。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C057",
+        "C1663",
+        "C1664",
+        "C1665",
+        "C352",
+        "C353",
+        "C354",
+        "C355",
+        "C356",
+        "C357",
+        "C358",
+        "C359",
+        "C360",
+        "C361",
+        "C362"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C057"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C057",
+        "C1663",
+        "C1664",
+        "C1665",
+        "C352",
+        "C353",
+        "C354",
+        "C355",
+        "C356",
+        "C357",
+        "C358",
+        "C359",
+        "C360",
+        "C361",
+        "C362"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "contested",
+      "conflict": true,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C057"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。",
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "观察到差异或反例，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1271",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1271"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "PolicyJudge",
+      "role": "PolicyJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1271"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。"
+      ],
+      "rationale": "记录缺少可追溯的主体材料及关键交互特征。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1271",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1271"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1271"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1271",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1271"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1271"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1802",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1802"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "OntologyVerifier",
+      "role": "OntologyVerifier",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？"
+      ],
+      "rationale": "当前批次无可采信外部实体证据。",
+      "entity_evidence": [],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1802",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1802"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1802"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1802",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1802"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1802"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "entity_evidence": [],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C534",
+        "mouse_vertical_right",
+        "C031",
+        "real_b_two_stage_wood_lead_sharpener"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "IdentityJudge",
+      "role": "IdentityJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:mouse_vertical_right",
+        "db:asset:real_b_two_stage_wood_lead_sharpener"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。"
+      ],
+      "rationale": "仅凭目录、标题或共用文档不能建立物理身份。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C534",
+        "mouse_vertical_right",
+        "C031",
+        "real_b_two_stage_wood_lead_sharpener"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:category:C534",
+        "db:asset:mouse_vertical_right",
+        "db:asset:real_b_two_stage_wood_lead_sharpener"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C534",
+        "mouse_vertical_right",
+        "C031",
+        "real_b_two_stage_wood_lead_sharpener"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:mouse_vertical_right",
+        "db:asset:real_b_two_stage_wood_lead_sharpener",
+        "db:category:C534"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1096",
+        "waffle_iron_square"
+      ],
+      "spec_sha256": "0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "SpecJudge",
+      "role": "SpecJudge",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。"
+      ],
+      "rationale": "元数据和章节机械检查通过，建模和物理承诺仍待独立研判。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1096",
+        "waffle_iron_square"
+      ],
+      "spec_sha256": "0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Skeptic",
+      "role": "Skeptic",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1096",
+        "db:asset:waffle_iron_square"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "独立反证检查只读取冻结卡片。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1096",
+        "waffle_iron_square"
+      ],
+      "spec_sha256": "0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+        "db:category:C1096",
+        "db:asset:waffle_iron_square"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    }
+  ],
+  "decisions": [
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C021",
+        "C059",
+        "C060",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C065",
+        "C066",
+        "C067",
+        "C068",
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "highlighter_flat_mini",
+        "highlighter_flat_wide",
+        "highlighter_liquid_window",
+        "pencil_carpenter_flat",
+        "pencil_eraser_tip",
+        "pencil_hexagonal",
+        "pencil_jumbo_triangle",
+        "real_b_shaker_clip_lock_pencil"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "contested",
+      "conflict": true,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C021"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。",
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "观察到差异或反例，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C459",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C459"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C459"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C178",
+        "ruler_triangular_scale"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "contested",
+      "conflict": true,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:54",
+        "db:q:55",
+        "db:q:1486",
+        "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c",
+        "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646",
+        "db:category:C178",
+        "db:asset:ruler_triangular_scale"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c",
+        "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+      ],
+      "counterexamples": [
+        "记录关联多个 Q：Q104555、Q1257896",
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "观察到差异或反例，送人工核对。",
+      "entity_evidence": [
+        {
+          "qcode": "Q104555",
+          "url": "https://www.wikidata.org/wiki/Q104555",
+          "retrieved_at": "2026-11-23T12:29:35Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "ruler",
+          "description": "用于沿直线画线或测量距离的工具",
+          "subclass_of": [
+            "Q2041172"
+          ],
+          "instance_of": [],
+          "claim_scope": "摘录 P279 中的 measuring instrument，未穷举声明。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q104555:8c2242318d4d119195d52bfae9f0cc8a4c3d8329cc85f6b8acdfdd8495baf51c"
+        },
+        {
+          "qcode": "Q1257896",
+          "url": "https://www.wikidata.org/wiki/Q1257896",
+          "retrieved_at": "2026-11-23T12:29:35Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "scale ruler",
+          "description": "用于按固定比例测量的工具",
+          "subclass_of": [
+            "Q39546"
+          ],
+          "instance_of": [
+            "Q2041172"
+          ],
+          "claim_scope": "P31 measuring instrument；P279 physical tool。覆盖范围仍待业务裁定。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q1257896:19c77aed1bfb7cb6054a3fc4571f433b29cacaf6958e29979d103e7557e75646"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_bin/microwave_push",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_bin",
+        "C479",
+        "microwave_push"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:coffee_grinder_bin",
+        "db:asset:microwave_push",
+        "db:category:C1101"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:blender_heated@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C492",
+        "C493",
+        "blender_heated"
+      ],
+      "spec_sha256": "407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+        "db:category:C492",
+        "db:asset:blender_heated"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 1
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C1292",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1292"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1292"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:food_processor_clips",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_clips"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:asset:food_processor_clips",
+        "db:category:C494"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C476",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C476"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:474",
+        "db:q:475",
+        "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc",
+        "db:category:C476"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+      ],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "entity_evidence": [
+        {
+          "qcode": "Q694311",
+          "url": "https://www.wikidata.org/wiki/Q694311",
+          "retrieved_at": "2026-11-23T12:30:00Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "lunch box",
+          "description": "用于携带餐食的容器",
+          "subclass_of": [
+            "Q60739826"
+          ],
+          "instance_of": [],
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q694311:4c0f36ae864e23dc39492ab594302fe51e8ead6b8de4e2cf58234d31b9695bcc"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:pencil_eraser_tip/sharpener_single_metal",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C063",
+        "pencil_eraser_tip",
+        "C031",
+        "sharpener_single_metal"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:pencil_eraser_tip",
+        "db:asset:sharpener_single_metal",
+        "db:category:C063"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:ruler_clear_flat@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C174",
+        "ruler_clear_flat"
+      ],
+      "spec_sha256": "236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+        "db:category:C174",
+        "db:asset:ruler_clear_flat"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C072",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C072"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C072"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1121",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1121"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1121"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1111",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1111"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:q:553",
+        "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1",
+        "db:category:C1111"
+      ],
+      "verified_evidence_ids": [
+        "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+      ],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "entity_evidence": [
+        {
+          "qcode": "Q4492",
+          "url": "https://www.wikidata.org/wiki/Q4492",
+          "retrieved_at": "2026-11-23T12:30:00Z",
+          "status": "pending_review",
+          "method": "Codex web tool, Wikidata entity page",
+          "label": "optical disc drive",
+          "description": "使用光学方式读取或写入数据的磁盘驱动装置",
+          "subclass_of": [],
+          "instance_of": [],
+          "claim_scope": "本次缓存摘录英文标签和描述，未编码 P279。",
+          "source_kind": "wikidata",
+          "evidence_id": "wikidata:Q4492:962c02165de6df054e66a46ad4554e1c3250b4e7785f3e10ddccb08fcab294e1"
+        }
+      ],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:coffee_grinder_cradle/coffee_grinder_doser",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1101",
+        "coffee_grinder_cradle",
+        "coffee_grinder_doser"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:coffee_grinder_cradle",
+        "db:asset:coffee_grinder_doser",
+        "db:category:C1101"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:food_processor_spiral@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C494",
+        "food_processor_spiral"
+      ],
+      "spec_sha256": "f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+        "db:category:C494",
+        "db:asset:food_processor_spiral"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "task_type": "CATEGORY_SEMANTICS",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C057",
+        "C1663",
+        "C1664",
+        "C1665",
+        "C352",
+        "C353",
+        "C354",
+        "C355",
+        "C356",
+        "C357",
+        "C358",
+        "C359",
+        "C360",
+        "C361",
+        "C362"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "contested",
+      "conflict": true,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C057"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。",
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "观察到差异或反例，送人工核对。",
+      "rule_ids": [
+        "TAX-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SCOPE_BOUNDARY:C1271",
+      "task_type": "SCOPE_BOUNDARY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1271"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1271"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "硬壳或标签不足以证明关键动作是刚体交互；套装组件也可能没有独立日常用途。"
+      ],
+      "unresolved_questions": [
+        "主体材料、使用场景、完整性和关键交互。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SCOPE-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "QCODE_VALIDITY:C1802",
+      "task_type": "QCODE_VALIDITY",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1802"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:category:C1802"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "entity_evidence": [],
+      "rule_ids": [
+        "Q-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "ASSET_DEDUP_VARIANT:mouse_vertical_right/real_b_two_stage_wood_lead_sharpener",
+      "task_type": "ASSET_DEDUP_VARIANT",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C534",
+        "mouse_vertical_right",
+        "C031",
+        "real_b_two_stage_wood_lead_sharpener"
+      ],
+      "spec_sha256": null,
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "uncertain",
+      "evidence_ids": [
+        "db:asset:mouse_vertical_right",
+        "db:asset:real_b_two_stage_wood_lead_sharpener",
+        "db:category:C534"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "不同款式可能共用手册，换色或开合状态也可能以不同名称出现。"
+      ],
+      "unresolved_questions": [
+        "需要可定位的型号、形态、结构及交互对比。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "IDENT-01"
+      ],
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "SPEC_QA:waffle_iron_square@1",
+      "task_type": "SPEC_QA",
+      "rule_version": "draft-20261123",
+      "snapshot_hash": "700e78dbcb46913354c6cd79ff8afc09258ccf96d47fc1271feea4b92f035da4",
+      "run_version": "p1-mechanical-v1-68efdce913f0",
+      "engine": "deterministic-local",
+      "provider": "local",
+      "cost_usd": 0,
+      "cost_status": "not_billed",
+      "affected_ids": [
+        "C1096",
+        "waffle_iron_square"
+      ],
+      "spec_sha256": "0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+      "requires_human": true,
+      "policy_gate": "P1 pending human calibration",
+      "agent": "Arbiter",
+      "role": "Arbiter",
+      "state": "human_required",
+      "conflict": false,
+      "decision": "pending",
+      "evidence_ids": [
+        "db:spec:0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+        "db:category:C1096",
+        "db:asset:waffle_iron_square"
+      ],
+      "verified_evidence_ids": [],
+      "counterexamples": [
+        "章节齐全仍可能缺关键尺寸、支撑约束，或承诺未经实现的实物功能。"
+      ],
+      "unresolved_questions": [
+        "现实来源、尺寸充分性、机件行为及去品牌。",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "rationale": "保留证据及初检结果，送人工核对。",
+      "rule_ids": [
+        "SPEC-01"
+      ],
+      "elapsed_ms": 0
+    }
+  ],
+  "disputes": [
+    {
+      "case_id": "CATEGORY_SEMANTICS:C021",
+      "judge": "pending",
+      "skeptic": "pending",
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。",
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "status": "open"
+    },
+    {
+      "case_id": "QCODE_VALIDITY:ruler_triangular_scale",
+      "judge": "pending",
+      "skeptic": "pending",
+      "counterexamples": [
+        "记录关联多个 Q：Q104555、Q1257896",
+        "同名条目、类别页、相关实体和上位类都可能不覆盖实际交付边界。"
+      ],
+      "unresolved_questions": [
+        "实体层级、用途与类别交付范围是否吻合？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "status": "open"
+    },
+    {
+      "case_id": "CATEGORY_SEMANTICS:C057",
+      "judge": "pending",
+      "skeptic": "pending",
+      "counterexamples": [
+        "有子节点 14 个，目录和物品类型角色需分别核对。",
+        "相同主功能可能因场景、物种、材料命名反复拆分；用途相近也可能因机构不同构成独立物品。"
+      ],
+      "unresolved_questions": [
+        "同级交叉、排除定义及真实物品例证是否齐全？",
+        "需要核对反例是否适用于该记录。"
+      ],
+      "status": "open"
+    }
+  ],
+  "costs": {
+    "provider_calls": 0,
+    "provider_cost_usd": 0,
+    "wikidata_entities": 4,
+    "online_lookup_results": 0,
+    "unavailable_entities": [],
+    "resume_reused_opinions": 60
+  },
+  "quality": {
+    "holdout": 0,
+    "production_writes": 0,
+    "machine_passed": 0,
+    "human_required": 20
+  }
+}

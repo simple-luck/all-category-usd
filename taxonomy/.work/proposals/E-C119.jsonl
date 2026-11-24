@@ -1,8 +1,0 @@
-{"action":"add","parent_id":"C119","name":"手机","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C119","name":"固定电话机","aliases":["座机"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C119","name":"对讲机","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C119","name":"网络路由器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C119","name":"网络交换机","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C119","name":"调制解调器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"add","parent_id":"C119","name":"智能家居网关","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
-{"action":"done","parent_id":"C119","remaining":[]}

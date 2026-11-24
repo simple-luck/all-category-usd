@@ -2908,7 +2908,7 @@
     },
     {
       "id": "C037",
-      "name": "宠物喂食饮水用具",
+      "name": "宠物喂饮与储粮用具",
       "parent_id": "C002",
       "kind": "group",
       "status": "needs_review",
@@ -2922,8 +2922,8 @@
       "proposed_action": "keep",
       "proposed_target": "C037",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C037",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -2936,7 +2936,7 @@
       "id": "C187",
       "name": "宠物食盆",
       "parent_id": "C037",
-      "kind": "unclassified",
+      "kind": "legacy_subtype",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -2945,12 +2945,12 @@
       "legacy_kind": "leaf",
       "legacy_qcode": null,
       "legacy_match": "null",
-      "proposed_action": "keep",
-      "proposed_target": "C187",
-      "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
-      "approved_subtype": null,
+      "proposed_action": "merge_to_subtype",
+      "proposed_target": "C450",
+      "subtype": "宠物喂饮",
+      "approved_action": "merge_to_subtype",
+      "approved_target": "C450",
+      "approved_subtype": "宠物喂饮",
       "value": null,
       "frequency": null,
       "interaction": null,
@@ -2962,7 +2962,7 @@
       "id": "C188",
       "name": "宠物饮水器",
       "parent_id": "C037",
-      "kind": "unclassified",
+      "kind": "object_type",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -2974,8 +2974,8 @@
       "proposed_action": "keep",
       "proposed_target": "C188",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C188",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -2988,7 +2988,7 @@
       "id": "C189",
       "name": "宠物自动喂食器",
       "parent_id": "C037",
-      "kind": "unclassified",
+      "kind": "object_type",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -3000,8 +3000,8 @@
       "proposed_action": "keep",
       "proposed_target": "C189",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C189",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -3014,7 +3014,7 @@
       "id": "C190",
       "name": "鸟用喂食器",
       "parent_id": "C037",
-      "kind": "unclassified",
+      "kind": "object_type",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -3026,8 +3026,8 @@
       "proposed_action": "keep",
       "proposed_target": "C190",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C190",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -3040,7 +3040,7 @@
       "id": "C1473",
       "name": "宠物储粮桶",
       "parent_id": "C037",
-      "kind": "unclassified",
+      "kind": "object_type",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -3052,8 +3052,8 @@
       "proposed_action": "keep",
       "proposed_target": "C1473",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C1473",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -3068,7 +3068,7 @@
       "id": "C1474",
       "name": "鱼缸自动喂食器",
       "parent_id": "C037",
-      "kind": "unclassified",
+      "kind": "object_type",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -3080,8 +3080,8 @@
       "proposed_action": "keep",
       "proposed_target": "C1474",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C1474",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -3967,7 +3967,7 @@
     {
       "id": "C1825",
       "name": "宠物洗脚杯",
-      "parent_id": "C042",
+      "parent_id": "C041",
       "kind": "unclassified",
       "status": "needs_review",
       "definition_in": null,
@@ -3977,11 +3977,11 @@
       "legacy_kind": "leaf",
       "legacy_qcode": null,
       "legacy_match": "null",
-      "proposed_action": "keep",
+      "proposed_action": "move",
       "proposed_target": "C1825",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "move",
+      "approved_target": "C1825",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -4125,7 +4125,7 @@
     {
       "id": "C1476",
       "name": "鱼缸刮藻器",
-      "parent_id": "C043",
+      "parent_id": "C041",
       "kind": "unclassified",
       "status": "needs_review",
       "definition_in": null,
@@ -4135,11 +4135,11 @@
       "legacy_kind": "leaf",
       "legacy_qcode": null,
       "legacy_match": "null",
-      "proposed_action": "keep",
+      "proposed_action": "move",
       "proposed_target": "C1476",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "move",
+      "approved_target": "C1476",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -14141,9 +14141,9 @@
     },
     {
       "id": "C450",
-      "name": "饭碗",
+      "name": "碗",
       "parent_id": "C103",
-      "kind": "unclassified",
+      "kind": "object_type",
       "status": "needs_review",
       "definition_in": null,
       "definition_out": null,
@@ -14155,8 +14155,8 @@
       "proposed_action": "keep",
       "proposed_target": "C450",
       "subtype": null,
-      "approved_action": null,
-      "approved_target": null,
+      "approved_action": "keep",
+      "approved_target": "C450",
       "approved_subtype": null,
       "value": null,
       "frequency": null,
@@ -51174,6 +51174,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "815eb29b23c70f70aefb5373c87241c0f133b560e718b9c185d25bde499a27d6",
+      "spec_path": "specs/blender_collar/v1.html",
       "evidence": [
         {
           "id": 92,
@@ -51211,6 +51212,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "407cdd69dee2ef437638ffd800f3f24dc9791f705bbfab647c33b3c0e94461a8",
+      "spec_path": "specs/blender_heated/v1.html",
       "evidence": [
         {
           "id": 93,
@@ -51248,6 +51250,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "8e037db96d4d4b6f8481a4c101c11d19fd546d7220d0754fb6b41c7e4e9eb873",
+      "spec_path": "specs/blender_inverted/v1.html",
       "evidence": [
         {
           "id": 94,
@@ -51285,6 +51288,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "0524b648cf211e21ba299a44f2fe3ab97d7dc01bfd8831bdf7dcc4097092f7d7",
+      "spec_path": "specs/blender_portable/v1.html",
       "evidence": [
         {
           "id": 95,
@@ -51322,6 +51326,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "897d46e290f0dd7483eca7010a160fc191da465509f1f8ab53a233244992d554",
+      "spec_path": "specs/blender_shield/v1.html",
       "evidence": [
         {
           "id": 96,
@@ -51359,6 +51364,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "0b4d7196ce8b8668ef49aa8e456a897608db0d1d814f947f0899212ea4b2b76c",
+      "spec_path": "specs/blender_stacked/v1.html",
       "evidence": [
         {
           "id": 97,
@@ -51396,6 +51402,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "f9f6d28aae9391638f633c70bd8de1f2b6a51ac3c56609022398098c314830a2",
+      "spec_path": "specs/blender_tamper/v1.html",
       "evidence": [
         {
           "id": 98,
@@ -51433,6 +51440,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "cba13ae18690e7e84428bfb9c4342ca02d54c240c853c80a4f1f3a90633b2e4a",
+      "spec_path": "specs/blender_tap/v1.html",
       "evidence": [
         {
           "id": 99,
@@ -51470,6 +51478,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "287c67a3bbe21780bd514c2ce49fd264307aae8154229f54e20be16dda1019f7",
+      "spec_path": "specs/blender_twist/v1.html",
       "evidence": [
         {
           "id": 100,
@@ -51507,6 +51516,7 @@
       "approved_qcode": "Q501862",
       "version": 1,
       "sha256": "0d4f78d9283174ade1c8c4e84e00120b9ba7aec950bcbc6b146c3503f7bd507a",
+      "spec_path": "specs/blender_vacuum/v1.html",
       "evidence": [
         {
           "id": 101,
@@ -51545,6 +51555,7 @@
       ],
       "version": 1,
       "sha256": "c612bd032888de872778b3483b0c3d5040d1bd6a3e9ebc3deaf89e17578d3403",
+      "spec_path": "specs/coffee_grinder_bellows/v1.html",
       "evidence": [
         {
           "id": 21,
@@ -51583,6 +51594,7 @@
       ],
       "version": 1,
       "sha256": "5ce68bbad82cb8429fc26d6cf6c0fec75249326ad0130079bbe315ba5c6b9c9c",
+      "spec_path": "specs/coffee_grinder_bin/v1.html",
       "evidence": [
         {
           "id": 22,
@@ -51621,6 +51633,7 @@
       ],
       "version": 1,
       "sha256": "50e2ff397d4eb9e0a66c5801609879d9ab2b6d22c29acda417c8eff75eec7c34",
+      "spec_path": "specs/coffee_grinder_blade/v1.html",
       "evidence": [
         {
           "id": 23,
@@ -51659,6 +51672,7 @@
       ],
       "version": 1,
       "sha256": "9c1be440b5798a74f0c2535f49e04ac1211f28458d12080bf0c68f5f72727697",
+      "spec_path": "specs/coffee_grinder_cradle/v1.html",
       "evidence": [
         {
           "id": 24,
@@ -51697,6 +51711,7 @@
       ],
       "version": 1,
       "sha256": "9704e74024d7171cc7d05775ad517dd83df252b9cf41383b72268436ee91003a",
+      "spec_path": "specs/coffee_grinder_doser/v1.html",
       "evidence": [
         {
           "id": 25,
@@ -51735,6 +51750,7 @@
       ],
       "version": 1,
       "sha256": "80199f4a12fd5e99192f8eb96848b07d96943df2a3f5c7103495b01168c69cf1",
+      "spec_path": "specs/coffee_grinder_hopper_valve/v1.html",
       "evidence": [
         {
           "id": 26,
@@ -51773,6 +51789,7 @@
       ],
       "version": 1,
       "sha256": "309aa746a580335b626387471188c1d33391339d85debb0f3b9fa32cc12a9d0f",
+      "spec_path": "specs/coffee_grinder_knocker/v1.html",
       "evidence": [
         {
           "id": 27,
@@ -51811,6 +51828,7 @@
       ],
       "version": 1,
       "sha256": "890305858782db7c612442be97a6bd66396ea422c2973d18036768508a1ee086",
+      "spec_path": "specs/coffee_grinder_portable/v1.html",
       "evidence": [
         {
           "id": 28,
@@ -51849,6 +51867,7 @@
       ],
       "version": 1,
       "sha256": "473194243aa549a3120be4b3329e4387bfef309aa200ffc0165ef9e5b4f3f4a5",
+      "spec_path": "specs/coffee_grinder_removable_cup/v1.html",
       "evidence": [
         {
           "id": 29,
@@ -51887,6 +51906,7 @@
       ],
       "version": 1,
       "sha256": "2d376022502a2115b7142ea9006168f4c4c95588cf2090a49462d99f02378039",
+      "spec_path": "specs/coffee_grinder_scale/v1.html",
       "evidence": [
         {
           "id": 30,
@@ -51925,6 +51945,7 @@
       ],
       "version": 1,
       "sha256": "2a9cf64815b20a8becebc7f5bc1b8b08fb402115dee73506448309b972fa5cc8",
+      "spec_path": "specs/food_processor_clips/v1.html",
       "evidence": [
         {
           "id": 1,
@@ -51963,6 +51984,7 @@
       ],
       "version": 1,
       "sha256": "ef21e1a5561c61b9c6688e506b827f702352ca1da4b3f598b085bc1a057d3a05",
+      "spec_path": "specs/food_processor_continuous/v1.html",
       "evidence": [
         {
           "id": 2,
@@ -52001,6 +52023,7 @@
       ],
       "version": 1,
       "sha256": "57550207ead6e6f634c13827cc9928ed35ecc61c07bd2e9a1a266cea870c29ad",
+      "spec_path": "specs/food_processor_dice/v1.html",
       "evidence": [
         {
           "id": 3,
@@ -52039,6 +52062,7 @@
       ],
       "version": 1,
       "sha256": "f9dbd8ff6d2989ed005bce646531bc21c2371e4735cdd97b453a40cdedea61a9",
+      "spec_path": "specs/food_processor_drizzle/v1.html",
       "evidence": [
         {
           "id": 4,
@@ -52077,6 +52101,7 @@
       ],
       "version": 1,
       "sha256": "124237ccbd30dedeb87bc657473a4b4c637223697fdde7a304d4d6751d4e9d4a",
+      "spec_path": "specs/food_processor_nested/v1.html",
       "evidence": [
         {
           "id": 5,
@@ -52115,6 +52140,7 @@
       ],
       "version": 1,
       "sha256": "b8d73476a6c329dffb5561298b1ee12b0dfbcf251b4c2f09c44f4af6ed1541bb",
+      "spec_path": "specs/food_processor_scraper/v1.html",
       "evidence": [
         {
           "id": 6,
@@ -52153,6 +52179,7 @@
       ],
       "version": 1,
       "sha256": "fb842f670114304881c325212271c00cf7b009d13afdd3b34b5a3c7edba24152",
+      "spec_path": "specs/food_processor_side_by_side/v1.html",
       "evidence": [
         {
           "id": 7,
@@ -52191,6 +52218,7 @@
       ],
       "version": 1,
       "sha256": "f1dd7c04b348b65e483791f699efa2ee5c9491c520ec67b8a830839583fd9648",
+      "spec_path": "specs/food_processor_spiral/v1.html",
       "evidence": [
         {
           "id": 8,
@@ -52229,6 +52257,7 @@
       ],
       "version": 1,
       "sha256": "3d593b13900fd9ee46a44f14f9724870569b139cba734c74366641125ffea6ed",
+      "spec_path": "specs/food_processor_thickness/v1.html",
       "evidence": [
         {
           "id": 9,
@@ -52268,6 +52297,7 @@
       ],
       "version": 1,
       "sha256": "7ef1ae081b7cce09fc353c799cd80895aaebeff5d8e49fc8178163c3e636a37c",
+      "spec_path": "specs/food_processor_top_motor/v1.html",
       "evidence": [
         {
           "id": 10,
@@ -52307,6 +52337,7 @@
       ],
       "version": 1,
       "sha256": "f540609eae273fb518c5a3bcb6efd00d18443d50f0b44bfb2e1c84913df890c8",
+      "spec_path": "specs/highlighter_flat_mini/v1.html",
       "evidence": [
         {
           "id": 117,
@@ -52346,6 +52377,7 @@
       ],
       "version": 1,
       "sha256": "7430cb8034203363c5b51e8a6332b8f0eb88546a01d828a21ee83f4a85a1bb39",
+      "spec_path": "specs/highlighter_flat_wide/v1.html",
       "evidence": [
         {
           "id": 118,
@@ -52385,6 +52417,7 @@
       ],
       "version": 1,
       "sha256": "81711f2527e5afe0b4eda247a5a948c6320130aee4352a732258be50bd2cb704",
+      "spec_path": "specs/highlighter_liquid_window/v1.html",
       "evidence": [
         {
           "id": 119,
@@ -52423,6 +52456,7 @@
       ],
       "version": 1,
       "sha256": "f74880670ae7254c5ca39cb1025561dc840a7c498cebf419cec6c5e90df381b7",
+      "spec_path": "specs/juicer_dual_cone/v1.html",
       "evidence": [
         {
           "id": 41,
@@ -52461,6 +52495,7 @@
       ],
       "version": 1,
       "sha256": "c3bb1a51b080afd963fddb24df7839b8a039bf0b0514e283eb41971b196a02e4",
+      "spec_path": "specs/juicer_external_bin/v1.html",
       "evidence": [
         {
           "id": 42,
@@ -52499,6 +52534,7 @@
       ],
       "version": 1,
       "sha256": "78ec03ce89f95d69f221a8a14151a9c60d650c6a4e8c164ae449acc7765787b2",
+      "spec_path": "specs/juicer_flip_gate/v1.html",
       "evidence": [
         {
           "id": 43,
@@ -52537,6 +52573,7 @@
       ],
       "version": 1,
       "sha256": "7afeac5475681795b9e8cb59a2a2939218822d30f4db438f680846de18b4775b",
+      "spec_path": "specs/juicer_hopper/v1.html",
       "evidence": [
         {
           "id": 44,
@@ -52575,6 +52612,7 @@
       ],
       "version": 1,
       "sha256": "1fbe4c0884e5e533c94325598af4dd12400a22c3e13afa87bc49fcdedd7b7b81",
+      "spec_path": "specs/juicer_horizontal/v1.html",
       "evidence": [
         {
           "id": 45,
@@ -52613,6 +52651,7 @@
       ],
       "version": 1,
       "sha256": "b1bc08c537f1287c7537a5810601d4d3b4bbde5c610cf464b7019bb296cb87ff",
+      "spec_path": "specs/juicer_internal_bin/v1.html",
       "evidence": [
         {
           "id": 46,
@@ -52651,6 +52690,7 @@
       ],
       "version": 1,
       "sha256": "844a9baa247f492db89a7c4d9f8c86feb7f433659ba5eca5956ffea9eb7c5cd1",
+      "spec_path": "specs/juicer_lever/v1.html",
       "evidence": [
         {
           "id": 47,
@@ -52689,6 +52729,7 @@
       ],
       "version": 1,
       "sha256": "c62421390ef1f65aa9e0250634e854636062aeba6853e33542895140670006d7",
+      "spec_path": "specs/juicer_pitcher/v1.html",
       "evidence": [
         {
           "id": 48,
@@ -52727,6 +52768,7 @@
       ],
       "version": 1,
       "sha256": "8f672cf1c552d7270d260c12759e20f24ded205e1673d8d98437ef14882ac26d",
+      "spec_path": "specs/juicer_spout/v1.html",
       "evidence": [
         {
           "id": 49,
@@ -52765,6 +52807,7 @@
       ],
       "version": 1,
       "sha256": "af82ecd1906435ee909ed8f5d0e26de1f07c04211d3aac2fb36a0491fe15a690",
+      "spec_path": "specs/juicer_twin_gear/v1.html",
       "evidence": [
         {
           "id": 50,
@@ -52803,6 +52846,7 @@
       ],
       "version": 1,
       "sha256": "f714bf4cec7de39e56386a4160a360a1d1da953a8e21334ed2df8220ecff4450",
+      "spec_path": "specs/kettle_basket_lift/v1.html",
       "evidence": [
         {
           "id": 61,
@@ -52841,6 +52885,7 @@
       ],
       "version": 1,
       "sha256": "df0eee7ea4eb9fc8014594ec26f54692a7b1c9dbd81d08c5a76225695f2a9904",
+      "spec_path": "specs/kettle_bottle/v1.html",
       "evidence": [
         {
           "id": 62,
@@ -52879,6 +52924,7 @@
       ],
       "version": 1,
       "sha256": "e57e7969a3f446b4e53cda6331705b04f2bfe3a32d53a6f41fa3ca477215ae79",
+      "spec_path": "specs/kettle_dome/v1.html",
       "evidence": [
         {
           "id": 63,
@@ -52918,6 +52964,7 @@
       ],
       "version": 1,
       "sha256": "e95a62c293f0b6d8833c6c44ba7a9f3bc8b50213dd10c529acdf437930c2a660",
+      "spec_path": "specs/kettle_double_wall/v1.html",
       "evidence": [
         {
           "id": 64,
@@ -52956,6 +53003,7 @@
       ],
       "version": 1,
       "sha256": "c4bcf2b2e4f41ec2ca7a2ad432511f07792b282e325adf4a060b1dbb5244ab31",
+      "spec_path": "specs/kettle_filter/v1.html",
       "evidence": [
         {
           "id": 65,
@@ -52994,6 +53042,7 @@
       ],
       "version": 1,
       "sha256": "2a9f369af4ffad18b95730ab4332c2377e42145e9ecfd1a4f4e60662f937ca66",
+      "spec_path": "specs/kettle_glass/v1.html",
       "evidence": [
         {
           "id": 66,
@@ -53032,6 +53081,7 @@
       ],
       "version": 1,
       "sha256": "98461dc29e1546189b60606fc1a688e58ca5e2c95c00f80b4b980042480af27a",
+      "spec_path": "specs/kettle_gooseneck/v1.html",
       "evidence": [
         {
           "id": 67,
@@ -53070,6 +53120,7 @@
       ],
       "version": 1,
       "sha256": "9f40710870038c4240029d8aea5c88bb054c8bc67aac6796977f3a96a7456be8",
+      "spec_path": "specs/kettle_handle_display/v1.html",
       "evidence": [
         {
           "id": 68,
@@ -53108,6 +53159,7 @@
       ],
       "version": 1,
       "sha256": "d2320aec0cdc8df2f0a8700c0a80e99e109b10bae12d6c953cdac133238ad329",
+      "spec_path": "specs/kettle_infuser/v1.html",
       "evidence": [
         {
           "id": 69,
@@ -53146,6 +53198,7 @@
       ],
       "version": 1,
       "sha256": "562b6ae0fd4f1092dbaf66249c76243a7cce99cbb43de2772bec1221e5ec6a58",
+      "spec_path": "specs/kettle_travel/v1.html",
       "evidence": [
         {
           "id": 70,
@@ -53184,6 +53237,7 @@
       ],
       "version": 1,
       "sha256": "897eb51e1698ca57001adbbc650ad92808ee82c6b16f26617107de173088cae5",
+      "spec_path": "specs/keyboard_fullsize_104/v1.html",
       "evidence": [
         {
           "id": 114,
@@ -53222,6 +53276,7 @@
       ],
       "version": 1,
       "sha256": "55c5b4e3e88c6366e02260a975a3ece157683d3de40a60fe6cb9f9499b1cfdf8",
+      "spec_path": "specs/keyboard_lowprofile_75/v1.html",
       "evidence": [
         {
           "id": 115,
@@ -53260,6 +53315,7 @@
       ],
       "version": 1,
       "sha256": "e4cdaa41c66464b1f122fa77624126398e529a96e234f2138afc537ecbb5f474",
+      "spec_path": "specs/keyboard_tkl_87/v1.html",
       "evidence": [
         {
           "id": 116,
@@ -53298,6 +53354,7 @@
       ],
       "version": 1,
       "sha256": "3dc02bb6f48bb8b41d1107bbb5ca86c687f4e914549f196b7eeeaeff09786174",
+      "spec_path": "specs/microwave_corner/v1.html",
       "evidence": [
         {
           "id": 51,
@@ -53336,6 +53393,7 @@
       ],
       "version": 1,
       "sha256": "f8e719c55e050d7ed0d9687159ba52851a2984c02f68f69deae399c84b85a0b4",
+      "spec_path": "specs/microwave_dial/v1.html",
       "evidence": [
         {
           "id": 52,
@@ -53374,6 +53432,7 @@
       ],
       "version": 1,
       "sha256": "075f1c3a7b9c02d3f2ddb4b5941edc29b635942248e3ea5b341e323b0db6954b",
+      "spec_path": "specs/microwave_drawer/v1.html",
       "evidence": [
         {
           "id": 53,
@@ -53412,6 +53471,7 @@
       ],
       "version": 1,
       "sha256": "3931e087b09ca12531ab3b54f864c96a0ddb8f87cc53e19321e69554fc71f1aa",
+      "spec_path": "specs/microwave_drop/v1.html",
       "evidence": [
         {
           "id": 54,
@@ -53450,6 +53510,7 @@
       ],
       "version": 1,
       "sha256": "d078f6000643b6e94ca6458383d72af82c8109268302df3f802a7efd34910451",
+      "spec_path": "specs/microwave_grill/v1.html",
       "evidence": [
         {
           "id": 55,
@@ -53488,6 +53549,7 @@
       ],
       "version": 1,
       "sha256": "be87634a0e957a32145d159557c2f6feca28c648f09352da524924c59bdd718f",
+      "spec_path": "specs/microwave_oval/v1.html",
       "evidence": [
         {
           "id": 56,
@@ -53526,6 +53588,7 @@
       ],
       "version": 1,
       "sha256": "829de62b5c94d42a8e0e4a8d2924c3e7d3061c3f7458c646b21587b08a00abfb",
+      "spec_path": "specs/microwave_push/v1.html",
       "evidence": [
         {
           "id": 57,
@@ -53564,6 +53627,7 @@
       ],
       "version": 1,
       "sha256": "56ef37c38d68c7ee365bd5e7d584c24b334f9171756db470f8e0f5a0fb93dfaa",
+      "spec_path": "specs/microwave_range/v1.html",
       "evidence": [
         {
           "id": 58,
@@ -53602,6 +53666,7 @@
       ],
       "version": 1,
       "sha256": "36ce62e9e5c730e4017945190b27b9746fed12b64414fd7725ceca19ce058c84",
+      "spec_path": "specs/microwave_steam/v1.html",
       "evidence": [
         {
           "id": 59,
@@ -53640,6 +53705,7 @@
       ],
       "version": 1,
       "sha256": "e1c6e05db91890fd063279cde2ececda1ebcc44868e91607326e8bd5f72e9a59",
+      "spec_path": "specs/microwave_trim/v1.html",
       "evidence": [
         {
           "id": 60,
@@ -53678,6 +53744,7 @@
       ],
       "version": 1,
       "sha256": "361b2f1fb717c242b3c602d97bd8f67a1b8d15ced74199bd0d43cf0a38230f37",
+      "spec_path": "specs/mouse_compact_ambidextrous/v1.html",
       "evidence": [
         {
           "id": 120,
@@ -53716,6 +53783,7 @@
       ],
       "version": 1,
       "sha256": "a9332994df1a8da3422c60d90bfda7d975e6ca4426b684a9e2957bcb04cdf174",
+      "spec_path": "specs/mouse_vertical_right/v1.html",
       "evidence": [
         {
           "id": 121,
@@ -53755,6 +53823,7 @@
       ],
       "version": 1,
       "sha256": "3f0a4c831969cfac0ada1da77d1dfccb5343342cb73339c49ca650ab9397bd48",
+      "spec_path": "specs/pencil_carpenter_flat/v1.html",
       "evidence": [
         {
           "id": 105,
@@ -53794,6 +53863,7 @@
       ],
       "version": 1,
       "sha256": "4334de14fd11e9a9b8d875a2da99a3331560bffd2ccb10c92056a97b46425f7c",
+      "spec_path": "specs/pencil_eraser_tip/v1.html",
       "evidence": [
         {
           "id": 106,
@@ -53833,6 +53903,7 @@
       ],
       "version": 1,
       "sha256": "1f487faa5dcab4e0ab96f56d139081c2d50dabf145f5789e1b47314b28590bcb",
+      "spec_path": "specs/pencil_hexagonal/v1.html",
       "evidence": [
         {
           "id": 107,
@@ -53872,6 +53943,7 @@
       ],
       "version": 1,
       "sha256": "4b822879bd4f472625c79f5bef4b2cd0a3486407660c400dbe83ced8c2c2d941",
+      "spec_path": "specs/pencil_jumbo_triangle/v1.html",
       "evidence": [
         {
           "id": 108,
@@ -53911,6 +53983,7 @@
       ],
       "version": 1,
       "sha256": "9707342665c65b030afd731110d798917a5df122631ba81c0c7c5e313f43a7ab",
+      "spec_path": "specs/protractor_semicircle/v1.html",
       "evidence": [
         {
           "id": 113,
@@ -53948,6 +54021,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 128,
@@ -53985,6 +54059,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 124,
@@ -54022,6 +54097,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 125,
@@ -54059,6 +54135,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 127,
@@ -54096,6 +54173,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 126,
@@ -54133,6 +54211,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 123,
@@ -54170,6 +54249,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 122,
@@ -54207,6 +54287,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 112,
@@ -54244,6 +54325,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 133,
@@ -54281,6 +54363,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 129,
@@ -54318,6 +54401,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 134,
@@ -54355,6 +54439,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 131,
@@ -54392,6 +54477,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 130,
@@ -54429,6 +54515,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 135,
@@ -54466,6 +54553,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 132,
@@ -54502,6 +54590,7 @@
         "缺少核验来源、实物身份或款式差异",
         "缺少当前规格版本审批"
       ],
+      "spec_path": null,
       "evidence": [
         {
           "id": 136,
@@ -54540,6 +54629,7 @@
       ],
       "version": 1,
       "sha256": "3d6bf64923f15ac278e840895db282ef5962bcbe2c2465d83cb06afab676fa97",
+      "spec_path": "specs/rice_cooker_cast/v1.html",
       "evidence": [
         {
           "id": 11,
@@ -54578,6 +54668,7 @@
       ],
       "version": 1,
       "sha256": "ec08a60728d47df2dde92281e908ade67a903ef6eb3ec420f17103d0b29e4962",
+      "spec_path": "specs/rice_cooker_clay/v1.html",
       "evidence": [
         {
           "id": 12,
@@ -54616,6 +54707,7 @@
       ],
       "version": 1,
       "sha256": "6fbd3e0183b5ccd94e9e0996e2854e91c25590df2514160b9f7399ca8c38ac2f",
+      "spec_path": "specs/rice_cooker_glass_lid/v1.html",
       "evidence": [
         {
           "id": 13,
@@ -54654,6 +54746,7 @@
       ],
       "version": 1,
       "sha256": "3edd52c7eca39772a98ba33fb38a49a4d9d686948c11503d7a5dbd5b99f5e5a0",
+      "spec_path": "specs/rice_cooker_indirect/v1.html",
       "evidence": [
         {
           "id": 14,
@@ -54692,6 +54785,7 @@
       ],
       "version": 1,
       "sha256": "157581ef98f88026e20791509f775a577f2b5334897ea029726716aa1af7b75f",
+      "spec_path": "specs/rice_cooker_inner_lid/v1.html",
       "evidence": [
         {
           "id": 15,
@@ -54730,6 +54824,7 @@
       ],
       "version": 1,
       "sha256": "c60ce34de79724536bb5e3603c44ac4b747bd78837fde56c88e10916a0b58664",
+      "spec_path": "specs/rice_cooker_low_starch/v1.html",
       "evidence": [
         {
           "id": 16,
@@ -54768,6 +54863,7 @@
       ],
       "version": 1,
       "sha256": "006b5c38b5d0266f210a1b4ff3cebf7f469cd08d719df48641c8489a51f9af2d",
+      "spec_path": "specs/rice_cooker_lunchbox/v1.html",
       "evidence": [
         {
           "id": 17,
@@ -54806,6 +54902,7 @@
       ],
       "version": 1,
       "sha256": "edb7b2f232463ff9a801864d4363e6eb96263fb733b965e26e6b6969f72c0370",
+      "spec_path": "specs/rice_cooker_pressure/v1.html",
       "evidence": [
         {
           "id": 18,
@@ -54844,6 +54941,7 @@
       ],
       "version": 1,
       "sha256": "2570ce415a54b332225b1e071d3beaa3f629bd6af1a9c3410a0bd9cb5ebc1c78",
+      "spec_path": "specs/rice_cooker_steamer/v1.html",
       "evidence": [
         {
           "id": 19,
@@ -54882,6 +54980,7 @@
       ],
       "version": 1,
       "sha256": "39bfee33a58037b3d3de7e332de1b96c7f28b98b4fe07850d77dc15068fb7ebf",
+      "spec_path": "specs/rice_cooker_twin/v1.html",
       "evidence": [
         {
           "id": 20,
@@ -54921,6 +55020,7 @@
       ],
       "version": 1,
       "sha256": "f6a8ae23228ec3338767dc58ce6caf65d76db4881495cb1c237574b42cbfc5a8",
+      "spec_path": "specs/ruler_aluminium_grip/v1.html",
       "evidence": [
         {
           "id": 102,
@@ -54960,6 +55060,7 @@
       ],
       "version": 1,
       "sha256": "236e0c82cd5be6389d558b73847af5a57e965dd7f475cca19522d160e3d3a7c5",
+      "spec_path": "specs/ruler_clear_flat/v1.html",
       "evidence": [
         {
           "id": 103,
@@ -54999,6 +55100,7 @@
       ],
       "version": 1,
       "sha256": "1f097d2de86e2d73f44c889a64a91242487effcaddf80c9a2cf0669d692f8cc6",
+      "spec_path": "specs/ruler_triangular_scale/v1.html",
       "evidence": [
         {
           "id": 104,
@@ -55038,6 +55140,7 @@
       ],
       "version": 1,
       "sha256": "039324f03f53978a70e8890105a9e85b406329c66f013f68cc4d064d7dbd10de",
+      "spec_path": "specs/sharpener_double_metal/v1.html",
       "evidence": [
         {
           "id": 109,
@@ -55077,6 +55180,7 @@
       ],
       "version": 1,
       "sha256": "a3c56eccd2ef434d70de83ddc91d87101e24a8f14d66da5635e33003649f8c34",
+      "spec_path": "specs/sharpener_single_metal/v1.html",
       "evidence": [
         {
           "id": 110,
@@ -55116,6 +55220,7 @@
       ],
       "version": 1,
       "sha256": "5a3d3fab408d3b2f91d7298c456d4605953648346303cc8b11942712bb5c9b5a",
+      "spec_path": "specs/sharpener_twist_tub/v1.html",
       "evidence": [
         {
           "id": 111,
@@ -55154,6 +55259,7 @@
       ],
       "version": 1,
       "sha256": "cbb9bc71b521906b830446577daf8e2eb15c6811afacb4687486b0e70c6129b7",
+      "spec_path": "specs/toaster_cage/v1.html",
       "evidence": [
         {
           "id": 71,
@@ -55192,6 +55298,7 @@
       ],
       "version": 1,
       "sha256": "aca34029edc2f73c0e8e53c6dae085f7751ebb7cb0475e0533104d67da3f0da0",
+      "spec_path": "specs/toaster_compact/v1.html",
       "evidence": [
         {
           "id": 72,
@@ -55238,6 +55345,7 @@
       ],
       "version": 1,
       "sha256": "80d7e5a8ef0b47098523d4e966f079504595b331c412468b85691b1a6e07c3ae",
+      "spec_path": "specs/toaster_dual/v1.html",
       "evidence": [
         {
           "id": 74,
@@ -55276,6 +55384,7 @@
       ],
       "version": 1,
       "sha256": "5b60d0bfce344835b250fb6e990e69c10a7434b176a37025b1a700d4f2657dfe",
+      "spec_path": "specs/toaster_egg/v1.html",
       "evidence": [
         {
           "id": 75,
@@ -55314,6 +55423,7 @@
       ],
       "version": 1,
       "sha256": "7a6b800dd7871c742f000150801deda1760aec5f2b251556765c683601ffc40e",
+      "spec_path": "specs/toaster_long_pair/v1.html",
       "evidence": [
         {
           "id": 76,
@@ -55352,6 +55462,7 @@
       ],
       "version": 1,
       "sha256": "8149c85bfecacae350266a8e1b06847037655a595ffcafaca8d0369e9cd475be",
+      "spec_path": "specs/toaster_motor/v1.html",
       "evidence": [
         {
           "id": 77,
@@ -55390,6 +55501,7 @@
       ],
       "version": 1,
       "sha256": "dca8bb7d70e8d3afd9ddf7b2455c4b21c8c493bc7d6c4bbc919a07dd555e5c94",
+      "spec_path": "specs/toaster_oven_basket/v1.html",
       "evidence": [
         {
           "id": 82,
@@ -55428,6 +55540,7 @@
       ],
       "version": 1,
       "sha256": "73ab8a922e34ad87168ef45c2b2bacd3adfb2dc53cabdaaa8503ea590508f817",
+      "spec_path": "specs/toaster_oven_breakfast/v1.html",
       "evidence": [
         {
           "id": 83,
@@ -55466,6 +55579,7 @@
       ],
       "version": 1,
       "sha256": "9a5a88a4380f42afa69efa15f8cf3889c8d3df900a9152144f143ad268add3e2",
+      "spec_path": "specs/toaster_oven_compact/v1.html",
       "evidence": [
         {
           "id": 84,
@@ -55504,6 +55618,7 @@
       ],
       "version": 1,
       "sha256": "0093cdd7fbd9d452ef77a9ea0f3565fbb60de98565c35f24ee14ca6ab619f904",
+      "spec_path": "specs/toaster_oven_double/v1.html",
       "evidence": [
         {
           "id": 85,
@@ -55542,6 +55657,7 @@
       ],
       "version": 1,
       "sha256": "000891ee938844f351ae358d8644a602b892b7c4f73d13bf8ee643518aa45ae9",
+      "spec_path": "specs/toaster_oven_flip_up/v1.html",
       "evidence": [
         {
           "id": 86,
@@ -55580,6 +55696,7 @@
       ],
       "version": 1,
       "sha256": "18d960b1746725f515e11680ea5b17dd49446b39e8f4355f43761710b7023e94",
+      "spec_path": "specs/toaster_oven_french/v1.html",
       "evidence": [
         {
           "id": 87,
@@ -55618,6 +55735,7 @@
       ],
       "version": 1,
       "sha256": "ba63ff00d7755eb0e489b213dedb650913ced3f6fd79a015aa575a1b176ac6df",
+      "spec_path": "specs/toaster_oven_roll/v1.html",
       "evidence": [
         {
           "id": 88,
@@ -55656,6 +55774,7 @@
       ],
       "version": 1,
       "sha256": "8faa93a8ef5f2dea5a29ffedb6464ad5cddf26b2b0e3862321324f5ad9b27464",
+      "spec_path": "specs/toaster_oven_spit/v1.html",
       "evidence": [
         {
           "id": 89,
@@ -55694,6 +55813,7 @@
       ],
       "version": 1,
       "sha256": "0313fafde9e66c761cebb1d4b483038de7a713fa0bb3ccb4755e0d7a5825c5bc",
+      "spec_path": "specs/toaster_oven_top_slot/v1.html",
       "evidence": [
         {
           "id": 90,
@@ -55732,6 +55852,7 @@
       ],
       "version": 1,
       "sha256": "ca6c2193cf63bcc555dfe8725d7a109f87bf8b81d9e56b3b2bac057b30d3aa72",
+      "spec_path": "specs/toaster_oven_two_rack/v1.html",
       "evidence": [
         {
           "id": 91,
@@ -55770,6 +55891,7 @@
       ],
       "version": 1,
       "sha256": "9b3caef7605e0a975b83c436cc89cce95640c0e29e985a8275d64ffe82d1da74",
+      "spec_path": "specs/toaster_side/v1.html",
       "evidence": [
         {
           "id": 78,
@@ -55808,6 +55930,7 @@
       ],
       "version": 1,
       "sha256": "bfb8abb5399243d3b7e3434cea3cf21fba40b78994f22e97de6d9cfaecbf7427",
+      "spec_path": "specs/toaster_single/v1.html",
       "evidence": [
         {
           "id": 79,
@@ -55846,6 +55969,7 @@
       ],
       "version": 1,
       "sha256": "ce98f615146bb4901cb8c6e889750268891d81d5931ab8a0f472e4ada2941c23",
+      "spec_path": "specs/toaster_warming/v1.html",
       "evidence": [
         {
           "id": 80,
@@ -55884,6 +56008,7 @@
       ],
       "version": 1,
       "sha256": "74498985734471b4ede68d4fa578eacdd982eb0ebafff17f4a55231cb18c272f",
+      "spec_path": "specs/toaster_window/v1.html",
       "evidence": [
         {
           "id": 81,
@@ -55922,6 +56047,7 @@
       ],
       "version": 1,
       "sha256": "2eb073ab25d7ba9eb9ea06e67986904ccb2e7441a45348bc66f9ad46de9039c6",
+      "spec_path": "specs/waffle_iron_classic/v1.html",
       "evidence": [
         {
           "id": 31,
@@ -55960,6 +56086,7 @@
       ],
       "version": 1,
       "sha256": "4042022316790fc445bd1e79bd19aada604c2b63f08b888fcce94387a6dbeffd",
+      "spec_path": "specs/waffle_iron_cone/v1.html",
       "evidence": [
         {
           "id": 32,
@@ -55998,6 +56125,7 @@
       ],
       "version": 1,
       "sha256": "ebb01688ee1d06eab7cab595c72031951db6a4f9c2422117c49fca9b82926aae",
+      "spec_path": "specs/waffle_iron_double_flip/v1.html",
       "evidence": [
         {
           "id": 33,
@@ -56036,6 +56164,7 @@
       ],
       "version": 1,
       "sha256": "0845e953f2b72399e8288acd17fe10d70a7810af433aa3f167568590e68cbefb",
+      "spec_path": "specs/waffle_iron_flip/v1.html",
       "evidence": [
         {
           "id": 34,
@@ -56074,6 +56203,7 @@
       ],
       "version": 1,
       "sha256": "b58737e377a4d020ba56e3bd28e8a25840cceed5af3b19c82fb7d78d424a05b0",
+      "spec_path": "specs/waffle_iron_heart/v1.html",
       "evidence": [
         {
           "id": 35,
@@ -56112,6 +56242,7 @@
       ],
       "version": 1,
       "sha256": "b96666bbe89a9480d093526def6b3815c669f25b05c76a3eeeaeb2f269dddfec",
+      "spec_path": "specs/waffle_iron_mini/v1.html",
       "evidence": [
         {
           "id": 36,
@@ -56150,6 +56281,7 @@
       ],
       "version": 1,
       "sha256": "a32763413839bcb7c9c97867f581c08ae78ebaad5f574788495ec4e328d4e4f7",
+      "spec_path": "specs/waffle_iron_release/v1.html",
       "evidence": [
         {
           "id": 37,
@@ -56188,6 +56320,7 @@
       ],
       "version": 1,
       "sha256": "0624a7e9dd229ebc836351422a59d1888d35cc44b713852f0d2d086b88bbdb78",
+      "spec_path": "specs/waffle_iron_square/v1.html",
       "evidence": [
         {
           "id": 38,
@@ -56226,6 +56359,7 @@
       ],
       "version": 1,
       "sha256": "5627898b3721e3bd2eed59aee80d119d01179c6b73669b6e5d7957b80efdbe8e",
+      "spec_path": "specs/waffle_iron_sticks/v1.html",
       "evidence": [
         {
           "id": 39,
@@ -56264,6 +56398,7 @@
       ],
       "version": 1,
       "sha256": "150cecfc5942d75010d97c5bc57817ddda697cdefc70f7880955e7fc1b54086b",
+      "spec_path": "specs/waffle_iron_vertical/v1.html",
       "evidence": [
         {
           "id": 40,
@@ -76304,6 +76439,127 @@
       "evidence_description": "用于混合食材的家用电器。",
       "verification": "verified",
       "review_id": 25
+    },
+    {
+      "id": 1505,
+      "category_id": "C450",
+      "asset_id": null,
+      "qcode": "Q153988",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q153988",
+      "evidence_label": null,
+      "evidence_description": "通用碗候选，交付待审",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1506,
+      "category_id": "C188",
+      "asset_id": null,
+      "qcode": "Q141974090",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q141974090",
+      "evidence_label": null,
+      "evidence_description": "仅喷泉式待核",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1507,
+      "category_id": "C189",
+      "asset_id": null,
+      "qcode": "Q116753989",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q116753989",
+      "evidence_label": null,
+      "evidence_description": "贴合候选",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1508,
+      "category_id": "C190",
+      "asset_id": null,
+      "qcode": "Q1441616",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q1441616",
+      "evidence_label": null,
+      "evidence_description": "贴合候选，实际场景需核",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1509,
+      "category_id": "C1473",
+      "asset_id": null,
+      "qcode": "Q60739826",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q60739826",
+      "evidence_label": null,
+      "evidence_description": "上位候选，需核验是否接受",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1510,
+      "category_id": "C1474",
+      "asset_id": null,
+      "qcode": "Q116754020",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://commons.wikimedia.org/wiki/Category:Automatic_fish_feeders",
+      "evidence_label": null,
+      "evidence_description": "Wikimedia Commons 转引，实体直页待核",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1511,
+      "category_id": "C438",
+      "asset_id": null,
+      "qcode": "Q907099",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q907099",
+      "evidence_label": null,
+      "evidence_description": "贴合候选，已有来源待审核",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1512,
+      "category_id": "C469",
+      "asset_id": null,
+      "qcode": "Q1147545",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q1147545",
+      "evidence_label": null,
+      "evidence_description": "贴合候选，已有来源待审核",
+      "verification": "unchecked",
+      "review_id": null
+    },
+    {
+      "id": 1513,
+      "category_id": "C499",
+      "asset_id": null,
+      "qcode": "Q211841",
+      "origin": "tree_review_candidate",
+      "relation": "unknown",
+      "evidence_url": "https://www.wikidata.org/wiki/Q211841",
+      "evidence_label": null,
+      "evidence_description": "上位候选",
+      "verification": "unchecked",
+      "review_id": null
     }
-  ]
+  ],
+  "coverage": {
+    "types": 1678,
+    "with_specs": 18
+  }
 }

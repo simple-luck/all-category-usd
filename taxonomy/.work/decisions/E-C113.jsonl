@@ -1,5 +1,0 @@
-{"line":1,"name":"吸尘器","id":"C515","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C515","parent_id":"C113","name":"吸尘器","status":"confirmed","aliases":"","note":""}}
-{"line":2,"name":"扫地机器人","id":"C516","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C516","parent_id":"C113","name":"扫地机器人","status":"confirmed","aliases":"","note":""}}
-{"line":3,"name":"洗地机","id":"C517","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C517","parent_id":"C113","name":"洗地机","status":"confirmed","aliases":"","note":""}}
-{"line":4,"name":"蒸汽拖把","id":"C518","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C518","parent_id":"C113","name":"蒸汽拖把","status":"confirmed","aliases":"","note":""}}
-{"line":5,"decision":"完成","remaining":[],"review":""}
