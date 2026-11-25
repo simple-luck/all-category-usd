@@ -1,5 +1,7 @@
 # 资产审核手册
 
+> 审核概念和示例说明。正式生产规则和评估草案的适用边界见[状态矩阵](POLICY_STATUS_MATRIX.md)。
+
 已批准原则以原始需求、项目已确认决定和本轮负责人新增的分类原则为准。TAX-01、TAX-02、IDENT-01 的具体执行口径及笔类调整建议仍在审查。信息不足时选待查证，并写下缺什么，例如「需要底部照片确认底座结构」。[原始需求](<../../docs/bulk-asset-spec-requirements(1).md>) · [已确认决定](DECISIONS.md) · [笔类实物试验](../reports/agent-review/p1/pen-study/REVIEW.md)
 
 ## 第一阶段 · 物品分类库审核

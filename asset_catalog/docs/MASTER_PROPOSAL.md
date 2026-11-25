@@ -1,5 +1,7 @@
 # 全品类可交互 3D 资产分类、审核与 Spec 生产：Master Proposal v3
 
+> 长期阶段设计。原执行摘要的进度及优先级反映起草时的基线；现在请查[状态页](../../docs/STATUS.md)。正式规则入口见[索引](../../docs/INDEX.md)。
+
 > **文档定位**：工程总控路线（不替代业务需求或经正式批准的政策）。  
 > **修订日期**：2026-11-24。**事实基线**：Codex 仓库审计 `PROJECT_STATE_AUDIT_FOR_MASTER_PROPOSAL.md`，代码提交 `73621e2`，审计日期 2026-11-24。  
 > **目标仓库路径**：`asset_catalog/docs/MASTER_PROPOSAL.md`。  

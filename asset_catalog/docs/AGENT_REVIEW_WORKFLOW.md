@@ -1,5 +1,7 @@
 # 多 Agent 审核 P0 与 P1
 
+> P0/P1 历史重放入口。当前 P2 评估命令和隔离边界见[操作手册](WORKFLOW.md)。
+
 生产审批沿用现有 `reviews`、`q_mappings`、`duplicate_decisions` 和 `publications`。审核案例、独立意见和人工标签保存在独立 `review.sqlite`。P1 工具把生产库和一致性快照以只读方式打开。
 
 ## 日常入口

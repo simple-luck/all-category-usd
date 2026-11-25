@@ -2,7 +2,7 @@
 
 ## P2 政策定标与独立评估
 
-总控为 [Master Proposal v3](MASTER_PROPOSAL.md)，政策状态见 [定标矩阵](POLICY_STATUS_MATRIX.md) 和 [Active Policy Manifest](ACTIVE_POLICY_MANIFEST.json)。P1 命令继续用于历史重放；P2 只接受完整版本绑定。以下命令从仓库根目录运行。
+长期阶段设计见 [Master Proposal v3](MASTER_PROPOSAL.md)，近期任务见[当前状态](../../docs/STATUS.md)，政策状态见 [定标矩阵](POLICY_STATUS_MATRIX.md) 和 [Active Policy Manifest](ACTIVE_POLICY_MANIFEST.json)。P1 命令继续用于历史重放；P2 只接受完整版本绑定。以下命令从仓库根目录运行。
 
 ```powershell
 node asset_catalog/audit-p2.mjs policy
@@ -22,14 +22,19 @@ Runner 配置包含 run_id、mode（single、dual、triple）、models（reviewe
 
 `evaluate <参考账本> development <案例证据数组JSON> <预测数组JSON> <政策审批账本>` 从参考账本获取有效标签，不接受预测文件自带的 Gold。证据数组每项含 case_id、evidence，可附 valid_targets、verified_q_relations 或 spec_errors 注入评估约束。P2 评估只开放开发分区。无有效 Gold 时参考一致、正确弃权及严重错误率不可计算。
 
-以下命令从项目根目录运行。完整迁移、测试及报告顺序见 [WORKLOG.md](../../WORKLOG.md)。
+以下命令按 Node 24 在仓库根目录执行。生产试跑前在隔离目录初始化 SQLite，使用授权历史数据时将其恢复为独立副本。完整历史迁移和运行记录见 [WORKLOG.md](../../WORKLOG.md)。
 
 ## 审查录入
 
 在审查清单里确定变更后，用 UTF-8 JSON 数组提交决定。每条记录都有 `subject`、`id`、`decision`（`approved`、`rejected`、`needs_changes`）和 `reason`。命令在一个事务内处理整个数组，记录操作者、时间、规则版本和原始决定。可将依赖决定排在同一批次前部。
 
 ```powershell
-node asset_catalog/catalog.mjs review-import --input reviewed.json --reviewer reviewer_id
+$run = Join-Path ([IO.Path]::GetTempPath()) ('usd-catalog-' + [guid]::NewGuid())
+$db = Join-Path $run 'catalog.sqlite'
+$reports = Join-Path $run 'reports'
+$reviews = Join-Path $run 'reviews'
+node asset_catalog/catalog.mjs init-db --db $db
+node asset_catalog/catalog.mjs review-import --db $db --input reviewed.json --reviewer reviewer_id
 ```
 
 | 审查对象 | 批准时使用的字段 |
@@ -46,7 +51,7 @@ node asset_catalog/catalog.mjs review-import --input reviewed.json --reviewer re
 日常可选 Q 查询默认为离线。需要外部查询时显式添加 `--online`，每次最多十条，结果缓存为审查证据。
 
 ```powershell
-node asset_catalog/catalog.mjs q-lookup --qcodes Q104555,Q1257896
+node asset_catalog/catalog.mjs q-lookup --cache (Join-Path $run 'wikidata-cache') --qcodes Q104555,Q1257896
 ```
 
 ## 候选与小批试产
@@ -56,21 +61,22 @@ node asset_catalog/catalog.mjs q-lookup --qcodes Q104555,Q1257896
 `traits` 使用 `boundary: "standalone"`、`independentUse: true`、`usage: "daily"`、`interaction: "rigid"`。确认材质属于 `rigid` 或 `rigid_minor_soft` 后填写 `material`。食品例外用 `exception: "food"`、`living: "none"`，室内盆栽用 `exception: "indoor_potted_plant"`、`living: "indoor_potted_plant"`。其他候选使用 `exception: "none"`、`living: "none"`。
 
 ```powershell
-node asset_catalog/catalog.mjs stage-candidates --batch pilot_01 --input candidates.json
-node asset_catalog/catalog.mjs validate
-node asset_catalog/catalog.mjs review-import --input candidate_review.json --reviewer reviewer_id
-node asset_catalog/catalog.mjs add-spec --id reviewed_asset_id --input draft.md
+node asset_catalog/catalog.mjs stage-candidates --db $db --batch pilot_01 --input candidates.json
+node asset_catalog/catalog.mjs validate --db $db --out $reports --reviews $reviews
+node asset_catalog/catalog.mjs review-import --db $db --input candidate_review.json --reviewer reviewer_id
+node asset_catalog/catalog.mjs add-spec --db $db --id reviewed_asset_id --input draft.md
 ```
 
 规格草稿按[原有四字段模板](../templates/spec_template.md)编写。每类先调查 5–10 个候选，优先覆盖多来源。给 `pilot-sample --input` 的 JSON 数组记录 `batch`、`category_id`、`source_scope`、`search_minutes` 与 `raw`，每个原始候选含 `id`、`source` 及可选 `exclusion`。实际记录落库，并报告样本的有效、规格和验收数。
 
 ```powershell
-node asset_catalog/catalog.mjs pilot-sample --seed 20261122 --input pilot_observations.json
-node asset_catalog/catalog.mjs review-import --input spec_review.json --reviewer reviewer_id
-node asset_catalog/catalog.mjs validate --strict
-node asset_catalog/catalog.mjs render-site
-node asset_catalog/catalog.mjs publish --dry-run --report asset_catalog/reports/publish_dry_run.json
-node asset_catalog/catalog.mjs publish --out asset_catalog/data/exports/pilot_01
+node asset_catalog/catalog.mjs pilot-sample --db $db --out (Join-Path $reports 'pilot.md') --seed 20261122 --input pilot_observations.json
+node asset_catalog/catalog.mjs review-import --db $db --input spec_review.json --reviewer reviewer_id
+node asset_catalog/catalog.mjs validate --db $db --out $reports --reviews $reviews --strict
+node asset_catalog/catalog.mjs render-site --db $db --out (Join-Path $run 'site')
+node asset_catalog/catalog.mjs publish --db $db --dry-run --report (Join-Path $reports 'publish-dry-run.json')
+# 获正式发布授权后执行
+node asset_catalog/catalog.mjs publish --db $db --out (Join-Path $run 'pilot_01')
 ```
 
 `validate` 允许登记后尚未编写规格的候选，`--strict` 将已批准候选的发布前阻断项报告为失败。发布到新的版本目录，已发布目录可用同一命令复核清单和哈希。新版本或撤销审批使当前计数回退，历史发布保留以供追溯。
@@ -82,8 +88,8 @@ node asset_catalog/catalog.mjs publish --out asset_catalog/data/exports/pilot_01
 没有 `--apply` 时命令只读检查并输出前后差异。审批后加 `--apply` 提交。建议在正式提交前用 `--db` 指向备份副本演练。已应用的批次由输入哈希锁定，后续调整采用新批次。分类结构、Q 候选和交付审核分别记录。
 
 ```powershell
-node asset_catalog/catalog.mjs migrate-tree-review --revision tree_review_20261122 --out asset_catalog/reports/tree-migration-preview.json
-node asset_catalog/catalog.mjs migrate-tree-review --revision tree_review_20261122 --apply --out asset_catalog/reports/tree-migration-applied.json
-node asset_catalog/catalog.mjs audit-tree
-node asset_catalog/catalog.mjs render-site
+node asset_catalog/catalog.mjs migrate-tree-review --db $db --revision tree_review_20261122 --out (Join-Path $reports 'tree-migration-preview.json')
+node asset_catalog/catalog.mjs migrate-tree-review --db $db --revision tree_review_20261122 --apply --out (Join-Path $reports 'tree-migration-applied.json')
+node asset_catalog/catalog.mjs audit-tree --db $db --out (Join-Path $reports 'tree-audit')
+node asset_catalog/catalog.mjs render-site --db $db --out (Join-Path $run 'site')
 ```

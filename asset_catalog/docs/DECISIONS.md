@@ -1,6 +1,6 @@
 # 业务规则与待审决定
 
-[需求文档](../../docs/bulk-asset-spec-requirements(1).md)约束物品范围、款式计数和规格内容。[实施方案](../../docs/codex完整执行方案.md)约束迁移及审查流程。
+[需求文档](<../../docs/bulk-asset-spec-requirements(1).md>)约束物品范围、款式计数和规格内容。[实施方案](../../docs/codex完整执行方案.md)约束迁移及审查流程。
 
 ## 已实现的规则
 
