@@ -5,6 +5,7 @@ import {check,get,hash,open,write} from './src/legacy.mjs';
 import {buildGold,goldExport,importLabels} from './src/audit-gold.mjs';
 import {importDevelopmentOpinions} from './src/audit-agent-intake.mjs';
 import {csv} from './src/proposals.mjs';
+import {loadPolicyManifest} from './src/audit-contract.mjs';
 
 const [command,...args]=process.argv.slice(2);
 const options=Object.fromEntries(Array.from({length:args.length/2},(_,i)=>[args[i*2]?.slice(2),args[i*2+1]]));
@@ -16,6 +17,7 @@ function requireLedger(db) {
     '审核账本必须独立于生产库和快照');
 }
 function loadPolicy() {
+  if(!options.policy)loadPolicyManifest();
   const bytes=readFileSync(options.policy??'asset_catalog/docs/review_policy.yaml');
   const policy=JSON.parse(bytes.toString('utf8'));
   if (!options['policy-approval']) return {...policy,approval_status:'draft'};

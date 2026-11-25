@@ -1,0 +1,387 @@
+{
+  "reviewer": {
+    "candidate_cases": 1,
+    "human_labeled_cases": 0,
+    "prediction_count": 1,
+    "comparison_coverage": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "decision_agreement": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "rule_consistency": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "severe_false_passes": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "unsafe_proposals": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "evidence_authenticity": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "evidence_unverified": 0,
+    "abstention": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "disagreement": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "human_handoff": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "measured_duration_ms": null,
+    "cost_usd": {
+      "known_cases": 0,
+      "unknown_cases": 1,
+      "known_total": null,
+      "known_mean": null
+    },
+    "by_task_type": {
+      "CATEGORY_SEMANTICS": {
+        "reviewed": 1,
+        "compared": 0,
+        "matched": 0,
+        "severe_false_passes": 0,
+        "unsafe_proposals": 0,
+        "confusion_matrix": [],
+        "decision_agreement": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "omitted": [
+      {
+        "case_id": "CATEGORY_SEMANTICS:C021",
+        "reason": "missing_human_label"
+      }
+    ],
+    "evidence_support": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "by_task_reference": {
+      "CATEGORY_SEMANTICS": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "severe_by_impact": null,
+    "correct_abstention": null,
+    "missing_reference_predictions": [],
+    "invalid": [],
+    "errors": []
+  },
+  "skeptic": {
+    "candidate_cases": 1,
+    "human_labeled_cases": 0,
+    "prediction_count": 1,
+    "comparison_coverage": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "decision_agreement": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "rule_consistency": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "severe_false_passes": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "unsafe_proposals": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "evidence_authenticity": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "evidence_unverified": 0,
+    "abstention": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "disagreement": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "human_handoff": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "measured_duration_ms": null,
+    "cost_usd": {
+      "known_cases": 0,
+      "unknown_cases": 1,
+      "known_total": null,
+      "known_mean": null
+    },
+    "by_task_type": {
+      "CATEGORY_SEMANTICS": {
+        "reviewed": 1,
+        "compared": 0,
+        "matched": 0,
+        "severe_false_passes": 0,
+        "unsafe_proposals": 0,
+        "confusion_matrix": [],
+        "decision_agreement": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "omitted": [
+      {
+        "case_id": "CATEGORY_SEMANTICS:C021",
+        "reason": "missing_human_label"
+      }
+    ],
+    "evidence_support": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "by_task_reference": {
+      "CATEGORY_SEMANTICS": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "severe_by_impact": null,
+    "correct_abstention": null,
+    "missing_reference_predictions": [],
+    "invalid": [],
+    "errors": []
+  },
+  "challenge": {
+    "candidate_cases": 1,
+    "human_labeled_cases": 0,
+    "prediction_count": 1,
+    "comparison_coverage": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "decision_agreement": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "rule_consistency": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "severe_false_passes": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "unsafe_proposals": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "evidence_authenticity": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "evidence_unverified": 0,
+    "abstention": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "disagreement": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "human_handoff": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "measured_duration_ms": null,
+    "cost_usd": {
+      "known_cases": 0,
+      "unknown_cases": 1,
+      "known_total": null,
+      "known_mean": null
+    },
+    "by_task_type": {
+      "CATEGORY_SEMANTICS": {
+        "reviewed": 1,
+        "compared": 0,
+        "matched": 0,
+        "severe_false_passes": 0,
+        "unsafe_proposals": 0,
+        "confusion_matrix": [],
+        "decision_agreement": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "omitted": [
+      {
+        "case_id": "CATEGORY_SEMANTICS:C021",
+        "reason": "missing_human_label"
+      }
+    ],
+    "evidence_support": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "by_task_reference": {
+      "CATEGORY_SEMANTICS": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "severe_by_impact": null,
+    "correct_abstention": null,
+    "missing_reference_predictions": [],
+    "invalid": [],
+    "errors": []
+  },
+  "aggregate": {
+    "candidate_cases": 1,
+    "human_labeled_cases": 0,
+    "prediction_count": 1,
+    "comparison_coverage": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "decision_agreement": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "rule_consistency": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "severe_false_passes": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "unsafe_proposals": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "evidence_authenticity": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "evidence_unverified": 0,
+    "abstention": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "disagreement": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0
+    },
+    "human_handoff": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "measured_duration_ms": null,
+    "cost_usd": {
+      "known_cases": 0,
+      "unknown_cases": 1,
+      "known_total": null,
+      "known_mean": null
+    },
+    "by_task_type": {
+      "CATEGORY_SEMANTICS": {
+        "reviewed": 1,
+        "compared": 0,
+        "matched": 0,
+        "severe_false_passes": 0,
+        "unsafe_proposals": 0,
+        "confusion_matrix": [],
+        "decision_agreement": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "omitted": [
+      {
+        "case_id": "CATEGORY_SEMANTICS:C021",
+        "reason": "missing_human_label"
+      }
+    ],
+    "evidence_support": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1
+    },
+    "by_task_reference": {
+      "CATEGORY_SEMANTICS": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "severe_by_impact": null,
+    "correct_abstention": null,
+    "missing_reference_predictions": [],
+    "invalid": [],
+    "errors": []
+  },
+  "conflict": false
+}

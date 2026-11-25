@@ -293,7 +293,7 @@ test('P5–P7 隔离最小试点、按哈希验收、版本失效、渲染和发
   render(db,site);
   const html=readFileSync(join(site,'index.html'),'utf8');
   assert.ok(!html.includes('平底维持稳定'));
-  new Script(html.match(/<script>\n([\s\S]+?)<\/script>/)[1]);
+  new Script(html.match(/<script>\r?\n([\s\S]+?)<\/script>/)[1]);
   const snapshot=JSON.parse(html.match(/id="snapshot" type="application\/json">([\s\S]+?)<\/script>/)[1]);
   assert.equal(snapshot.counts.published,1);
   assert.equal(snapshot.pilot.length,1);

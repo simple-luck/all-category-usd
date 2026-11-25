@@ -2,6 +2,14 @@
 
 本仓库维护日常物品分类、款式资产、Spec 和审核记录。[业务需求](<docs/bulk-asset-spec-requirements(1).md>)定义收录与验收范围。[方案 B 工作记录](WORKLOG.md)记录每阶段的结果和执行命令。
 
+## 双人开发
+
+- A 负责分类、款式、配额及 Spec 生产。[生产启动 Prompt](asset_catalog/docs/SPEC_PIPELINE_START_PROMPT.md)
+- B 负责抽样、独立人工参考、自动评估及回归。[评估启动 Prompt](asset_catalog/docs/EVALUATION_PIPELINE_START_PROMPT.md)
+- 双方从同一版 main 开发，共同审查政策、协议和迁移。[分工](asset_catalog/docs/PARALLEL_DEVELOPMENT_PLAN.md) · [交换协议](asset_catalog/docs/PIPELINE_INTERFACE_CONTRACT.md) · [Git 启动命令](asset_catalog/docs/GIT_COLLABORATION_GUIDE.md)
+- Node.js 24 下运行 `npm --prefix asset_catalog test` 即可验证新克隆。配发受控历史文件及 Chrome 后，运行 `npm --prefix asset_catalog run test:history` 执行完整回归。[架构审计](asset_catalog/docs/PROJECT_ARCHITECTURE_AUDIT.md) · [验证记录](asset_catalog/docs/PARALLEL_READINESS_REPORT.md)
+
+
 ## 从哪里开始
 
 | 目的 | 入口 |

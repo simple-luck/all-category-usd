@@ -22,14 +22,42 @@ function el(tag,parent,text,css) {
   parent.append(n);return n;
 }
 function say(text,error=false){$('message').textContent=text;$('message').classList.toggle('error',error);}
-async function api(url,body){
+async function api(url,body,ownerKey){
   const headers={'x-reviewer':encodeURIComponent(actor),'x-holdout-key':secret};
+  if(ownerKey)headers['x-policy-owner-key']=ownerKey;
   if(body!==undefined)headers['content-type']='application/json';
   const res=await fetch(url,{headers,method:body===undefined?'GET':'POST',body:body===undefined?undefined:JSON.stringify(body)});
   const data=await res.json();
   if(!res.ok)throw new Error(data.error);
   return data;
 }
+async function renderPolicies(){
+  const host=$('policy-list');
+  try{
+    const cards=await api('/api/policies');
+    host.replaceChildren();
+    for(const c of cards){
+      const box=el('section',host,undefined,'fact'), last=c.events.at(-1);
+      el('h3',box,c.question);
+      for(const value of [c.facts,c.gap,'建议　'+c.recommendation,'适用范围　'+c.scope,
+        '例外　'+c.exceptions,'例子　'+c.examples.join('、'),'资料位置　'+c.source])el('p',box,value);
+      if(last?.status==='approved'){el('p',box,'已批准　'+last.payload.rule_text);continue;}
+      if(last?.status==='submitted')el('p',box,'已提交待批准');
+      const choice=field(box,'政策选择','choice',Object.fromEntries(c.options.map(x=>[x,x])),last?.payload.rule_text);
+      const note=el('input',el('label',box,'备注（可选） '));note.value=last?.payload.note??'';
+      const key=el('input',el('label',box,'批准密钥 '));key.type='password';
+      for(const [status,label] of Object.entries({draft:'保存草稿',submitted:'提交政策',approved:'批准规则'})){
+        const btn=el('button',box,label);btn.type='button';
+        btn.onclick=async()=>{
+          try{await api('/api/policies',{policy_id:c.id,card_hash:c.card_hash,policy_hash:c.policy_hash,
+            revision:last?.revision??0,status,choice:choice.value,note:note.value},status==='approved'?key.value:undefined);
+          say('政策记录已保存');await renderPolicies();}catch(e){say(e.message,true);}
+        };
+      }
+    }
+  }catch(e){say(e.message,true);}
+}
+$('policies').ontoggle=()=>{if($('policies').open)renderPolicies();};
 const url=(route,id)=>'/api/'+route+'?id='+encodeURIComponent(id);
 function options(select,values,empty='全部'){
   select.replaceChildren();

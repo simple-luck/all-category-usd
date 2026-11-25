@@ -1,5 +1,27 @@
 # 日常维护与交付
 
+## P2 政策定标与独立评估
+
+总控为 [Master Proposal v3](MASTER_PROPOSAL.md)，政策状态见 [定标矩阵](POLICY_STATUS_MATRIX.md) 和 [Active Policy Manifest](ACTIVE_POLICY_MANIFEST.json)。P1 命令继续用于历史重放；P2 只接受完整版本绑定。以下命令从仓库根目录运行。
+
+```powershell
+node asset_catalog/audit-p2.mjs policy
+node asset_catalog/audit-p2.mjs partition <P1源账本> <新开发账本> development review
+node asset_catalog/review-workbench.mjs --ledger <新开发账本> --port 8787
+node asset_catalog/audit-p2.mjs run <开发账本> <case_id> <证据JSON数组> <配置JSON>
+node asset_catalog/audit-p2.mjs partition <P1源账本> <新独立参考账本> development reference
+node asset_catalog/audit-p2.mjs partition <P1源账本> <保管人账本> holdout reference
+node asset_catalog/audit-p2.mjs contamination <开发账本> <保管人账本> <保管人报告路径>
+```
+
+工作台的「负责人政策卡」支持草稿与提交。服务端配置 `REVIEW_POLICY_OWNER_KEY` 才能凭同一密钥批准提交的选项。运行账本不能充当独立参考账本。保管人应给参考库和保留库设置独立的文件权限，并避免与开发库一起分发。P1 混合账本的旧访问需要显式 `--legacy-holdout true`，仅供历史追溯。
+
+独立验证员使用 `reference-card <账本> <partition> <配置JSON> <case_id> <证据JSON数组>`。保管人配置含 reviewer、role（labeler 或 adjudicator）和 access_token，并将同一凭据放入 `P2_REFERENCE_TOKEN` 环境变量。配置和结果都应保存在受控路径；审核者声明是否见过模型判断。用 `reference-submit` 加上同样参数和末尾的参考 JSON 路径提交，JSON 包含 case_id、绑定 binding、exposure 和结构化 answer。两位独立标签一致或有明确裁决，且可匹配批准规则后才计 Gold。
+
+Runner 配置包含 run_id、mode（single、dual、triple）、models（reviewer 必填，skeptic/challenge/arbiter 可覆盖）、prompt_version、parameters 和 provider_id。Mock 用 `provider_id: "mock"`，不联系网络。真实调用另外需要批准的兼容端点 endpoint、`P2_PROVIDER_KEY`、`P2_ENABLE_LIVE=yes` 和明确预算。现场从保管人处获取原始 P1 账本时用只读连接。
+
+`evaluate <参考账本> development <案例证据数组JSON> <预测数组JSON> <政策审批账本>` 从参考账本获取有效标签，不接受预测文件自带的 Gold。证据数组每项含 case_id、evidence，可附 valid_targets、verified_q_relations 或 spec_errors 注入评估约束。P2 评估只开放开发分区。无有效 Gold 时参考一致、正确弃权及严重错误率不可计算。
+
 以下命令从项目根目录运行。完整迁移、测试及报告顺序见 [WORKLOG.md](../../WORKLOG.md)。
 
 ## 审查录入

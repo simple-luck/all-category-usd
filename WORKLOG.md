@@ -205,3 +205,17 @@ node asset_catalog/catalog.mjs pilot-sample --seed 20261122
 node asset_catalog/catalog.mjs render-site
 node asset_catalog/catalog.mjs publish --dry-run --report asset_catalog/reports/publish_dry_run.json
 ```
+
+## 2026-11-24 · Master Proposal v3 P2 工程接管
+
+安装 Master Proposal v3，新增 Active Policy Manifest、政策状态矩阵、政策卡、独立参考分库、证据与版本校验、P2 评估及 Node 模型 Runner。保留 B-1 生产审批和历史 P1 运行口径。只读复核主库和历史账本。隔离开发库 C021 的 dual Mock 跑通 CLI，当前真实独立 Gold 为 0，未运行真实模型。保留集 30 条中 3 条出现与开发集共享 Spec 的信号，历史暴露状态待保管人确认。
+
+Node/Chrome 基线 16 项，P2 回归 19 项。首次分库测试发现 INSERT 占位符数量错误，修正后全通过。生产库与历史账本哈希保持一致。执行方法见 asset_catalog/docs/WORKFLOW.md，细节见 asset_catalog/reports/agent-review/p2/P2_IMPLEMENTATION_REPORT.md。
+
+## 2026-11-24 · P3-0 Vertex AI
+
+接入 Google Gen AI SDK 的 Vertex 模式与 Service Account ADC。负责人授权使用 gemini-3.1-flash-lite 做单案例冒烟。1 次纯文本尝试未收到 HTTP 响应，随后 Google OAuth 与 Vertex 官方端点的无凭据连通性诊断均超时。真实 Single、Dual 与评估尚未执行，主库和历史账本未变。Node/Chrome 回归 21 项全部通过。执行命令、脱敏清单和案例核对见 [P3-0 真实调用报告](asset_catalog/reports/agent-review/p3-real-api-smoke/REAL_API_SMOKE_REPORT.md)。
+
+随后确认 FlClashCore 在 127.0.0.1:10910 提供 HTTP CONNECT。Node 进程级代理下 OAuth 与 Vertex 可达，ADC 取令牌成功。累计 12 次 SDK 尝试、11 次 HTTP 成功。开发案例 C021 的 Reviewer 和独立 Skeptic 入库并完成离线评价，模型反证的规则 ID 无效而拒收。现有授权预算已用完，真实 Gold 仍为 0。未更改全局网络和生产数据。
+
+追加授权后收到 1 次有效 Vertex Challenge，复用已保存的 Reviewer 和独立 Skeptic。离线回放原始错误响应且 22 项 Node/Chrome 测试通过。Challenge 针对 C021 建议保留导航，规则、证据、动作均通过校验。评估结果 Gold 0、参考一致率不可计算。P3-0 停止，进入政策定标与独立参考阶段。
