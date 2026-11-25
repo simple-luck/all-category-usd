@@ -11,8 +11,7 @@
 在仓库根目录使用 Node.js 24+。下面的检查无需运行库、历史原稿、Chrome、模型凭据或 npm 安装。
 
 ```powershell
-node --test asset_catalog/tests/handoff.test.mjs
-node scripts/check-project-docs.mjs
+npm --prefix asset_catalog run test:public
 ```
 
-授权历史数据及浏览器要求见 [Git 指南](asset_catalog/docs/GIT_COLLABORATION_GUIDE.md)。早期家具、范围盘点和受控文件的去向见[历史目录说明](docs/KNOWLEDGE_GOVERNANCE.md#审计与处置)。
+公共检查在 Node.js 24 下运行文档链接与政策 Manifest 检查，以及合成 SQLite、政策绑定和交换评估测试。授权历史数据及浏览器回归使用 `npm --prefix asset_catalog run test:history`，需要保管人配发受控文件。Gold 质量结论属于独立业务评估，不由 CI 代替。运行数据权限见 [Git 指南](asset_catalog/docs/GIT_COLLABORATION_GUIDE.md)。早期家具和范围盘点的去向见[历史目录说明](docs/KNOWLEDGE_GOVERNANCE.md#审计与处置)。

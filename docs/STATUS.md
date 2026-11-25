@@ -10,12 +10,14 @@
 | 评估 | [P2 入口](../asset_catalog/audit-p2.mjs)已实现开发集分区、证据与版本绑定、审核 Runner、结构化意见、独立参考及开发评估。[C021 历史冒烟](../asset_catalog/reports/agent-review/p3-real-api-smoke/REAL_API_SMOKE_REPORT.md)验证真实调用能落账。独立人工 Gold 的最近已知记录为 **0**，准确率和策略优劣仍无有效分母。B 尚未开通协作评估流程。 |
 | 数据 | [历史基线审计](../asset_catalog/docs/PROJECT_ARCHITECTURE_AUDIT.md)记录 1,909 节点、135 款、119 份历史正文，正式验收与发布均为 **0**。这些数字有快照口径。合成及历史家具样本各自留档。 |
 | 接缝 | [交换协议](../asset_catalog/docs/PIPELINE_INTERFACE_CONTRACT.md)定义 run、对象 ID、版本、政策、证据及原字节哈希绑定。共享基线已具备发布回执和案例冻结。A 的合成样本包、B 的导入及真实反馈联调见下。 |
+| 自动检查 | [公共测试](../asset_catalog/package.json)执行活动文档与政策 Manifest 检查、合成 SQLite 和评估绑定回归；GitHub Actions 在 PR 与指定分支 push 时运行。它不需要受控数据、模型凭据或 Gold。 |
 
 ## 分支试点与未验证事项
 
 - A 的 `feature/spec-pipeline` 本地暂存了 C492 合成试点、配额和封存包。两隔离目录已对账，2 条登记、1 款合成验收、1 条预演、0 发布；样例反馈可定位，真实 B 导入尚无结果。这属于未合入工作的运行记录，详见[治理审计的 Git 范围](KNOWLEDGE_GOVERNANCE.md#审计与处置)。
 - 宠物玩具临时试演产生 3 份有公开证据的草稿，分类门槛挡下 3 条登记。C038 是导航组，C075 玩具球和 C078 漏食玩具仍需确定主归属和 Q。[迁移清单](../asset_catalog/data/reviews/category_migration.csv)
 - 公开资料批量采集、声明级溯源、自动草稿、规模化验收和容量测试尚未形成已验证链路。模型准确率、正式保留集对照和跨线真实反馈仍待验证。
+- [授权历史测试](../asset_catalog/package.json)需要忽略的原始 Spec/账本及可能的 Chrome，未纳入 CI。独立 Gold 和人工业务裁决属于评估，不以测试通过替代。
 
 ## 当前优先任务
 
