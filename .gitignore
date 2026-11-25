@@ -11,3 +11,9 @@
 /asset_catalog/reports/agent-review/**/*.sqlite*
 /asset_catalog/reports/agent-review/p1/holdout/
 /asset_catalog/reports/agent-review/p1/candidate_pool.jsonl
+/asset_catalog/reports/agent-review/p2/private/
+/asset_catalog/node_modules/
+/asset_catalog/reports/agent-review/p3-real-api-smoke/private/
+**/*service-account*.json
+**/*service_account*.json
+**/*gcp*key*.json

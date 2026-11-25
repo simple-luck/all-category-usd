@@ -12,6 +12,8 @@ check(digest===JSON.parse(readFileSync(opts['--manifest']??root+'p0/manifest.jso
 const ledgerPath=opts['--ledger']??root+'p1/review.sqlite';
 check(readFileSync(ledgerPath).subarray(0,16).toString()==='SQLite format 3\0','需使用已有审核账本');
 const ledger=open(ledgerPath),snapshot=open(snap,{readOnly:true});
-const app=workbenchServer({ledger,snapshot,digest,holdoutKey:process.env.REVIEW_HOLDOUT_KEY??''});
+const app=workbenchServer({ledger,snapshot,digest,
+  holdoutKey:opts['--legacy-holdout']==='true'?process.env.REVIEW_HOLDOUT_KEY??'':'',
+  policyOwnerKey:process.env.REVIEW_POLICY_OWNER_KEY??''});
 app.listen(Number(opts['--port']??8787),'127.0.0.1',()=>console.log('审核工作台 http://127.0.0.1:'+app.address().port));
 for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>app.close(()=>{ledger.close();snapshot.close();}));

@@ -83,6 +83,14 @@ test('Chromium 逐一标注五类真实病例及刷新、编辑、导出和盲�
       await retry(()=>evaluate("!document.querySelector('#workspace').hidden"));
     };
     await login();
+    await evaluate("document.querySelector('#policies').open=true");
+    await retry(()=>evaluate("!!document.querySelector('#policy-list select')"));
+    await evaluate("const policyChoice=document.querySelector('#policy-list select');policyChoice.selectedIndex=1;[...policyChoice.closest('section').querySelectorAll('button')].find(b=>b.textContent==='保存草稿').click()");
+    await retry(()=>evaluate("document.querySelector('#message').textContent.includes('政策记录已保存')"));
+    const policyResponse=await (await http('/api/policies')).json();
+    assert.equal(policyResponse[0].events[0].status,'draft');
+    assert.equal((await http('/api/policies',{policy_id:policyResponse[0].id,card_hash:policyResponse[0].card_hash,
+      policy_hash:policyResponse[0].policy_hash,revision:1,status:'approved',choice:policyResponse[0].options[0]})).status,400);
     async function select(id){
       await evaluate(`document.querySelector('#case-list').value=${JSON.stringify(id)};document.querySelector('#case-list').dispatchEvent(new Event('change'))`);
       await retry(()=>evaluate(`selected?.id===${JSON.stringify(id)}`));

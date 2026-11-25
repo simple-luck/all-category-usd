@@ -1,0 +1,13 @@
+{
+  "policy_file": "review_policy_p1_2.yaml",
+  "policy_version": "draft-20261123-p1.2",
+  "policy_hash": "ac9a3459b5e5f4765f58b7fc919d1b7b525471f5bac2c4b98be616d6674222bb",
+  "approval_status": "draft",
+  "approval_record": null,
+  "task_types": ["CATEGORY_SEMANTICS","SCOPE_BOUNDARY","QCODE_VALIDITY","ASSET_DEDUP_VARIANT","SPEC_QA"],
+  "historical": {
+    "draft-20261123": {"file":"review_policy.yaml","policy_hash":"6f99e7400f93ede65f0a45659e6216f4331bcec08dad390c410e14214b0f23ed"},
+    "draft-20261123-p1.1": {"file":"review_policy_p1_1.yaml","policy_hash":"4d5c8e4f455e61e8053349c62085994794a7757f8c0133d98084aca40eea745e"}
+  },
+  "compatibility": "Historical P1 results are replay-only. Re-freeze cases for P2. B-1 remains the production gate."
+}

@@ -6,6 +6,8 @@ import {actions} from './audit-gold.mjs';
 import {contextBuilder} from './audit-baseline.mjs';
 import {parseSpec} from './policy.mjs';
 import {extractSpecFeatures} from './spec-review-features.mjs';
+import {policyCards} from './policy-cards.mjs';
+import {loadPolicyManifest,freezeCase} from './audit-contract.mjs';
 
 const read=(name)=>readFileSync(new URL('../'+name,import.meta.url),'utf8');
 export const VERSION='draft-20261123-p1.1';
@@ -31,14 +33,14 @@ function matches(secret,value) {
   const a=Buffer.from(secret),b=Buffer.from(value);
   return a.length===b.length&&timingSafeEqual(a,b);
 }
-export function workbook(ledger,snapshot,digest) {
+export function workbook(ledger,snapshot,digest,{legacyHoldout=false}={}) {
   check(get(ledger,"SELECT name FROM sqlite_schema WHERE name='audit_cases'")&&
     !get(ledger,"SELECT name FROM sqlite_schema WHERE name='category_nodes'"),'请使用独立审核账本');
   const manifest=parse(read('data/reviews/p1-1-case-overlays.json'));
-  manifest.holdout=parse(read('reports/agent-review/p1/holdout/p1-1-case-overlays.json'));
+  if(legacyHoldout)manifest.holdout=parse(read('reports/agent-review/p1/holdout/p1-1-case-overlays.json'));
   const cases=new Map();
   const build=contextBuilder(snapshot,digest);
-  for(const row of rows(ledger,'SELECT card_json FROM audit_cases ORDER BY rowid')) {
+  for(const row of rows(ledger,'SELECT card_json FROM audit_cases '+(legacyHoldout?'':"WHERE split<>'holdout'")+' ORDER BY rowid')) {
     const c=parse(row.card_json);
     check(c.db_snapshot_hash===digest,'卡片与快照 SHA-256 不一致');
     const replacement=manifest[c.split]?.[c.case_id];
@@ -200,9 +202,14 @@ function validate(c,input,db,availableEvidence) {
     check(s&&specFacts(s.markdown).some(x=>x.id===p.paragraph_id),'请选择本规格版本的段落');
   }
 }
-export function workbenchServer({ledger,snapshot,digest,holdoutKey=''}) {
-  const cases=workbook(ledger,snapshot,digest);
+export function workbenchServer({ledger,snapshot,digest,holdoutKey='',policyOwnerKey=''}) {
+  if(get(ledger,"SELECT name FROM sqlite_schema WHERE name='p2_partition'")){
+    const meta=get(ledger,'SELECT partition,lane FROM p2_partition WHERE id=1');
+    check(meta?.partition==='development'&&meta.lane==='review'&&!holdoutKey,'Workbench requires development review ledger');
+  }
+  const cases=workbook(ledger,snapshot,digest,{legacyHoldout:Boolean(holdoutKey)});
   ledger.exec(read('data/migrations/audit_workbench.sql'));
+  const policies=policyCards(ledger), {manifest:activePolicy}=loadPolicyManifest();
   const external=new Map(parse(read('reports/agent-review/p1/wikidata-evidence.json')).map(x=>[x.qcode,x]));
   const response=(res,status,data,type='application/json; charset=utf-8')=>{
     res.writeHead(status,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',
@@ -225,6 +232,14 @@ export function workbenchServer({ledger,snapshot,digest,holdoutKey=''}) {
       const id=url.searchParams.get('id');
       const c=cases.get(id);
       const view=blind?'holdout':'development';
+      if(url.pathname==='/api/policies'){
+        if(req.method==='GET')return response(res,200,policies.list());
+        if(req.method==='POST'){
+          let buffer='';
+          for await(const chunk of req){buffer+=chunk;check(buffer.length<=24000,'请求过大');}
+          return response(res,200,policies.save(parse(buffer),reviewer,matches(policyOwnerKey,req.headers['x-policy-owner-key'])));
+        }
+      }
       if (req.method==='GET'&&url.pathname==='/api/list') {
         const historical=new Set(rows(ledger,'SELECT case_id FROM audit_labels WHERE reviewer=?',reviewer).map(x=>x.case_id));
         const all=rows(ledger,`SELECT e.case_id,e.reviewer,e.status,e.payload_json FROM audit_workbench_events e
@@ -237,7 +252,7 @@ export function workbenchServer({ledger,snapshot,digest,holdoutKey=''}) {
             path:path(x.contexts[0]),status:own?.status??(!x.original_case_id&&historical.has(x.case_id)?'draft':'unreviewed'),
             dispute:new Set(choices).size>1};
         });
-        return response(res,200,{items,version:VERSION,snapshot:digest.slice(0,12),blind,
+        return response(res,200,{items,version:VERSION,active_policy:activePolicy.policy_version,snapshot:digest.slice(0,12),blind,
           last:get(ledger,'SELECT case_id FROM audit_workbench_progress WHERE reviewer=? AND view=?',reviewer,view)?.case_id});
       }
       if(req.method==='GET'&&url.pathname==='/api/targets'){
@@ -261,6 +276,7 @@ export function workbenchServer({ledger,snapshot,digest,holdoutKey=''}) {
         {...presentation(c,snapshot,external),saved:saved(ledger,c,reviewer)});
       if(req.method==='GET'&&url.pathname==='/api/details')return response(res,200,c);
       if(req.method==='GET'&&url.pathname==='/api/agent'){
+        if(c.split==='holdout')return response(res,403,{error:'保留案例不展示 Agent 意见'});
         if(!['submitted','finalized'].includes(saved(ledger,c,reviewer)?.status))return response(res,403,{error:'提交独立初判后才可查看'});
         return response(res,200,rows(ledger,`SELECT role,run_version,opinion_json FROM audit_opinions
           WHERE case_id=? AND run_version LIKE 'agent-p1-%' AND role<>'Arbiter' ORDER BY role`,id)
@@ -286,6 +302,7 @@ export function workbenchServer({ledger,snapshot,digest,holdoutKey=''}) {
             VALUES(?,?,?,?,?,?,?,?,?)`,id,c.original_case_id??id,reviewer,body.status,prior+1,VERSION,digest,c.spec_sha256_if_any??null,
           json({...body.payload,rule_ids:tasks[c.task_type][1],evidence_refs:evidence,
             evidence_draft_version:shown.evidence_draft_version,
+            binding:freezeCase(c,activePolicy,[...new Map(shown.sources.map(s=>[s.id,s])).values()]),
             comparison_spec_versions:shown.contexts.filter(x=>x.comparison).map(x=>({
               asset_id:x.asset_id,version:x.comparison.version,sha256:x.comparison.spec_sha256
             }))}));
