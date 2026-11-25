@@ -1,5 +1,7 @@
 # 方案 B 执行记录
 
+> 历史执行记录。下列命令保留当时的调用方式。当前操作以[日常手册](asset_catalog/docs/WORKFLOW.md)为准，最新状态见[状态页](docs/STATUS.md)。
+
 日期 2026-11-22（北京时间）。业务依据为 [bulk-asset-spec-requirements(1).md](<docs/bulk-asset-spec-requirements(1).md>)。执行顺序采用 [方案 B](docs/codex完整执行方案.md)，问题定位参考 [问题清单](docs/问题清单.txt)。
 
 ## 核验结果
@@ -16,8 +18,8 @@
 
 | 阶段 | 代码与测试 | 生成文件和状态 |
 | --- | --- | --- |
-| P0 盘点 | [legacy.mjs](asset_catalog/src/legacy.mjs)；脚本提取、计数和重复脚本测试 | [库存报告](asset_catalog/reports/inventory.md)、[基线元数据](asset_catalog/data/raw/snapshot.json)、[原始 HTML](asset_catalog/data/raw/source.html)、[原始 JSON](asset_catalog/data/raw/legacy_catalog.json) |
-| P1 主库 | [001.sql](asset_catalog/data/migrations/001.sql)、[legacy.mjs](asset_catalog/src/legacy.mjs)；原文件、中文、精确字节、重复导入和二次导入测试 | [SQLite](asset_catalog/data/catalog.sqlite)、[规格归档](asset_catalog/data/raw/specs)、[往返 JSON](asset_catalog/data/exports/legacy_roundtrip.json) |
+| P0 盘点 | [legacy.mjs](asset_catalog/src/legacy.mjs)；脚本提取、计数和重复脚本测试 | [库存报告](asset_catalog/reports/inventory.md)、`asset_catalog/data/raw/` 的基线元数据、原始 HTML 和 JSON（受控配发） |
+| P1 主库 | [001.sql](asset_catalog/data/migrations/001.sql)、[legacy.mjs](asset_catalog/src/legacy.mjs)；原文件、中文、精确字节、重复导入和二次导入测试 | `asset_catalog/data/catalog.sqlite` 和 `asset_catalog/data/raw/specs`（受控配发）、[往返 JSON](asset_catalog/data/exports/legacy_roundtrip.json) |
 | P2 迁移建议 | [proposals.mjs](asset_catalog/src/proposals.mjs)；全量映射和争议类别回归测试 | [分类审查](asset_catalog/data/reviews/category_migration.csv)、[款式审查](asset_catalog/data/reviews/asset_migration.csv)、[范围审查](asset_catalog/data/reviews/scope_review.csv)、[前后树建议](asset_catalog/data/reviews/tree_proposal.json)、[迁移报告](asset_catalog/reports/migration.md) |
 | P3 Q 与证据 | [wikidata.mjs](asset_catalog/src/wikidata.mjs)、[review.mjs](asset_catalog/src/review.mjs)；Q 冲突、离线、缓存及重试测试 | [Q 审查清单](asset_catalog/data/reviews/qcode_review.csv)，保留节点 Q、匹配参考 Q、原稿 Q，真实交付 Q 均待审 |
 | P4 校验审核 | [policy.mjs](asset_catalog/src/policy.mjs)、[review.mjs](asset_catalog/src/review.mjs)；正文、引用、循环、范围、组件、去重和拒绝主记录测试 | [质量报告](asset_catalog/reports/quality.md)、[重复审查](asset_catalog/data/reviews/duplicate_review.csv)、[人工审批清单](asset_catalog/docs/DECISIONS.md) |
@@ -114,7 +116,7 @@ node asset_catalog/catalog.mjs audit-tree
 - `PRAGMA integrity_check` 返回 `ok`，外键校验 0 条异常，严格校验通过。新增 215 条目录规则、30 条专项意见、18 条重叠对照和 9 条待审 Q 候选。
 - C187 作为宠物导航入口可直接跳到 C450「碗」。洗脚杯与鱼缸刮藻器保留稳定 ID，并调整到宠物清洁组。分类树、迁移清单和 Q 队列已由迁移后的 SQLite 重新生成。
 
-[迁移前备份](asset_catalog/data/backups/catalog-before-tree-review-20261122.sqlite) · [只读预演](asset_catalog/reports/tree-migration-preview.json) · [副本验证](asset_catalog/reports/tree-migration-rehearsal.json) · [正式迁移回执](asset_catalog/reports/tree-migration-applied.json) · [分类网页](asset_catalog/site/index.html)
+`asset_catalog/data/backups/catalog-before-tree-review-20261122.sqlite`（受控备份） · [只读预演](asset_catalog/reports/tree-migration-preview.json) · [副本验证](asset_catalog/reports/tree-migration-rehearsal.json) · [正式迁移回执](asset_catalog/reports/tree-migration-applied.json) · [分类网页](asset_catalog/site/index.html)
 
 ### 规格正文浏览
 

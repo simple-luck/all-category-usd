@@ -1,5 +1,7 @@
 # SQLite 分类与 Spec 的多 Agent 逐条审核系统：Codex 实施规范 v1
 
+> 多 Agent 审核的原始设计记录。实际命令和版本约束见[操作手册](../asset_catalog/docs/WORKFLOW.md)及[接口协议](../asset_catalog/docs/PIPELINE_INTERFACE_CONTRACT.md)。
+
 ## 0. 目标、事实、边界
 目标：在不丢失已有 1,909 分类节点、135 物品记录、119 原始 Spec 的前提下，实现可重放、证据驱动、逐条审查的分类、范围、Q、重复、Spec 质量流水线。目标是逼近审慎人工审核过程，而不是把 LLM 的共识当事实。自动通过只针对明确低风险且所有强约束通过的记录；高风险交人仲裁。
 

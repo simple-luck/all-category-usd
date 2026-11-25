@@ -1,5 +1,7 @@
 # Codex Implementation Brief — Daily Object Taxonomy / 100k Spec Pipeline (方案 B)
 
+> 历史生产方案 B，用于追溯旧 P0–P7 阶段。当前状态和下一步见[状态页](STATUS.md)，正式业务要求见[索引](INDEX.md)。
+
 ## 0. Authority and safety
 Read first: `bulk-asset-spec-requirements(1)(3).md`, `category_tree (2)(2).html`, `问题清单.txt`, and repository-local `asset-spec.md` if present. The requirements file is the top authority. When absent, do not invent additional binding spec fields or change output template. This document specifies design/implementation tasks, **not preapproved classification/Q changes**.
 

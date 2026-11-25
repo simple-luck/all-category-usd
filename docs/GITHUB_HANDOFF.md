@@ -1,5 +1,7 @@
 # GitHub 协作提交清单
 
+> 早期协作提交范围的盘点。当前启动和同步见 [Git 指南](../asset_catalog/docs/GIT_COLLABORATION_GUIDE.md)。
+
 ## 提交到协作仓库
 
 - 根目录的 README、WORKLOG 和业务需求、实施规范。历史分类 HTML 见下方的基线材料。
