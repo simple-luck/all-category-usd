@@ -54,7 +54,7 @@ node asset_catalog/audit-p2.mjs partition $sourceLedger (Join-Path $run 'review.
 node asset_catalog/audit-p2.mjs partition $sourceLedger (Join-Path $run 'reference.sqlite') development reference
 ```
 
-合成数据按同一 schema 制作且标注来源。只有要运行 Vertex 入口且已取得运行授权时，按锁文件安装 SDK 并准备独立凭据。工作台或 Chrome 回归依赖配套历史输入及 Chrome；运行合成快测无需私有模型配置。
+从仓库根目录运行 `npm --prefix asset_catalog test` 执行纯代码快测，配发受控文件及 Chrome 后运行 `npm --prefix asset_catalog run test:history`。合成数据按同一 schema 制作且标注来源。只有要运行 Vertex 入口且已取得运行授权时，按锁文件安装 SDK 并准备独立凭据。工作台或 Chrome 回归依赖配套历史输入及 Chrome；运行合成快测无需私有模型配置。
 
 ## 发布与同步顺序
 

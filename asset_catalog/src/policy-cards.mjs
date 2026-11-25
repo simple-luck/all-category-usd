@@ -3,18 +3,24 @@ import {check,rows,run,json,transaction} from './legacy.mjs';
 import {digest,loadPolicyManifest} from './audit-contract.mjs';
 
 const cards=JSON.parse(readFileSync(new URL('../data/reviews/p2-policy-cards.json',import.meta.url),'utf8'));
+// Only explicit case scopes and reviewed actions can make a policy usable for Gold.
+const actionsByOption=new Map([['P2-PEN',[['keep','merge'],['keep']]]]);
+
 export function approvedRules(db){
   const {manifest}=loadPolicyManifest();
   const grouped=new Map();
   for(const row of rows(db,"SELECT policy_id,payload FROM p2_policy_events WHERE status='approved'")){
     const event=JSON.parse(row.payload),card=cards.find(c=>c.id===row.policy_id);
     if(!card||event.card_hash!==digest(card)||event.policy_hash!==manifest.policy_hash)continue;
-    const ids=grouped.get(card.rule)??new Set();
-    for(const id of card.case_ids)ids.add(id);
-    grouped.set(card.rule,ids);
+    const option=event.constraints?.option;
+    const allowed=actionsByOption.get(card.id)?.[option];
+    if(!allowed||event.rule_text!==card.options[option]||!card.case_ids.length)continue;
+    const cases=grouped.get(card.rule)??new Map();
+    for(const id of card.case_ids)cases.set(id,allowed);
+    grouped.set(card.rule,cases);
   }
-  return new Map([...grouped].map(([rule,ids])=>[rule,{status:'approved',policy_hash:manifest.policy_hash,
-    applies:card=>ids.has(card.case_id)}]));
+  return new Map([...grouped].map(([rule,cases])=>[rule,{status:'approved',policy_hash:manifest.policy_hash,
+    allows:(card,label)=>cases.get(card.case_id)?.includes(label.decision)===true}]));
 }
 export function policyCards(db) {
   db.exec(`CREATE TABLE IF NOT EXISTS p2_policy_events (

@@ -10,7 +10,7 @@ import {get,hash,open,write} from '../src/legacy.mjs';
 import {workbenchServer} from '../src/review-workbench.mjs';
 
 const chrome=process.env.REVIEW_CHROME??'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const base='asset_catalog/reports/agent-review';
+const base=join(import.meta.dirname,'../reports/agent-review');
 const snapshots=process.env.REVIEW_SCREENSHOT_DIR;
 const credentials={'x-reviewer':'browser-fixture'};
 test('Chromium 逐一标注五类真实病例及刷新、编辑、导出和盲测门禁',{timeout:60000},async()=>{

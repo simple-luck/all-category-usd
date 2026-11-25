@@ -10,8 +10,8 @@ import {runAudit} from '../src/audit-runner.mjs';
 import {policyCards,approvedRules} from '../src/policy-cards.mjs';
 import {assessFacts,wikidataFact} from '../src/audit-evidence.mjs';
 
-const root='asset_catalog/reports/agent-review/p1/review.sqlite';
-const main='asset_catalog/data/catalog.sqlite';
+const root=join(import.meta.dirname,'../reports/agent-review/p1/review.sqlite');
+const main=new URL('../data/catalog.sqlite',import.meta.url);
 const {manifest}=loadPolicyManifest();
 const fact={id:'f',statement:'尾部按动伸缩',evidence_ids:['manual']};
 const evidence=[{id:'manual',url:'https://example.invalid/fixture',document_id:'offline_fixture',retrieved_at:'2026-11-24',

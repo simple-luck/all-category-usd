@@ -52,7 +52,7 @@ try{
     const rules=get(approvals,"SELECT 1 FROM sqlite_schema WHERE name='p2_policy_events'")?approvedRules(approvals):new Map();
     const service=createReferenceService(db,{partition,reviewers:new Map(),ruleApprovals:rules});
     const cases=read(bundles).map(({case_id,evidence=[],valid_targets,verified_q_relations,spec_errors})=>({
-      ...service.gold(case_id,evidence),evidence,valid_targets,verified_q_relations,spec_errors
+      ...service.gold(case_id,evidence),card:service.inputFor(case_id,evidence).card,evidence,valid_targets,verified_q_relations,spec_errors
     }));
     result=evaluateP2(cases,read(opinions));
   }else if(command==='run'){

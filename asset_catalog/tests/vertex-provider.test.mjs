@@ -31,7 +31,7 @@ test('Vertex adapter sends bounded structured requests and omits prior answers f
   assert.equal(calls.length,2);
 });
 
-const root='asset_catalog/reports/agent-review/p3-real-api-smoke/private/';
+const root=import.meta.dirname+'/../reports/agent-review/p3-real-api-smoke/private/';
 test('offline replay rejects actual invalid Vertex responses and preserves accepted independent opinions',
   {skip:!['vertex-proxy-1','vertex-proxy-2','vertex-proxy-3'].every(name=>existsSync(root+name+'/development.sqlite'))},()=>{
   const replay=(name,role)=>{

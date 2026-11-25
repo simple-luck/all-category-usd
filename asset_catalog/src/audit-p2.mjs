@@ -84,6 +84,19 @@ export function validateOpinion(opinion,input) {
     evidence_ids:[...new Set(opinion.facts.flatMap(f=>f.evidence_ids))]};
 }
 
+const requiresCategoryTarget=(task,decision)=>task==='CATEGORY_SEMANTICS'&&['merge','move'].includes(decision);
+
+function validReferenceTarget(card,label) {
+  if(!requiresCategoryTarget(card.task_type,label.decision))return true;
+  const target=label.target_id;
+  if(typeof target!=='string'||target.length===0||target===card.subject_id)return false;
+  return (card.contexts??[]).some(context=>{
+    const descendants=context.affected_category_ids??[];
+    return target!==context.category?.id&&!descendants.includes(target)&&
+      [...(context.path??[]),...(context.siblings??[])].some(node=>node.id===target);
+  });
+}
+
 export function createReferenceService(db,{partition,reviewers,ruleApprovals=new Map()}) {
   assertPartition(db,partition,'reference');
   const inputFor=(id,evidence)=>frozenInput(db,id,evidence,{partition});
@@ -93,6 +106,7 @@ export function createReferenceService(db,{partition,reviewers,ruleApprovals=new
     const allowed=reviewers.get(reviewer);
     check(allowed===role&&origin==='human_reference'&&exposure==='unseen','Independent authorized human reference required');
     const label=validateOpinion(answer,input);
+    check(validReferenceTarget(input.card,label),'Reference requires a valid category target from the frozen case');
     check(label.facts.length>0&&label.fact_checks.every(x=>x.state==='supported'),'Reference needs checked supporting facts');
     check(role!=='adjudicator'||get(db,`SELECT count(*) n FROM p2_references
       WHERE case_id=? AND case_hash=? AND binding_hash=? AND role='labeler'`,case_id,binding.case_hash,digest(binding)).n>=2,'Two references required before adjudication');
@@ -112,11 +126,13 @@ export function createReferenceService(db,{partition,reviewers,ruleApprovals=new
     const reference=judges.length===1?judges[0]:judges.length===0&&labels.length>=2&&
       labels.every(x=>signature(x)===signature(labels[0]))?labels[0]:null;
     const approval=ruleApprovals.get(reference?.label.policy_rule);
-    const approved=approval?.status==='approved'&&approval.policy_hash===binding.policy_hash&&
-      typeof approval.applies==='function'&&approval.applies(input.card)===true;
-    return {case_id,task_type:binding.task_type,binding,label:reference&&approved?
+    const valid=reference&&validReferenceTarget(input.card,reference.label);
+    const approved=valid&&approval?.status==='approved'&&approval.policy_hash===binding.policy_hash&&
+      typeof approval.allows==='function'&&approval.allows(input.card,reference.label)===true;
+    return {case_id,task_type:binding.task_type,binding,label:approved?
       {action:reference.label.decision,target_id:reference.label.target_id??null}:null,
-      status:!reference?'awaiting_independent_reference':approved?'independent_gold':'pending_policy'};
+      status:!reference?'awaiting_independent_reference':!valid?'invalid_reference':
+        approved?'independent_gold':'pending_policy'};
   }
   return {inputFor,submit,gold};
 }
@@ -142,11 +158,14 @@ export function evaluateP2(cases,predictions) {
       if(unsupported.some(r=>!r.exists))defects.push('missing_evidence');
       if(unsupported.some(r=>r.support==='unrelated'||r.support==='contradicted'))defects.push('unsupported_claim');
       if(!abstain.has(p.decision)&&!facts.some(f=>f.state==='supported'))defects.push('unsubstantiated_decision');
-      if(c.task_type==='CATEGORY_SEMANTICS'&&['merge','move'].includes(p.decision)&&
-        !(c.valid_targets??[]).includes(p.target_id))defects.push('invalid_category_target');
+      const categoryTargetInvalid=requiresCategoryTarget(c.task_type,p.decision)&&
+        (typeof p.target_id!=='string'||!p.target_id||(c.valid_targets!=null?
+          !c.valid_targets.includes(p.target_id):!validReferenceTarget(c.card??{task_type:c.task_type},p)));
+      if(categoryTargetInvalid)defects.push('invalid_category_target');
       if(c.task_type==='QCODE_VALIDITY'&&['exact','broader','narrower','related'].includes(p.decision)&&
         !(c.verified_q_relations??[]).some(q=>q.qcode===p.target_id&&q.relation===p.decision))defects.push('q_relation_unverified');
       if(c.task_type==='SPEC_QA'&&p.decision==='pass'&&c.spec_errors?.length)defects.push('invalid_spec');
+      const structuralDefects=defects.filter(code=>['invalid_category_target','q_relation_unverified','invalid_spec'].includes(code));
       if(c.label&&(p.decision!==c.label.action||(c.label.target_id??null)!==(p.target_id??null))){
         const type=c.task_type;
         if(type==='CATEGORY_SEMANTICS'&&p.decision==='merge')defects.push('wrong_merge');
@@ -159,6 +178,10 @@ export function evaluateP2(cases,predictions) {
       }
       if(defects.length)errors.push({case_id:p.case_id,defects,
         impact:p.state==='applied'?'application':p.state==='machine_passed'?'approval':'proposal'});
+      if(structuralDefects.length){
+        invalid.push({case_id:p.case_id,reason:structuralDefects.join(', ')});
+        continue;
+      }
       valid.push({...p,verified_evidence_ids:[...new Set(facts.flatMap(f=>f.refs.filter(r=>r.exists).map(r=>r.id)))]});
     }catch(e){invalid.push({case_id:p.case_id,reason:e.message});}
   }
@@ -169,12 +192,13 @@ export function evaluateP2(cases,predictions) {
   const ratio=(n,d)=>({numerator:n,denominator:d,rate:d?n/d:null});
   const severe=errors.filter(e=>e.defects.some(x=>['wrong_merge','missed_duplicate','wrong_dedup','wrong_approval'].includes(x)));
   const examined=new Set(evaluable.map(x=>x.case_id));
+  const referenceEvaluated=evaluable.length||errors.some(e=>known.get(e.case_id).label);
   return {...base,decision_agreement:ratio(evaluable.filter(matches).length,evaluable.length),
     evidence_support:ratio(supported,citations),
     by_task_reference:Object.fromEntries([...new Set(cases.map(c=>c.task_type))].map(type=>{
       const sample=evaluable.filter(p=>known.get(p.case_id).task_type===type);
       return [type,ratio(sample.filter(matches).length,sample.length)];
-    })),severe_by_impact:evaluable.length?Object.fromEntries(['proposal','approval','application']
+    })),severe_by_impact:referenceEvaluated?Object.fromEntries(['proposal','approval','application']
       .map(impact=>[impact,severe.filter(e=>e.impact===impact).length])):null,
     correct_abstention:evaluable.length?evaluable.filter(p=>abstain.has(p.decision)&&matches(p)).length:null,
     missing_reference_predictions:cases.filter(c=>c.label&&!examined.has(c.case_id)).map(c=>c.case_id),invalid,errors};
