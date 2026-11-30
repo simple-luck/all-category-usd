@@ -1,0 +1,153 @@
+{
+  "parent": "C:/Users/admin/.codex/visualizations/2026/11/25/01a2115b-e610-7df0-ae75-4a7c68a104db/c498-source-batch-20261130/accepted",
+  "output": "C:/Users/admin/.codex/visualizations/2026/11/25/01a2115b-e610-7df0-ae75-4a7c68a104db/c498-source-batch-20261130/evidence-recheck",
+  "pages_per_item": 4,
+  "hosts": [
+    "fellowproducts.com",
+    "help.fellowproducts.com",
+    "bonavita.co",
+    "www.bonavita.co",
+    "cdn.shopify.com",
+    "cdn-img.russellhobbs.com"
+  ],
+  "network_proxy": "http://127.0.0.1:10910",
+  "source_db": "D:/Projects/全品类USD/asset_catalog/data/catalog.sqlite",
+  "batch_config": "D:/Projects/全品类USD/asset_catalog/data/reviews/c498-source-batch.json",
+  "parent_review": "C:/Users/admin/.codex/visualizations/2026/11/25/01a2115b-e610-7df0-ae75-4a7c68a104db/c498-source-batch-20261130/review.json",
+  "jobs": [
+    {
+      "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43041940635748",
+      "targets": [
+        "kettle_dome"
+      ],
+      "sources": [
+        {
+          "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43041940635748",
+          "side": "candidate"
+        },
+        {
+          "url": "https://fellowproducts.com/pages/gear-guide-clyde-electric-kettle",
+          "side": "candidate"
+        },
+        {
+          "url": "https://cdn-img.russellhobbs.com/manager/russellhobbs_com/PDFs/user-manuals/rhk32-heritage-kettle-manual.pdf",
+          "side": "kettle_dome"
+        }
+      ],
+      "terms": [
+        "LED switch",
+        "of the lid",
+        "gear guide",
+        "heat-resistant",
+        "switch",
+        "stainless steel"
+      ]
+    },
+    {
+      "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43042006433892",
+      "targets": [
+        "kettle_dome"
+      ],
+      "sources": [
+        {
+          "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43042006433892",
+          "side": "candidate"
+        },
+        {
+          "url": "https://fellowproducts.com/pages/gear-guide-clyde-electric-kettle",
+          "side": "candidate"
+        },
+        {
+          "url": "https://cdn-img.russellhobbs.com/manager/russellhobbs_com/PDFs/user-manuals/rhk32-heritage-kettle-manual.pdf",
+          "side": "kettle_dome"
+        }
+      ],
+      "terms": [
+        "LED switch",
+        "of the lid",
+        "gear guide",
+        "smoke green",
+        "switch",
+        "stainless steel"
+      ]
+    },
+    {
+      "url": "https://bonavita.co/products/1-0l-variable-temperature-kettle",
+      "targets": [
+        "kettle_gooseneck"
+      ],
+      "sources": [
+        {
+          "url": "https://bonavita.co/products/1-0l-variable-temperature-kettle",
+          "side": "candidate"
+        },
+        {
+          "url": "https://www.bonavita.co/collections/parts-accessories/products/replacement-base-for-interurban-1-0l-variable-temperature-kettle",
+          "side": "candidate"
+        },
+        {
+          "url": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle",
+          "side": "kettle_gooseneck"
+        },
+        {
+          "url": "https://bonavita.co/s/files/1/0568/6132/7532/files/Bonavita_Electric_Gooseneck_Kettle_Manual_v-1662901522.pdf",
+          "side": "candidate"
+        }
+      ],
+      "terms": [
+        "will also fit",
+        "Temperature Set",
+        "wide spout",
+        "gooseneck spout",
+        "Hold Button",
+        "temperature control"
+      ],
+      "observations": [
+        {
+          "url": "https://www.bonavita.co/collections/parts-accessories/products/replacement-base-for-interurban-1-0l-variable-temperature-kettle",
+          "phrase": "this base will also fit",
+          "note": "原厂替换底座明确可适配原版 1L，已建立与 Interurban 的部件兼容证据。整机结构仍需继续对照。"
+        }
+      ]
+    },
+    {
+      "url": "https://bonavita.co/products/interurban-1-0l-variable-temperature-kettle",
+      "targets": [
+        "kettle_gooseneck"
+      ],
+      "sources": [
+        {
+          "url": "https://bonavita.co/products/interurban-1-0l-variable-temperature-kettle",
+          "side": "candidate"
+        },
+        {
+          "url": "https://www.bonavita.co/collections/parts-accessories/products/replacement-base-for-interurban-1-0l-variable-temperature-kettle",
+          "side": "candidate"
+        },
+        {
+          "url": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle",
+          "side": "kettle_gooseneck"
+        },
+        {
+          "url": "https://bonavita.co/s/files/1/0568/6132/7532/files/Bonavita_Electric_Gooseneck_Kettle_Manual_v-1662901522.pdf",
+          "side": "candidate"
+        }
+      ],
+      "terms": [
+        "will also fit",
+        "Preset Temperature Button",
+        "gooseneck spout",
+        "Hold Button",
+        "stainless steel base",
+        "temperature control"
+      ],
+      "observations": [
+        {
+          "url": "https://www.bonavita.co/collections/parts-accessories/products/replacement-base-for-interurban-1-0l-variable-temperature-kettle",
+          "phrase": "this base will also fit",
+          "note": "原厂替换底座明确可适配原版 1L，已建立与 Interurban 的部件兼容证据。整机结构仍需继续对照。"
+        }
+      ]
+    }
+  ]
+}

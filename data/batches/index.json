@@ -1,0 +1,12 @@
+{
+  "batches": [
+    {
+      "id": "hinge-30-pilot",
+      "goal": "30 个真实独立款式正式入库（accepted），覆盖 20 个已批准物品类型的铰链交互",
+      "task": "data/batches/hinge-30-pilot/task.json",
+      "ledger": "data/batches/hinge-30-pilot/ledger.ndjson",
+      "created": "2026-11-30T23:30:00+08:00",
+      "status": "in_progress"
+    }
+  ]
+}

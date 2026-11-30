@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinge-30-pilot",
+  "mode": "fill_quota",
+  "completion": {
+    "metric": "accepted",
+    "target": 30,
+    "source_db": "data/catalog.sqlite",
+    "membership": "花名册（ledger.ndjson 登记的全部 asset_id）是本批次成员的唯一权威；库内 assets.batch 标签降级为出处备注（记入每款 db_batch_tag 字段），不参与计数",
+    "definition": "花名册成员在正式库中通过 findings() accepted 判定（当前版本正文 + 绑定该版本的 B-1 spec 审批 + 无阻断）的款式数；直接复用 findings() 既有绑定规则，不另写计数 SQL"
+  },
+  "candidate_scope": {
+    "categories": "all_approved_with_delivery_q",
+    "interaction": "hinge",
+    "requires": ["category_approved", "delivery_q_verified"]
+  },
+  "coverage": {
+    "min_per_category": 1,
+    "replacement": "same_category_first_then_pool",
+    "note": "本批 30 款覆盖 20 个已批准品类；C828 台灯 3 款、C093 椅凳与 C400 衣柜各 2 款，其余品类各 1 款。任一品类全部失败时须在同品类补入，同品类池空才允许跨品类"
+  },
+  "autonomy": [
+    "查原厂资料",
+    "补证",
+    "同范围补候选",
+    "重试可恢复错误",
+    "续跑已获授权的复审和入库步骤"
+  ],
+  "stop_when": [
+    "candidate_pool_exhausted",
+    "budget_exhausted",
+    "policy_conflict",
+    "physical_measurement_required_and_no_substitute",
+    "external_permission_needed"
+  ],
+  "budget": {
+    "vertex_requests": 40,
+    "evidence_pages_per_asset": 6,
+    "evidence_sources_per_asset": 3,
+    "notes": "费用以云端账单为准；补证预算按款计，超限即按 coverage.replacement 处理"
+  },
+  "publish": {
+    "separate": true,
+    "note": "发布按既有授权单独执行，不计入本批完成条件"
+  }
+}

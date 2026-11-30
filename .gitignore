@@ -15,3 +15,7 @@
 **/*gcp*key*.json
 /.workbuddy/
 /archive/
+/data/batches/*/batch-lock.sqlite
+/data/batches/*/runs/*/discovery/
+/data/batches/*/runs/*/specs/
+/data/batches/*/runs/*/lock.sqlite

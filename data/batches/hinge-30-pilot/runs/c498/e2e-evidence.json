@@ -1,0 +1,589 @@
+[
+  {
+    "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43041940635748",
+    "model": "Clyde Electric / Matte Black",
+    "outcome": "pending",
+    "reason": "同系列颜色可归并。与历史 kettle_dome 均有上方拱形握把，原厂照片支持外廓差异，重做前需对照历史开关及壶盖机构，确认差异超过轮廓微调。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43041940635748",
+        "locator": "Details、How it works 和商品图",
+        "claim": "矮壶体、宽壶嘴、上拱把手与一键开关。"
+      }
+    ],
+    "anchors": [
+      "drip-free",
+      "one-touch boiling"
+    ]
+  },
+  {
+    "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43042006433892",
+    "model": "Clyde Electric / Smoke Green",
+    "outcome": "pending",
+    "reason": "与同批黑色 Clyde 同结构，后续跟随黑色条目复核。绿色不形成第二款。",
+    "same_as_url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43041940635748",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43042006433892",
+        "locator": "Color、Details、How it works",
+        "claim": "绿色版本具有同样的整体尺寸、宽嘴和单开关。"
+      },
+      {
+        "id": "reference",
+        "url": "https://fellowproducts.com/products/clyde-electric-kettle?variant=43041940635748",
+        "locator": "Details、How it works",
+        "claim": "黑色版本为相同整机尺寸和按键布局。"
+      }
+    ],
+    "anchors": [
+      "drip-free",
+      "one-touch boiling"
+    ]
+  },
+  {
+    "url": "https://fellowproducts.com/products/corvo-ekg?variant=45144436080740",
+    "model": "Corvo EKG Pro Studio / Matte Black + Walnut",
+    "outcome": "same",
+    "same_as": "kettle_wide_pour_base_dial",
+    "reason": "原厂比较显示 Studio 改变底座表面用料及饰件，宽嘴、侧把及旋钮调温方式沿用 Pro。此轮按同款归并。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/corvo-ekg?variant=45144436080740",
+        "locator": "What is Studio Edition?、Compare EKG Electric Kettles",
+        "claim": "区别为反光玻璃底座与金属饰件，保留同系列的宽嘴和调温布局。"
+      },
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/corvo-ekg?variant=45391880061028",
+        "locator": "Details、How it works、Take a closer look 与商品图",
+        "claim": "原厂标称 220 × 170 × 196 mm，宽嘴、侧把、分体底座、调温旋钮与显示。"
+      }
+    ],
+    "anchors": [
+      "wide spout",
+      "intuitive dial",
+      "220 mm",
+      "196 mm"
+    ]
+  },
+  {
+    "url": "https://fellowproducts.com/products/corvo-ekg?variant=45391880061028",
+    "model": "Corvo EKG Pro / Hazy Blue + Maple",
+    "outcome": "new",
+    "id": "kettle_wide_pour_base_dial",
+    "identity": "wide short pouring spout side grip detachable base dial thermostat kettle",
+    "reason": "短宽壶嘴与历史 kettle_gooseneck 的细长慢流壶嘴形态及倒水方式不同；调节旋钮位于独立底座，和历史 kettle_handle_display 的手柄控制件布局不同。",
+    "traits": {
+      "boundary": "standalone",
+      "independentUse": true,
+      "usage": "daily",
+      "material": "rigid_minor_soft",
+      "interaction": "rigid",
+      "living": "none",
+      "exception": "none"
+    },
+    "features": {
+      "shape": "短宽前出水嘴与侧柄",
+      "structure": "带显示器和旋钮的分离供电底座",
+      "interaction": "底座旋钮调温并从侧柄抬起倒水"
+    },
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/corvo-ekg?variant=45391880061028",
+        "locator": "Details、How it works、Take a closer look 与商品图",
+        "claim": "原厂标称 220 × 170 × 196 mm，宽嘴、侧把、分体底座、调温旋钮与显示。"
+      }
+    ],
+    "spec": {
+      "title": "短宽嘴底座旋钮电热水壶",
+      "sources": [
+        {
+          "id": "product",
+          "url": "https://fellowproducts.com/products/corvo-ekg?variant=45391880061028",
+          "locator": "Details、How it works、Take a closer look 与商品图"
+        }
+      ],
+      "facts": [
+        {
+          "section": "description",
+          "id": "vessel",
+          "text": "整机为短宽嘴侧柄电热水壶，圆截面壶体向上收窄，斜伸壶嘴与侧把分列两端，壶身落在前沿带控制器的方形底座上",
+          "source_ids": [
+            "product"
+          ]
+        },
+        {
+          "section": "interactions",
+          "id": "lift",
+          "text": "握住侧柄沿竖直方向提离底座，再朝短宽嘴侧倾斜倒水",
+          "source_ids": [
+            "product"
+          ]
+        },
+        {
+          "section": "interactions",
+          "id": "dial",
+          "text": "壶身坐稳后旋转底座前缘的旋钮调整目标温度，显示区反馈设定和加热状态",
+          "source_ids": [
+            "product"
+          ]
+        },
+        {
+          "section": "interactions",
+          "id": "lid",
+          "text": "握住盖顶拉钮提起壶盖加水，复位后再抬壶",
+          "source_ids": [
+            "product"
+          ]
+        },
+        {
+          "section": "constraints",
+          "id": "seat",
+          "text": "壶底与底座支承面同轴落座，竖直提离时分开；底座留在台面上",
+          "source_ids": [
+            "product"
+          ]
+        },
+        {
+          "section": "constraints",
+          "id": "grip",
+          "text": "侧把与壶身留出持握空间，壶盖和拉钮保持为同一活动件，壶嘴与壶身作为一体运动",
+          "source_ids": [
+            "product"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "notes": [
+        "细部尺寸是按官网图估算的建模区间，底座电气触点与盖内密封可用简化外形表达。"
+      ],
+      "overall": {
+        "dimensions": {
+          "value": "长 220 mm、宽 170 mm、高 196 mm",
+          "source_ids": [
+            "product"
+          ]
+        },
+        "datum": {
+          "value": "底座下表面为支承基准，宽嘴侧为前，侧柄侧为后",
+          "source_ids": [
+            "product"
+          ]
+        }
+      },
+      "components": [
+        {
+          "id": "body",
+          "name": "壶体",
+          "shape": {
+            "value": "略向上收窄的圆截面中空壳体",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "外径约 125–155 mm，壶身高约 105–145 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "居底座上方中心",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "与壶嘴、侧把固连，和底座沿竖直方向接合",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "由侧把提离，向嘴侧整体倾倒",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "material": {
+            "value": "不锈钢",
+            "source_ids": [
+              "product"
+            ]
+          }
+        },
+        {
+          "id": "spout",
+          "name": "壶嘴",
+          "shape": {
+            "value": "短宽外翻的楔形嘴，口沿两侧抬高",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "出口宽约 30–50 mm，向前伸出约 15–40 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "壶体前上缘",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "根部固定于壶壁",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "随壶体转动",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "material": {
+            "value": "不锈钢",
+            "source_ids": [
+              "product"
+            ]
+          }
+        },
+        {
+          "id": "handle",
+          "name": "侧把",
+          "shape": {
+            "value": "扁圆截面外伸把，外侧向下偏",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "伸出约 45–75 mm，握持截面长边约 14–30 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "与壶嘴相背，靠近壶体上半部",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "内端固定于外壳",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "随壶体抬起与俯转",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "material": {
+            "value": "木质",
+            "source_ids": [
+              "product"
+            ]
+          }
+        },
+        {
+          "id": "lid",
+          "name": "壶盖及拉钮",
+          "shape": {
+            "value": "浅圆盘中央设短立柱拉钮",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "盖外径约 75–110 mm，拉钮高约 10–26 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "覆盖上口，拉钮居盖中心",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "盖沿与口缘套合",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "沿竖直方向提离或放回",
+            "source_ids": [
+              "product"
+            ]
+          }
+        },
+        {
+          "id": "base",
+          "name": "供电底座",
+          "shape": {
+            "value": "带圆角薄方座，上表面中部为落座区",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "边长约 140–170 mm，高约 25–42 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "台面上承托壶身，控制件位于前沿",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "壶底通过落座结构可分离连接",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "在提壶时留在台面",
+            "source_ids": [
+              "product"
+            ]
+          }
+        },
+        {
+          "id": "dial",
+          "name": "旋钮",
+          "shape": {
+            "value": "低圆柱旋钮",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "直径约 19–33 mm，外露约 3–12 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "底座前沿显示区旁",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "轴穿入底座控制面",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "绕自身轴旋转",
+            "source_ids": [
+              "product"
+            ]
+          }
+        },
+        {
+          "id": "display",
+          "name": "显示窗",
+          "shape": {
+            "value": "小型深色圆形显示面",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "dimensions": {
+            "value": "可见宽度约 18–34 mm",
+            "source_ids": [
+              "product"
+            ],
+            "estimate": "按原厂正侧视照片相对整机标称尺寸估算，用于建模比例"
+          },
+          "placement": {
+            "value": "底座前沿旋钮旁",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "connection": {
+            "value": "固定于底座表面",
+            "source_ids": [
+              "product"
+            ]
+          },
+          "motion": {
+            "value": "不移动，显示设定和状态",
+            "source_ids": [
+              "product"
+            ]
+          }
+        }
+      ]
+    },
+    "anchors": [
+      "wide spout",
+      "intuitive dial",
+      "220 mm",
+      "196 mm"
+    ],
+    "approval": {
+      "reviewer": "Codex source and modeling review - C498 Corvo pilot",
+      "sha256": "d9c9069c592967347cca16514ae85c1f09fb26f0cd6d05b26391e37317e568a0",
+      "checks": {
+        "asset_boundary": true,
+        "brand_free": true,
+        "physics": true,
+        "source_claims": true
+      }
+    }
+  },
+  {
+    "url": "https://fellowproducts.com/products/corvo-ekg?variant=47639992270948",
+    "model": "Corvo EKG Pro / Woodland + Walnut",
+    "outcome": "same",
+    "same_as": "kettle_wide_pour_base_dial",
+    "reason": "原厂 Pro 配置的壶体、宽嘴、旋钮和操作相同，配色和木饰变化归并。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/corvo-ekg?variant=47639992270948",
+        "locator": "Model、Color、Details、How it works",
+        "claim": "Pro 木饰选件共用整机几何与控制方式。"
+      },
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/corvo-ekg?variant=45391880061028",
+        "locator": "Details、How it works、Take a closer look 与商品图",
+        "claim": "原厂标称 220 × 170 × 196 mm，宽嘴、侧把、分体底座、调温旋钮与显示。"
+      }
+    ],
+    "anchors": [
+      "wide spout",
+      "intuitive dial",
+      "220 mm",
+      "196 mm"
+    ]
+  },
+  {
+    "url": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle",
+    "model": "Stagg EKG Pro / 默认商品页",
+    "outcome": "same",
+    "same_as": "kettle_gooseneck",
+    "reason": "商品页关联 EKG Pro 原厂指南，与库里细颈手冲款登记的资料和结构吻合。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle",
+        "locator": "Learn More 与 Compare Kettles",
+        "claim": "原厂 Pro 页面说明精准细颈壶嘴，并链接原厂使用指南。"
+      },
+      {
+        "id": "history",
+        "url": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Fellow_StaggEKGPro_GTKYG_NA_789-00050_B.pdf?v=1788026395",
+        "locator": "整机图与电气底座说明",
+        "claim": "历史条目登记的 Pro 指南显示细颈嘴及分离式调温底座。"
+      }
+    ],
+    "anchors": [
+      "stagg ekg electric kettle",
+      "gooseneck"
+    ]
+  },
+  {
+    "url": "https://fellowproducts.com/products/the-kettle-matcha-kit",
+    "model": "The Kettle + Matcha Kit",
+    "outcome": "excluded",
+    "reason": "可选壶为已单列的 Stagg 或 Corvo，和独立抹茶工具一起销售没有新壶体。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/the-kettle-matcha-kit",
+        "locator": "What's Included / Choose Your Kettle",
+        "claim": "原厂列出可选壶和独立抹茶器具。"
+      }
+    ],
+    "anchors": [
+      "choose your kettle",
+      "matcha set"
+    ]
+  },
+  {
+    "url": "https://fellowproducts.com/products/stagg",
+    "model": "Stagg Pour-Over Stovetop Kettle",
+    "outcome": "excluded",
+    "reason": "炉灶加热款，移出本次 C498 电热水壶批次。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://fellowproducts.com/products/stagg",
+        "locator": "页面分类 Stovetop Kettles 与产品图",
+        "claim": "原厂列入炉灶壶目录，结构图无电热底座。"
+      }
+    ],
+    "anchors": [
+      "stagg pour-over kettle",
+      "stovetop"
+    ]
+  },
+  {
+    "url": "https://bonavita.co/products/1-0l-variable-temperature-kettle",
+    "model": "Bonavita 1.0L / BV382510V",
+    "outcome": "pending",
+    "reason": "细颈慢倒与历史 kettle_gooseneck 重叠；按键面板是待比较线索。需核对按键和旋钮是否形成实际建模或操作差异并与本批 Interurban 交叉去重。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://bonavita.co/products/1-0l-variable-temperature-kettle",
+        "locator": "Description、Support/Manual",
+        "claim": "同类细长嘴、温控、保温。"
+      },
+      {
+        "id": "manual",
+        "url": "https://bonavita.co/s/files/1/0568/6132/7532/files/Bonavita_Electric_Gooseneck_Kettle_Manual_v-1662901522.pdf",
+        "locator": "产品示意及 Digital Variable Temperature 功能说明",
+        "claim": "可定位按键、底座显示与细颈壶体。"
+      }
+    ],
+    "anchors": [
+      "gooseneck spout"
+    ]
+  },
+  {
+    "url": "https://bonavita.co/products/interurban-1-0l-variable-temperature-kettle",
+    "model": "Bonavita Interurban 1.0L",
+    "outcome": "pending",
+    "reason": "与本批 BV382510V 和历史细颈壶相似，需明确底座布局或外廓差异是否够独立入库，再定主对象。",
+    "sources": [
+      {
+        "id": "product",
+        "url": "https://bonavita.co/products/interurban-1-0l-variable-temperature-kettle",
+        "locator": "Description / Gooseneck spout、Boil、Hold、Preset",
+        "claim": "原厂说明细颈壶嘴、底座调温、沸腾和保温功能。"
+      }
+    ],
+    "anchors": [
+      "gooseneck spout"
+    ]
+  }
+]
