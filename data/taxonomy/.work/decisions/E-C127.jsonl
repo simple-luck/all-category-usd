@@ -1,0 +1,4 @@
+{"line":1,"name":"家用垃圾桶","id":"C608","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C608","parent_id":"C127","name":"家用垃圾桶","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"家用回收桶","id":"C609","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C609","parent_id":"C127","name":"家用回收桶","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"家用厨余堆肥桶","id":"C610","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C610","parent_id":"C127","name":"家用厨余堆肥桶","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":""}

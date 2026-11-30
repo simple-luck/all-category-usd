@@ -1,0 +1,5 @@
+{"line":1,"name":"豆腐","id":"C348","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C348","parent_id":"C056","name":"豆腐","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"豆腐干","id":"C349","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C349","parent_id":"C056","name":"豆腐干","status":"confirmed","aliases":"豆干","note":""}}
+{"line":3,"name":"腐竹","id":"C350","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C350","parent_id":"C056","name":"腐竹","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"豆皮","id":"C351","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C351","parent_id":"C056","name":"豆皮","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

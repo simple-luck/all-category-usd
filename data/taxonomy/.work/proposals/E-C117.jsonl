@@ -1,0 +1,13 @@
+{"action":"add","parent_id":"C117","name":"键盘","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"鼠标","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"显示器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"轨迹球","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"手写板","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"电脑摄像头","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"打印机","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"扫描仪","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"扩展坞","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"移动硬盘","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"U盘","aliases":["闪存盘"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C117","name":"读卡器","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"done","parent_id":"C117","remaining":[]}

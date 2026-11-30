@@ -1,0 +1,8 @@
+{"line":1,"name":"泳镜","id":"C714","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C714","parent_id":"C146","name":"泳镜","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"浮板","id":"C715","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C715","parent_id":"C146","name":"浮板","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"冲浪板","id":"C716","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C716","parent_id":"C146","name":"冲浪板","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"桨板","id":"C717","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C717","parent_id":"C146","name":"桨板","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"皮艇","id":"C718","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C718","parent_id":"C146","name":"皮艇","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"划艇","id":"C719","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C719","parent_id":"C146","name":"划艇","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"划桨","id":"C720","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C720","parent_id":"C146","name":"划桨","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

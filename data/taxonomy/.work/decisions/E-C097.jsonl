@@ -1,0 +1,5 @@
+{"line":1,"name":"书架","id":"C410","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C410","parent_id":"C097","name":"书架","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"通用置物架","id":"C411","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C411","parent_id":"C097","name":"通用置物架","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"落地衣帽架","id":"C412","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C412","parent_id":"C097","name":"落地衣帽架","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"壁挂层架","id":"C413","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C413","parent_id":"C097","name":"壁挂层架","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

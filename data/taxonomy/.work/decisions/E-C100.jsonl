@@ -1,0 +1,7 @@
+{"line":1,"name":"炒锅","id":"C428","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C428","parent_id":"C100","name":"炒锅","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"煎锅","id":"C429","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C429","parent_id":"C100","name":"煎锅","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"汤锅","id":"C430","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C430","parent_id":"C100","name":"汤锅","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"高压锅","id":"C431","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C431","parent_id":"C100","name":"高压锅","status":"confirmed","aliases":"压力锅","note":""}}
+{"line":5,"name":"蒸锅","id":"C432","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C432","parent_id":"C100","name":"蒸锅","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"炉灶煎板","id":"C433","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C433","parent_id":"C100","name":"炉灶煎板","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,15 @@
+{"action":"add","parent_id":"C021","name":"圆珠笔","aliases":["原子笔"],"expand":false,"reason":"油性墨水经珠尖书写。","note":"项目指油性圆珠笔。"}
+{"action":"add","parent_id":"C021","name":"中性笔","aliases":[],"expand":false,"reason":"凝胶墨水经珠尖书写。"}
+{"action":"add","parent_id":"C021","name":"走珠笔","aliases":["滚珠水笔"],"expand":false,"reason":"水性液态墨水经珠尖书写，区别于凝胶墨水和油性墨水。","note":"此处指水性液墨滚珠笔。"}
+{"action":"add","parent_id":"C021","name":"钢笔","aliases":["自来水笔"],"expand":false,"reason":"储墨式分叉笔尖通过墨道供墨。"}
+{"action":"add","parent_id":"C021","name":"木杆铅笔","aliases":[],"expand":false,"reason":"以固定石墨芯书写，需削露新笔尖，与可替换笔芯的自动铅笔不同。"}
+{"action":"add","parent_id":"C021","name":"自动铅笔","aliases":["活动铅笔"],"expand":false,"reason":"使用可推进石墨笔芯，按压或旋转推进作为该类内部结构差异。"}
+{"action":"add","parent_id":"C021","name":"彩色铅笔","aliases":["彩铅"],"expand":false,"reason":"彩色实芯用于涂绘，按单一类别覆盖各种颜色。"}
+{"action":"add","parent_id":"C021","name":"荧光笔","aliases":["荧光标记笔"],"expand":false,"reason":"用荧光墨水半透明标记正文，墨水和书写结果与普通标记笔不同。"}
+{"action":"add","parent_id":"C021","name":"白板笔","aliases":["干擦笔"],"expand":false,"reason":"在白板表面留下可干擦的字迹。"}
+{"action":"add","parent_id":"C021","name":"油性记号笔","aliases":["永久性记号笔"],"expand":false,"reason":"普通耐擦写用途对应可持久附着的墨水及供墨笔头。"}
+{"action":"add","parent_id":"C021","name":"水彩笔","aliases":[],"expand":false,"reason":"面向纸上涂绘的水性染料笔，区别于白板干擦和荧光标记。"}
+{"action":"add","parent_id":"C021","name":"毛笔","aliases":[],"expand":false,"reason":"以束毫蘸墨书写，可单独持用。"}
+{"action":"add","parent_id":"C021","name":"粉笔","aliases":[],"expand":false,"reason":"以粉质笔身在黑板留下可擦干迹，能单独持用。"}
+{"action":"add","parent_id":"C021","name":"蜡笔","aliases":[],"expand":false,"reason":"以含色蜡质实芯涂绘，颜色作为属性。"}
+{"action":"done","parent_id":"C021","remaining":[]}

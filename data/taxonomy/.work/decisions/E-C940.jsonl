@@ -1,0 +1,6 @@
+{"line":1,"name":"体温计","id":"C950","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C950","parent_id":"C940","name":"体温计","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"家用血压计","id":"C951","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C951","parent_id":"C940","name":"家用血压计","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"血糖仪","id":"C952","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C952","parent_id":"C940","name":"血糖仪","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"指夹式脉搏血氧仪","id":"C953","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C953","parent_id":"C940","name":"指夹式脉搏血氧仪","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"体重秤","id":"C954","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C954","parent_id":"C940","name":"体重秤","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

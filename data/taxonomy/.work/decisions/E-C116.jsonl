@@ -1,0 +1,5 @@
+{"line":1,"name":"台式电脑","id":"C529","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C529","parent_id":"C116","name":"台式电脑","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"笔记本电脑","id":"C530","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C530","parent_id":"C116","name":"笔记本电脑","status":"confirmed","aliases":"手提电脑","note":""}}
+{"line":3,"name":"平板电脑","id":"C531","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C531","parent_id":"C116","name":"平板电脑","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"电子书阅读器","id":"C532","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C532","parent_id":"C116","name":"电子书阅读器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

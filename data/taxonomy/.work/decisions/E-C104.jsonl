@@ -1,0 +1,5 @@
+{"line":1,"name":"筷子","id":"C456","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C456","parent_id":"C104","name":"筷子","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"餐叉","id":"C457","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C457","parent_id":"C104","name":"餐叉","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"餐刀","id":"C458","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C458","parent_id":"C104","name":"餐刀","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"餐匙","id":"C459","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C459","parent_id":"C104","name":"餐匙","status":"confirmed","aliases":"饭勺","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

@@ -1,0 +1,1052 @@
+id	parent_id	name	status	aliases	note	path	is_leaf
+C005		餐厨用具	confirmed			餐厨用具	false
+C101	C005	烘焙盛装与成型用具	confirmed			餐厨用具 / 烘焙盛装与成型用具	false
+C441	C101	裱花筒	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 裱花筒	true
+C436	C101	饼干切模	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 饼干切模	true
+C435	C101	蛋糕模具	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 蛋糕模具	true
+C434	C101	烤盘	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 烤盘	true
+C438	C101	量杯	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 量杯	true
+C439	C101	量勺	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 量勺	true
+C437	C101	面团擀杖	confirmed	擀面杖		餐厨用具 / 烘焙盛装与成型用具 / 面团擀杖	true
+C440	C101	手动打蛋器	confirmed			餐厨用具 / 烘焙盛装与成型用具 / 手动打蛋器	true
+C100	C005	炉灶烹饪容器	confirmed			餐厨用具 / 炉灶烹饪容器	false
+C428	C100	炒锅	confirmed			餐厨用具 / 炉灶烹饪容器 / 炒锅	true
+C431	C100	高压锅	confirmed	压力锅		餐厨用具 / 炉灶烹饪容器 / 高压锅	true
+C429	C100	煎锅	confirmed			餐厨用具 / 炉灶烹饪容器 / 煎锅	true
+C433	C100	炉灶煎板	confirmed			餐厨用具 / 炉灶烹饪容器 / 炉灶煎板	true
+C430	C100	汤锅	confirmed			餐厨用具 / 炉灶烹饪容器 / 汤锅	true
+C432	C100	蒸锅	confirmed			餐厨用具 / 炉灶烹饪容器 / 蒸锅	true
+C102	C005	烹饪操作用具	confirmed			餐厨用具 / 烹饪操作用具	false
+C1022	C102	厨房计时器	confirmed			餐厨用具 / 烹饪操作用具 / 厨房计时器	true
+C1024	C102	隔热夹	confirmed			餐厨用具 / 烹饪操作用具 / 隔热夹	true
+C442	C102	锅铲	confirmed			餐厨用具 / 烹饪操作用具 / 锅铲	true
+C447	C102	锅垫	confirmed			餐厨用具 / 烹饪操作用具 / 锅垫	true
+C448	C102	捞面勺	confirmed			餐厨用具 / 烹饪操作用具 / 捞面勺	true
+C444	C102	漏勺	confirmed			餐厨用具 / 烹饪操作用具 / 漏勺	true
+C446	C102	食品温度计	confirmed			餐厨用具 / 烹饪操作用具 / 食品温度计	true
+C445	C102	食物夹	confirmed			餐厨用具 / 烹饪操作用具 / 食物夹	true
+C443	C102	汤勺	confirmed			餐厨用具 / 烹饪操作用具 / 汤勺	true
+C1023	C102	洗米器	confirmed			餐厨用具 / 烹饪操作用具 / 洗米器	true
+C104	C005	取食餐具	confirmed			餐厨用具 / 取食餐具	false
+C457	C104	餐叉	confirmed			餐厨用具 / 取食餐具 / 餐叉	true
+C458	C104	餐刀	confirmed			餐厨用具 / 取食餐具 / 餐刀	true
+C459	C104	餐匙	confirmed	饭勺		餐厨用具 / 取食餐具 / 餐匙	true
+C456	C104	筷子	confirmed			餐厨用具 / 取食餐具 / 筷子	true
+C103	C005	盛餐与上菜器皿	confirmed			餐厨用具 / 盛餐与上菜器皿	false
+C449	C103	餐盘	confirmed			餐厨用具 / 盛餐与上菜器皿 / 餐盘	true
+C450	C103	饭碗	confirmed			餐厨用具 / 盛餐与上菜器皿 / 饭碗	true
+C455	C103	酱料碟	confirmed			餐厨用具 / 盛餐与上菜器皿 / 酱料碟	true
+C453	C103	沙拉碗	confirmed			餐厨用具 / 盛餐与上菜器皿 / 沙拉碗	true
+C454	C103	上菜托盘	confirmed			餐厨用具 / 盛餐与上菜器皿 / 上菜托盘	true
+C452	C103	盛菜盆	confirmed			餐厨用具 / 盛餐与上菜器皿 / 盛菜盆	true
+C451	C103	汤碗	confirmed			餐厨用具 / 盛餐与上菜器皿 / 汤碗	true
+C099	C005	食材处理用具	confirmed			餐厨用具 / 食材处理用具	false
+C417	C099	擦丝器	confirmed			餐厨用具 / 食材处理用具 / 擦丝器	true
+C414	C099	菜刀	confirmed			餐厨用具 / 食材处理用具 / 菜刀	true
+C427	C099	厨房秤	confirmed			餐厨用具 / 食材处理用具 / 厨房秤	true
+C416	C099	厨房剪刀	confirmed			餐厨用具 / 食材处理用具 / 厨房剪刀	true
+C425	C099	开罐器	confirmed			餐厨用具 / 食材处理用具 / 开罐器	true
+C426	C099	开瓶器	confirmed			餐厨用具 / 食材处理用具 / 开瓶器	true
+C422	C099	滤水篮	confirmed			餐厨用具 / 食材处理用具 / 滤水篮	true
+C424	C099	去核器	confirmed			餐厨用具 / 食材处理用具 / 去核器	true
+C423	C099	筛粉器	confirmed			餐厨用具 / 食材处理用具 / 筛粉器	true
+C415	C099	削皮器	confirmed	刨皮刀		餐厨用具 / 食材处理用具 / 削皮器	true
+C420	C099	压泥器	confirmed			餐厨用具 / 食材处理用具 / 压泥器	true
+C419	C099	压蒜器	confirmed			餐厨用具 / 食材处理用具 / 压蒜器	true
+C421	C099	研钵	confirmed			餐厨用具 / 食材处理用具 / 研钵	true
+C418	C099	砧板	confirmed	菜板		餐厨用具 / 食材处理用具 / 砧板	true
+C107	C005	食品储存容器	confirmed			餐厨用具 / 食品储存容器	false
+C474	C107	保鲜盒	confirmed	食品收纳盒		餐厨用具 / 食品储存容器 / 保鲜盒	true
+C476	C107	便当盒	confirmed	饭盒		餐厨用具 / 食品储存容器 / 便当盒	true
+C478	C107	冰块模具	confirmed	冰格		餐厨用具 / 食品储存容器 / 冰块模具	true
+C477	C107	鸡蛋收纳盒	confirmed			餐厨用具 / 食品储存容器 / 鸡蛋收纳盒	true
+C475	C107	食品储存罐	confirmed			餐厨用具 / 食品储存容器 / 食品储存罐	true
+C106	C005	手动饮品制备用具	confirmed			餐厨用具 / 手动饮品制备用具	false
+C467	C106	茶壶	confirmed			餐厨用具 / 手动饮品制备用具 / 茶壶	true
+C468	C106	茶滤	confirmed			餐厨用具 / 手动饮品制备用具 / 茶滤	true
+C469	C106	法压壶	confirmed			餐厨用具 / 手动饮品制备用具 / 法压壶	true
+C470	C106	摩卡壶	confirmed			餐厨用具 / 手动饮品制备用具 / 摩卡壶	true
+C471	C106	手冲咖啡滤杯	confirmed			餐厨用具 / 手动饮品制备用具 / 手冲咖啡滤杯	true
+C473	C106	手动榨汁器	confirmed			餐厨用具 / 手动饮品制备用具 / 手动榨汁器	true
+C472	C106	手摇咖啡研磨机	confirmed			餐厨用具 / 手动饮品制备用具 / 手摇咖啡研磨机	true
+C105	C005	饮用与盛饮器具	confirmed			餐厨用具 / 饮用与盛饮器具	false
+C464	C105	保温水瓶	confirmed			餐厨用具 / 饮用与盛饮器具 / 保温水瓶	true
+C460	C105	敞口饮水杯	confirmed			餐厨用具 / 饮用与盛饮器具 / 敞口饮水杯	true
+C465	C105	分酒器	confirmed			餐厨用具 / 饮用与盛饮器具 / 分酒器	true
+C461	C105	酒杯	confirmed			餐厨用具 / 饮用与盛饮器具 / 酒杯	true
+C466	C105	冷水壶	confirmed			餐厨用具 / 饮用与盛饮器具 / 冷水壶	true
+C463	C105	旅行水壶	confirmed			餐厨用具 / 饮用与盛饮器具 / 旅行水壶	true
+C462	C105	吸管杯	confirmed		通用饮用器具；以过渡学习饮水为明确用途的婴幼儿学饮杯归婴幼儿喂养。	餐厨用具 / 饮用与盛饮器具 / 吸管杯	true
+C002		宠物用品	confirmed			宠物用品	false
+C039	C002	宠物居住用具	confirmed			宠物用品 / 宠物居住用具	false
+C191	C039	狗屋	confirmed	犬舍		宠物用品 / 宠物居住用具 / 狗屋	true
+C196	C039	龟晒台	confirmed			宠物用品 / 宠物居住用具 / 龟晒台	true
+C192	C039	猫爬架	confirmed			宠物用品 / 宠物居住用具 / 猫爬架	true
+C193	C039	鸟笼	confirmed			宠物用品 / 宠物居住用具 / 鸟笼	true
+C194	C039	小宠笼	confirmed			宠物用品 / 宠物居住用具 / 小宠笼	true
+C195	C039	鱼缸	confirmed	水族箱		宠物用品 / 宠物居住用具 / 鱼缸	true
+C041	C002	宠物清洁用具	confirmed			宠物用品 / 宠物清洁用具	false
+C200	C041	猫砂铲	confirmed			宠物用品 / 宠物清洁用具 / 猫砂铲	true
+C199	C041	猫砂盆	confirmed			宠物用品 / 宠物清洁用具 / 猫砂盆	true
+C201	C041	犬用拾便器	confirmed			宠物用品 / 宠物清洁用具 / 犬用拾便器	true
+C042	C002	宠物梳理用具	confirmed			宠物用品 / 宠物梳理用具	false
+C204	C042	宠物电推剪	confirmed			宠物用品 / 宠物梳理用具 / 宠物电推剪	true
+C202	C042	宠物梳	confirmed			宠物用品 / 宠物梳理用具 / 宠物梳	true
+C203	C042	宠物指甲剪	confirmed			宠物用品 / 宠物梳理用具 / 宠物指甲剪	true
+C038	C002	宠物玩具	confirmed			宠物用品 / 宠物玩具	false
+C076	C038	宠物飞盘	confirmed			宠物用品 / 宠物玩具 / 宠物飞盘	true
+C078	C038	宠物漏食玩具	confirmed		以拨动或推滚取食的玩耍动作为主，与定时喂食设备区分。	宠物用品 / 宠物玩具 / 宠物漏食玩具	true
+C079	C038	宠物跑轮	confirmed			宠物用品 / 宠物玩具 / 宠物跑轮	true
+C075	C038	宠物玩具球	confirmed			宠物用品 / 宠物玩具 / 宠物玩具球	true
+C077	C038	宠物咬嚼玩具	confirmed		以咬嚼为主要用途的形态稳定、不可食用玩具。	宠物用品 / 宠物玩具 / 宠物咬嚼玩具	true
+C074	C038	逗猫棒	confirmed			宠物用品 / 宠物玩具 / 逗猫棒	true
+C073	C038	猫抓板	confirmed	猫挠板		宠物用品 / 宠物玩具 / 猫抓板	true
+C037	C002	宠物喂食饮水用具	confirmed			宠物用品 / 宠物喂食饮水用具	false
+C187	C037	宠物食盆	confirmed			宠物用品 / 宠物喂食饮水用具 / 宠物食盆	true
+C188	C037	宠物饮水器	confirmed			宠物用品 / 宠物喂食饮水用具 / 宠物饮水器	true
+C189	C037	宠物自动喂食器	confirmed			宠物用品 / 宠物喂食饮水用具 / 宠物自动喂食器	true
+C190	C037	鸟用喂食器	confirmed			宠物用品 / 宠物喂食饮水用具 / 鸟用喂食器	true
+C040	C002	宠物携行用具	confirmed			宠物用品 / 宠物携行用具	false
+C197	C040	宠物航空箱	confirmed			宠物用品 / 宠物携行用具 / 宠物航空箱	true
+C198	C040	宠物推车	confirmed			宠物用品 / 宠物携行用具 / 宠物推车	true
+C043	C002	水族维生设备	confirmed			宠物用品 / 水族维生设备	false
+C208	C043	水族灯	confirmed			宠物用品 / 水族维生设备 / 水族灯	true
+C205	C043	水族过滤器	confirmed			宠物用品 / 水族维生设备 / 水族过滤器	true
+C206	C043	水族加热器	confirmed			宠物用品 / 水族维生设备 / 水族加热器	true
+C207	C043	水族增氧泵	confirmed			宠物用品 / 水族维生设备 / 水族增氧泵	true
+C865		出版物与实体媒介	confirmed		按可独立持用的实体媒介形态归类。	出版物与实体媒介	false
+C949	C865	实体音像媒介	confirmed			出版物与实体媒介 / 实体音像媒介	false
+C997	C949	光盘	confirmed			出版物与实体媒介 / 实体音像媒介 / 光盘	true
+C998	C949	盒式磁带	confirmed	卡带		出版物与实体媒介 / 实体音像媒介 / 盒式磁带	true
+C996	C949	黑胶唱片	confirmed			出版物与实体媒介 / 实体音像媒介 / 黑胶唱片	true
+C948	C865	实体印刷读物	confirmed			出版物与实体媒介 / 实体印刷读物	false
+C995	C948	报纸	confirmed			出版物与实体媒介 / 实体印刷读物 / 报纸	true
+C994	C948	杂志	confirmed			出版物与实体媒介 / 实体印刷读物 / 杂志	true
+C993	C948	纸质书	confirmed			出版物与实体媒介 / 实体印刷读物 / 纸质书	true
+C009		个人护理用品	confirmed			个人护理用品	false
+C129	C009	口腔护理用品	confirmed			个人护理用品 / 口腔护理用品	false
+C617	C129	冲牙器	confirmed	水牙线		个人护理用品 / 口腔护理用品 / 冲牙器	true
+C616	C129	电动牙刷	confirmed			个人护理用品 / 口腔护理用品 / 电动牙刷	true
+C618	C129	刮舌器	confirmed			个人护理用品 / 口腔护理用品 / 刮舌器	true
+C615	C129	手动牙刷	confirmed			个人护理用品 / 口腔护理用品 / 手动牙刷	true
+C132	C009	美妆与美甲工具	confirmed			个人护理用品 / 美妆与美甲工具	false
+C634	C132	粉盒	confirmed			个人护理用品 / 美妆与美甲工具 / 粉盒	true
+C631	C132	化妆刷	confirmed			个人护理用品 / 美妆与美甲工具 / 化妆刷	true
+C632	C132	睫毛夹	confirmed			个人护理用品 / 美妆与美甲工具 / 睫毛夹	true
+C637	C132	美甲固化灯	confirmed			个人护理用品 / 美妆与美甲工具 / 美甲固化灯	true
+C633	C132	美容镊子	confirmed			个人护理用品 / 美妆与美甲工具 / 美容镊子	true
+C635	C132	手持化妆镜	confirmed			个人护理用品 / 美妆与美甲工具 / 手持化妆镜	true
+C636	C132	指甲抛光器	confirmed			个人护理用品 / 美妆与美甲工具 / 指甲抛光器	true
+C133	C009	沐浴与皮肤清洁用具	confirmed			个人护理用品 / 沐浴与皮肤清洁用具	false
+C639	C133	洁面仪	confirmed			个人护理用品 / 沐浴与皮肤清洁用具 / 洁面仪	true
+C640	C133	磨脚器	confirmed			个人护理用品 / 沐浴与皮肤清洁用具 / 磨脚器	true
+C641	C133	沐浴皂	confirmed			个人护理用品 / 沐浴与皮肤清洁用具 / 沐浴皂	true
+C638	C133	浴刷	confirmed			个人护理用品 / 沐浴与皮肤清洁用具 / 浴刷	true
+C130	C009	梳理与造型用具	confirmed			个人护理用品 / 梳理与造型用具	false
+C621	C130	吹风机	confirmed	电吹风		个人护理用品 / 梳理与造型用具 / 吹风机	true
+C624	C130	发夹	confirmed			个人护理用品 / 梳理与造型用具 / 发夹	true
+C620	C130	发刷	confirmed			个人护理用品 / 梳理与造型用具 / 发刷	true
+C622	C130	卷发棒	confirmed			个人护理用品 / 梳理与造型用具 / 卷发棒	true
+C619	C130	梳子	confirmed			个人护理用品 / 梳理与造型用具 / 梳子	true
+C623	C130	直发夹板	confirmed			个人护理用品 / 梳理与造型用具 / 直发夹板	true
+C131	C009	剃须与修剪用具	confirmed			个人护理用品 / 剃须与修剪用具	false
+C628	C131	鼻毛修剪器	confirmed			个人护理用品 / 剃须与修剪用具 / 鼻毛修剪器	true
+C626	C131	电动剃须刀	confirmed			个人护理用品 / 剃须与修剪用具 / 电动剃须刀	true
+C627	C131	理发推剪	confirmed			个人护理用品 / 剃须与修剪用具 / 理发推剪	true
+C625	C131	手动剃须刀	confirmed			个人护理用品 / 剃须与修剪用具 / 手动剃须刀	true
+C630	C131	指甲锉	confirmed			个人护理用品 / 剃须与修剪用具 / 指甲锉	true
+C629	C131	指甲剪	confirmed	指甲刀		个人护理用品 / 剃须与修剪用具 / 指甲剪	true
+C018		公共设施	confirmed			公共设施	false
+C863	C018	公共安全设施	confirmed			公共设施 / 公共安全设施	false
+C930	C863	安全警示牌	confirmed			公共设施 / 公共安全设施 / 安全警示牌	true
+C927	C863	公共防护栏	confirmed			公共设施 / 公共安全设施 / 公共防护栏	true
+C932	C863	公共急救柜	confirmed			公共设施 / 公共安全设施 / 公共急救柜	true
+C928	C863	可伸缩排队隔离柱	confirmed			公共设施 / 公共安全设施 / 可伸缩排队隔离柱	true
+C924	C863	灭火器	confirmed			公共设施 / 公共安全设施 / 灭火器	true
+C926	C863	疏散指示灯	confirmed			公共设施 / 公共安全设施 / 疏散指示灯	true
+C929	C863	消防警报器	confirmed			公共设施 / 公共安全设施 / 消防警报器	true
+C925	C863	消火栓	confirmed	消防栓		公共设施 / 公共安全设施 / 消火栓	true
+C931	C863	应急呼叫柱	confirmed			公共设施 / 公共安全设施 / 应急呼叫柱	true
+C1046	C863	自动体外除颤器	confirmed	AED		公共设施 / 公共安全设施 / 自动体外除颤器	true
+C860	C018	公共场地家具	confirmed			公共设施 / 公共场地家具	false
+C910	C860	公共场地花箱	confirmed			公共设施 / 公共场地家具 / 公共场地花箱	true
+C911	C860	公共野餐桌	confirmed			公共设施 / 公共场地家具 / 公共野餐桌	true
+C907	C860	公共长椅	confirmed			公共设施 / 公共场地家具 / 公共长椅	true
+C1045	C860	公共遮阳亭	confirmed			公共设施 / 公共场地家具 / 公共遮阳亭	true
+C908	C860	公共自行车停放架	confirmed			公共设施 / 公共场地家具 / 公共自行车停放架	true
+C909	C860	公交候车亭	confirmed			公共设施 / 公共场地家具 / 公交候车亭	true
+C862	C018	公共服务终端	confirmed			公共设施 / 公共服务终端	false
+C919	C862	车站检票闸机	confirmed			公共设施 / 公共服务终端 / 车站检票闸机	true
+C923	C862	公共充电桩	confirmed			公共设施 / 公共服务终端 / 公共充电桩	true
+C920	C862	公共自助查询机	confirmed			公共设施 / 公共服务终端 / 公共自助查询机	true
+C922	C862	快递柜	confirmed			公共设施 / 公共服务终端 / 快递柜	true
+C921	C862	临时寄存柜	confirmed			公共设施 / 公共服务终端 / 临时寄存柜	true
+C916	C862	自动柜员机	confirmed	ATM机		公共设施 / 公共服务终端 / 自动柜员机	true
+C915	C862	自动售货机	confirmed			公共设施 / 公共服务终端 / 自动售货机	true
+C918	C862	自助取票机	confirmed			公共设施 / 公共服务终端 / 自助取票机	true
+C917	C862	自助售票机	confirmed			公共设施 / 公共服务终端 / 自助售票机	true
+C864	C018	公共卫生设施	confirmed			公共设施 / 公共卫生设施	false
+C935	C864	干手机	confirmed	烘手机		公共设施 / 公共卫生设施 / 干手机	true
+C934	C864	公共分类回收桶	confirmed			公共设施 / 公共卫生设施 / 公共分类回收桶	true
+C933	C864	公共垃圾桶	confirmed			公共设施 / 公共卫生设施 / 公共垃圾桶	true
+C936	C864	公共卫生纸分配器	confirmed			公共设施 / 公共卫生设施 / 公共卫生纸分配器	true
+C939	C864	公共洗手台	confirmed			公共设施 / 公共卫生设施 / 公共洗手台	true
+C1047	C864	公共小便器	confirmed			公共设施 / 公共卫生设施 / 公共小便器	true
+C937	C864	公共皂液分配器	confirmed			公共设施 / 公共卫生设施 / 公共皂液分配器	true
+C938	C864	公共直饮水台	confirmed			公共设施 / 公共卫生设施 / 公共直饮水台	true
+C1002	C018	公共游乐设施	confirmed			公共设施 / 公共游乐设施	false
+C1010	C1002	公共滑梯	confirmed			公共设施 / 公共游乐设施 / 公共滑梯	true
+C1013	C1002	公共攀爬架	confirmed			公共设施 / 公共游乐设施 / 公共攀爬架	true
+C1012	C1002	公共跷跷板	confirmed			公共设施 / 公共游乐设施 / 公共跷跷板	true
+C1011	C1002	公共秋千	confirmed			公共设施 / 公共游乐设施 / 公共秋千	true
+C1014	C1002	公共游乐转盘	confirmed			公共设施 / 公共游乐设施 / 公共游乐转盘	true
+C1015	C1002	公共组合游乐架	confirmed			公共设施 / 公共游乐设施 / 公共组合游乐架	true
+C861	C018	公共照明设施	confirmed			公共设施 / 公共照明设施	false
+C912	C861	道路照明灯	confirmed	路灯		公共设施 / 公共照明设施 / 道路照明灯	true
+C913	C861	公共步道地灯	confirmed			公共设施 / 公共照明设施 / 公共步道地灯	true
+C914	C861	公共场地投光灯	confirmed			公共设施 / 公共照明设施 / 公共场地投光灯	true
+C859	C018	交通设施	confirmed			公共设施 / 交通设施	false
+C1048	C859	步行导向牌	confirmed			公共设施 / 交通设施 / 步行导向牌	true
+C906	C859	道路广角镜	confirmed			公共设施 / 交通设施 / 道路广角镜	true
+C901	C859	道路护栏	confirmed			公共设施 / 交通设施 / 道路护栏	true
+C905	C859	道闸	confirmed	栏杆机		公共设施 / 交通设施 / 道闸	true
+C904	C859	减速带	confirmed			公共设施 / 交通设施 / 减速带	true
+C899	C859	交通标志牌	confirmed			公共设施 / 交通设施 / 交通标志牌	true
+C897	C859	交通信号灯	confirmed	红绿灯	本节点指机动车交通信号灯；行人信号灯单列。	公共设施 / 交通设施 / 交通信号灯	true
+C900	C859	交通锥	confirmed	路锥		公共设施 / 交通设施 / 交通锥	true
+C903	C859	停车挡轮器	confirmed	车轮定位器		公共设施 / 交通设施 / 停车挡轮器	true
+C898	C859	行人信号灯	confirmed			公共设施 / 交通设施 / 行人信号灯	true
+C902	C859	阻车柱	confirmed	防撞柱		公共设施 / 交通设施 / 阻车柱	true
+C008		家居日用品	confirmed			家居日用品	false
+C1016	C008	穿衣镜	confirmed			家居日用品 / 穿衣镜	true
+C127	C008	废弃物收集用品	confirmed			家居日用品 / 废弃物收集用品	false
+C610	C127	家用厨余堆肥桶	confirmed			家居日用品 / 废弃物收集用品 / 家用厨余堆肥桶	true
+C609	C127	家用回收桶	confirmed			家居日用品 / 废弃物收集用品 / 家用回收桶	true
+C608	C127	家用垃圾桶	confirmed			家居日用品 / 废弃物收集用品 / 家用垃圾桶	true
+C1019	C008	家庭防虫用具	confirmed			家居日用品 / 家庭防虫用具	false
+C1050	C1019	捕虫灯	confirmed			家居日用品 / 家庭防虫用具 / 捕虫灯	true
+C1049	C1019	捕蝇器	confirmed			家居日用品 / 家庭防虫用具 / 捕蝇器	true
+C1051	C1019	电蚊拍	confirmed			家居日用品 / 家庭防虫用具 / 电蚊拍	true
+C124	C008	清扫用具	confirmed			家居日用品 / 清扫用具	false
+C590	C124	玻璃刮水器	confirmed			家居日用品 / 清扫用具 / 玻璃刮水器	true
+C586	C124	簸箕	confirmed			家居日用品 / 清扫用具 / 簸箕	true
+C591	C124	地面刮水器	confirmed			家居日用品 / 清扫用具 / 地面刮水器	true
+C589	C124	马桶刷	confirmed			家居日用品 / 清扫用具 / 马桶刷	true
+C588	C124	清洁刷	confirmed			家居日用品 / 清扫用具 / 清洁刷	true
+C593	C124	清洁水桶	confirmed			家居日用品 / 清扫用具 / 清洁水桶	true
+C585	C124	扫帚	confirmed	笤帚		家居日用品 / 清扫用具 / 扫帚	true
+C592	C124	手持喷壶	confirmed			家居日用品 / 清扫用具 / 手持喷壶	true
+C587	C124	拖把	confirmed			家居日用品 / 清扫用具 / 拖把	true
+C128	C008	通用搬运与行李用品	confirmed			家居日用品 / 通用搬运与行李用品	false
+C613	C128	手拉搬运车	confirmed			家居日用品 / 通用搬运与行李用品 / 手拉搬运车	true
+C612	C128	手推平板车	confirmed			家居日用品 / 通用搬运与行李用品 / 手推平板车	true
+C611	C128	硬壳行李箱	confirmed			家居日用品 / 通用搬运与行李用品 / 硬壳行李箱	true
+C614	C128	直立搬运手推车	confirmed			家居日用品 / 通用搬运与行李用品 / 直立搬运手推车	true
+C123	C008	通用收纳用品	confirmed			家居日用品 / 通用收纳用品	false
+C579	C123	储物篮	confirmed			家居日用品 / 通用收纳用品 / 储物篮	true
+C580	C123	储物托盘	confirmed			家居日用品 / 通用收纳用品 / 储物托盘	true
+C578	C123	储物箱	confirmed	整理箱		家居日用品 / 通用收纳用品 / 储物箱	true
+C582	C123	防潮箱	confirmed			家居日用品 / 通用收纳用品 / 防潮箱	true
+C581	C123	分格收纳盒	confirmed			家居日用品 / 通用收纳用品 / 分格收纳盒	true
+C584	C123	家用保险箱	confirmed			家居日用品 / 通用收纳用品 / 家用保险箱	true
+C1021	C123	首饰盒	confirmed			家居日用品 / 通用收纳用品 / 首饰盒	true
+C583	C123	药品分装盒	confirmed			家居日用品 / 通用收纳用品 / 药品分装盒	true
+C1020	C123	钥匙托盘	confirmed			家居日用品 / 通用收纳用品 / 钥匙托盘	true
+C126	C008	卫生间用具	confirmed			家居日用品 / 卫生间用具	false
+C605	C126	家用厕纸架	confirmed			家居日用品 / 卫生间用具 / 家用厕纸架	true
+C604	C126	家用脸盆	confirmed			家居日用品 / 卫生间用具 / 家用脸盆	true
+C606	C126	家用洗澡凳	confirmed			家居日用品 / 卫生间用具 / 家用洗澡凳	true
+C607	C126	皮搋子	confirmed	马桶吸		家居日用品 / 卫生间用具 / 皮搋子	true
+C603	C126	漱口杯	confirmed			家居日用品 / 卫生间用具 / 漱口杯	true
+C600	C126	皂盒	confirmed			家居日用品 / 卫生间用具 / 皂盒	true
+C601	C126	皂液分配器	confirmed			家居日用品 / 卫生间用具 / 皂液分配器	true
+C602	C126	纸巾盒	confirmed			家居日用品 / 卫生间用具 / 纸巾盒	true
+C125	C008	洗晾用具	confirmed			家居日用品 / 洗晾用具	false
+C595	C125	搓衣板	confirmed			家居日用品 / 洗晾用具 / 搓衣板	true
+C598	C125	晾衣夹	confirmed	晒衣夹		家居日用品 / 洗晾用具 / 晾衣夹	true
+C597	C125	晾衣架	confirmed			家居日用品 / 洗晾用具 / 晾衣架	true
+C594	C125	洗衣篮	confirmed	脏衣篮		家居日用品 / 洗晾用具 / 洗衣篮	true
+C596	C125	衣架	confirmed			家居日用品 / 洗晾用具 / 衣架	true
+C599	C125	熨衣板	confirmed			家居日用品 / 洗晾用具 / 熨衣板	true
+C1018	C008	鞋拔	confirmed	鞋拔子		家居日用品 / 鞋拔	true
+C1017	C008	雨伞架	confirmed			家居日用品 / 雨伞架	true
+C015		家居装饰与灯具	confirmed			家居装饰与灯具	false
+C778	C015	计时摆设	confirmed			家居装饰与灯具 / 计时摆设	false
+C835	C778	挂钟	confirmed	壁钟		家居装饰与灯具 / 计时摆设 / 挂钟	true
+C836	C778	闹钟	confirmed			家居装饰与灯具 / 计时摆设 / 闹钟	true
+C838	C778	沙漏	confirmed			家居装饰与灯具 / 计时摆设 / 沙漏	true
+C837	C778	座钟	confirmed			家居装饰与灯具 / 计时摆设 / 座钟	true
+C777	C015	家居灯具	confirmed			家居装饰与灯具 / 家居灯具	false
+C832	C777	壁灯	confirmed			家居装饰与灯具 / 家居灯具 / 壁灯	true
+C830	C777	吊灯	confirmed			家居装饰与灯具 / 家居灯具 / 吊灯	true
+C834	C777	家用射灯	confirmed			家居装饰与灯具 / 家居灯具 / 家用射灯	true
+C829	C777	落地灯	confirmed			家居装饰与灯具 / 家居灯具 / 落地灯	true
+C828	C777	台灯	confirmed			家居装饰与灯具 / 家居灯具 / 台灯	true
+C831	C777	吸顶灯	confirmed			家居装饰与灯具 / 家居灯具 / 吸顶灯	true
+C833	C777	小夜灯	confirmed			家居装饰与灯具 / 家居灯具 / 小夜灯	true
+C780	C015	墙面装饰用品	confirmed			家居装饰与灯具 / 墙面装饰用品	false
+C850	C780	墙面饰牌	confirmed			家居装饰与灯具 / 墙面装饰用品 / 墙面饰牌	true
+C849	C780	装饰挂盘	confirmed			家居装饰与灯具 / 墙面装饰用品 / 装饰挂盘	true
+C847	C780	装饰画	confirmed			家居装饰与灯具 / 墙面装饰用品 / 装饰画	true
+C848	C780	装饰镜	confirmed			家居装饰与灯具 / 墙面装饰用品 / 装饰镜	true
+C779	C015	装饰摆件	confirmed			家居装饰与灯具 / 装饰摆件	false
+C842	C779	仿真花束	confirmed		仅收独立站立或具有形态稳定主体的人工植物装饰。	家居装饰与灯具 / 装饰摆件 / 仿真花束	true
+C839	C779	花瓶	confirmed			家居装饰与灯具 / 装饰摆件 / 花瓶	true
+C840	C779	相框	confirmed		收录摆放与挂墙使用的相框。	家居装饰与灯具 / 装饰摆件 / 相框	true
+C845	C779	香薰炉	confirmed			家居装饰与灯具 / 装饰摆件 / 香薰炉	true
+C843	C779	雪球摆件	confirmed	水晶球摆件		家居装饰与灯具 / 装饰摆件 / 雪球摆件	true
+C844	C779	烛台	confirmed			家居装饰与灯具 / 装饰摆件 / 烛台	true
+C846	C779	装饰地球仪	confirmed			家居装饰与灯具 / 装饰摆件 / 装饰地球仪	true
+C841	C779	装饰雕塑	confirmed			家居装饰与灯具 / 装饰摆件 / 装饰雕塑	true
+C004		家具	confirmed			家具	false
+C095	C004	床类	confirmed			家具 / 床类	false
+C398	C095	单层高架床	confirmed			家具 / 床类 / 单层高架床	true
+C396	C095	平台床	confirmed			家具 / 床类 / 平台床	true
+C397	C095	双层床	confirmed			家具 / 床类 / 双层床	true
+C399	C095	折叠床	confirmed			家具 / 床类 / 折叠床	true
+C096	C004	柜类	confirmed		包括开放电视柜和定制安装的完整柜体；商用专用设备另归商用日常设备。	家具 / 柜类	false
+C406	C096	餐边柜	confirmed			家具 / 柜类 / 餐边柜	true
+C401	C096	床头柜	confirmed			家具 / 柜类 / 床头柜	true
+C405	C096	电视柜	confirmed			家具 / 柜类 / 电视柜	true
+C402	C096	斗柜	confirmed	抽屉柜		家具 / 柜类 / 斗柜	true
+C408	C096	家用橱柜	confirmed			家具 / 柜类 / 家用橱柜	true
+C403	C096	书柜	confirmed			家具 / 柜类 / 书柜	true
+C407	C096	文件柜	confirmed			家具 / 柜类 / 文件柜	true
+C404	C096	鞋柜	confirmed			家具 / 柜类 / 鞋柜	true
+C400	C096	衣柜	confirmed			家具 / 柜类 / 衣柜	true
+C409	C096	浴室柜	confirmed			家具 / 柜类 / 浴室柜	true
+C097	C004	架类家具	confirmed		以家具尺度的独立开放承托结构为主。便携收纳架按其明确专用领域归类。	家具 / 架类家具	false
+C413	C097	壁挂层架	confirmed			家具 / 架类家具 / 壁挂层架	true
+C412	C097	落地衣帽架	confirmed			家具 / 架类家具 / 落地衣帽架	true
+C410	C097	书架	confirmed			家具 / 架类家具 / 书架	true
+C411	C097	通用置物架	confirmed			家具 / 架类家具 / 通用置物架	true
+C098	C004	屏风	confirmed			家具 / 屏风	true
+C094	C004	沙发	confirmed		限有稳定承重主体的完整坐具。	家具 / 沙发	false
+C393	C094	固定式直排沙发	confirmed			家具 / 沙发 / 固定式直排沙发	true
+C394	C094	固定式转角沙发	confirmed			家具 / 沙发 / 固定式转角沙发	true
+C395	C094	沙发床	confirmed			家具 / 沙发 / 沙发床	true
+C093	C004	椅凳	confirmed		家用、学校或办公的可独立布置坐具。	家具 / 椅凳	false
+C386	C093	吧台凳	confirmed			家具 / 椅凳 / 吧台凳	true
+C385	C093	办公椅	confirmed			家具 / 椅凳 / 办公椅	true
+C384	C093	餐椅	confirmed			家具 / 椅凳 / 餐椅	true
+C383	C093	扶手椅	confirmed			家具 / 椅凳 / 扶手椅	true
+C387	C093	换鞋凳	confirmed			家具 / 椅凳 / 换鞋凳	true
+C392	C093	家用长凳	confirmed			家具 / 椅凳 / 家用长凳	true
+C388	C093	脚凳	confirmed			家具 / 椅凳 / 脚凳	true
+C391	C093	课椅	confirmed			家具 / 椅凳 / 课椅	true
+C389	C093	摇椅	confirmed			家具 / 椅凳 / 摇椅	true
+C390	C093	折叠椅	confirmed			家具 / 椅凳 / 折叠椅	true
+C092	C004	桌类	confirmed			家具 / 桌类	false
+C376	C092	办公桌	confirmed			家具 / 桌类 / 办公桌	true
+C378	C092	边桌	confirmed			家具 / 桌类 / 边桌	true
+C374	C092	餐桌	confirmed			家具 / 桌类 / 餐桌	true
+C377	C092	茶几	confirmed			家具 / 桌类 / 茶几	true
+C380	C092	会议桌	confirmed			家具 / 桌类 / 会议桌	true
+C381	C092	课桌	confirmed			家具 / 桌类 / 课桌	true
+C375	C092	书桌	confirmed			家具 / 桌类 / 书桌	true
+C379	C092	梳妆台	confirmed			家具 / 桌类 / 梳妆台	true
+C382	C092	玄关桌	confirmed			家具 / 桌类 / 玄关桌	true
+C006		家用电器	confirmed			家用电器	false
+C111	C006	餐厨清洁与排烟电器	confirmed			家用电器 / 餐厨清洁与排烟电器	false
+C507	C111	餐具消毒柜	confirmed			家用电器 / 餐厨清洁与排烟电器 / 餐具消毒柜	true
+C508	C111	家用厨余粉碎机	confirmed			家用电器 / 餐厨清洁与排烟电器 / 家用厨余粉碎机	true
+C506	C111	吸油烟机	confirmed	抽油烟机		家用电器 / 餐厨清洁与排烟电器 / 吸油烟机	true
+C505	C111	洗碗机	confirmed			家用电器 / 餐厨清洁与排烟电器 / 洗碗机	true
+C1025	C006	家用缝纫机	confirmed			家用电器 / 家用缝纫机	true
+C115	C006	家用给水电器	confirmed			家用电器 / 家用给水电器	false
+C527	C115	家用净水器	confirmed			家用电器 / 家用给水电器 / 家用净水器	true
+C528	C115	家用热水器	confirmed			家用电器 / 家用给水电器 / 家用热水器	true
+C526	C115	饮水机	confirmed			家用电器 / 家用给水电器 / 饮水机	true
+C108	C006	烹饪与加热电器	confirmed			家用电器 / 烹饪与加热电器	false
+C488	C108	电饼铛	confirmed			家用电器 / 烹饪与加热电器 / 电饼铛	true
+C484	C108	电磁炉	confirmed			家用电器 / 烹饪与加热电器 / 电磁炉	true
+C489	C108	电炖锅	confirmed			家用电器 / 烹饪与加热电器 / 电炖锅	true
+C481	C108	电饭煲	confirmed	电饭锅		家用电器 / 烹饪与加热电器 / 电饭煲	true
+C490	C108	电火锅	confirmed			家用电器 / 烹饪与加热电器 / 电火锅	true
+C491	C108	电煎烤炉	confirmed			家用电器 / 烹饪与加热电器 / 电煎烤炉	true
+C480	C108	电烤箱	confirmed			家用电器 / 烹饪与加热电器 / 电烤箱	true
+C482	C108	电压力锅	confirmed			家用电器 / 烹饪与加热电器 / 电压力锅	true
+C487	C108	电蒸锅	confirmed			家用电器 / 烹饪与加热电器 / 电蒸锅	true
+C479	C108	家用微波炉	confirmed	微波炉		家用电器 / 烹饪与加热电器 / 家用微波炉	true
+C486	C108	烤面包机	confirmed	多士炉		家用电器 / 烹饪与加热电器 / 烤面包机	true
+C483	C108	空气炸锅	confirmed			家用电器 / 烹饪与加热电器 / 空气炸锅	true
+C485	C108	面包机	confirmed			家用电器 / 烹饪与加热电器 / 面包机	true
+C109	C006	食材处理与饮品制作电器	confirmed			家用电器 / 食材处理与饮品制作电器	false
+C495	C109	电动打蛋器	confirmed			家用电器 / 食材处理与饮品制作电器 / 电动打蛋器	true
+C496	C109	电动绞肉机	confirmed			家用电器 / 食材处理与饮品制作电器 / 电动绞肉机	true
+C499	C109	电动咖啡机	confirmed			家用电器 / 食材处理与饮品制作电器 / 电动咖啡机	true
+C497	C109	电动榨汁机	confirmed			家用电器 / 食材处理与饮品制作电器 / 电动榨汁机	true
+C498	C109	电热水壶	confirmed			家用电器 / 食材处理与饮品制作电器 / 电热水壶	true
+C500	C109	豆浆机	confirmed			家用电器 / 食材处理与饮品制作电器 / 豆浆机	true
+C494	C109	食物料理机	confirmed			家用电器 / 食材处理与饮品制作电器 / 食物料理机	true
+C493	C109	手持搅拌机	confirmed			家用电器 / 食材处理与饮品制作电器 / 手持搅拌机	true
+C492	C109	台式搅拌机	confirmed			家用电器 / 食材处理与饮品制作电器 / 台式搅拌机	true
+C501	C109	制冰机	confirmed			家用电器 / 食材处理与饮品制作电器 / 制冰机	true
+C110	C006	食品冷藏与保鲜电器	confirmed			家用电器 / 食品冷藏与保鲜电器	false
+C502	C110	家用冰箱	confirmed			家用电器 / 食品冷藏与保鲜电器 / 家用冰箱	true
+C503	C110	家用冷柜	confirmed	冰柜		家用电器 / 食品冷藏与保鲜电器 / 家用冷柜	true
+C504	C110	家用葡萄酒柜	confirmed			家用电器 / 食品冷藏与保鲜电器 / 家用葡萄酒柜	true
+C113	C006	室内表面清洁电器	confirmed			家用电器 / 室内表面清洁电器	false
+C516	C113	扫地机器人	confirmed			家用电器 / 室内表面清洁电器 / 扫地机器人	true
+C515	C113	吸尘器	confirmed			家用电器 / 室内表面清洁电器 / 吸尘器	true
+C517	C113	洗地机	confirmed			家用电器 / 室内表面清洁电器 / 洗地机	true
+C518	C113	蒸汽拖把	confirmed			家用电器 / 室内表面清洁电器 / 蒸汽拖把	true
+C114	C006	室内环境调节电器	confirmed			家用电器 / 室内环境调节电器	false
+C523	C114	除湿机	confirmed			家用电器 / 室内环境调节电器 / 除湿机	true
+C519	C114	电风扇	confirmed			家用电器 / 室内环境调节电器 / 电风扇	true
+C524	C114	电暖器	confirmed			家用电器 / 室内环境调节电器 / 电暖器	true
+C522	C114	加湿器	confirmed			家用电器 / 室内环境调节电器 / 加湿器	true
+C520	C114	空调机	confirmed			家用电器 / 室内环境调节电器 / 空调机	true
+C521	C114	空气净化器	confirmed			家用电器 / 室内环境调节电器 / 空气净化器	true
+C525	C114	排气扇	confirmed			家用电器 / 室内环境调节电器 / 排气扇	true
+C112	C006	衣物洗护电器	confirmed			家用电器 / 衣物洗护电器	false
+C512	C112	电熨斗	confirmed			家用电器 / 衣物洗护电器 / 电熨斗	true
+C510	C112	干衣机	confirmed	烘衣机		家用电器 / 衣物洗护电器 / 干衣机	true
+C511	C112	洗烘一体机	confirmed			家用电器 / 衣物洗护电器 / 洗烘一体机	true
+C509	C112	洗衣机	confirmed			家用电器 / 衣物洗护电器 / 洗衣机	true
+C514	C112	衣物去毛球器	confirmed			家用电器 / 衣物洗护电器 / 衣物去毛球器	true
+C513	C112	蒸汽挂烫机	confirmed			家用电器 / 衣物洗护电器 / 蒸汽挂烫机	true
+C012		家用工具与五金	confirmed			家用工具与五金	false
+C149	C012	测量与检测工具	confirmed			家用工具与五金 / 测量与检测工具	false
+C745	C149	测电笔	confirmed			家用工具与五金 / 测量与检测工具 / 测电笔	true
+C746	C149	激光测距仪	confirmed			家用工具与五金 / 测量与检测工具 / 激光测距仪	true
+C741	C149	卷尺	confirmed			家用工具与五金 / 测量与检测工具 / 卷尺	true
+C747	C149	墙体探测仪	confirmed			家用工具与五金 / 测量与检测工具 / 墙体探测仪	true
+C742	C149	水平尺	confirmed			家用工具与五金 / 测量与检测工具 / 水平尺	true
+C744	C149	万用表	confirmed			家用工具与五金 / 测量与检测工具 / 万用表	true
+C743	C149	游标卡尺	confirmed			家用工具与五金 / 测量与检测工具 / 游标卡尺	true
+C150	C012	夹持与支撑工具	confirmed			家用工具与五金 / 夹持与支撑工具	false
+C751	C150	工作台	confirmed			家用工具与五金 / 夹持与支撑工具 / 工作台	true
+C749	C150	木工夹	confirmed			家用工具与五金 / 夹持与支撑工具 / 木工夹	true
+C750	C150	人字梯	confirmed			家用工具与五金 / 夹持与支撑工具 / 人字梯	true
+C748	C150	台虎钳	confirmed			家用工具与五金 / 夹持与支撑工具 / 台虎钳	true
+C148	C012	家用电动工具	confirmed			家用工具与五金 / 家用电动工具	false
+C736	C148	电动打磨机	confirmed			家用工具与五金 / 家用电动工具 / 电动打磨机	true
+C735	C148	电动螺丝刀	confirmed			家用工具与五金 / 家用电动工具 / 电动螺丝刀	true
+C738	C148	电烙铁	confirmed			家用工具与五金 / 家用电动工具 / 电烙铁	true
+C737	C148	家用电锯	confirmed			家用工具与五金 / 家用电动工具 / 家用电锯	true
+C734	C148	家用电钻	confirmed			家用工具与五金 / 家用电动工具 / 家用电钻	true
+C739	C148	热风枪	confirmed			家用工具与五金 / 家用电动工具 / 热风枪	true
+C740	C148	热熔胶枪	confirmed			家用工具与五金 / 家用电动工具 / 热熔胶枪	true
+C152	C012	家用电气用品	confirmed			家用工具与五金 / 家用电气用品	false
+C757	C152	插头转换器	confirmed			家用工具与五金 / 家用电气用品 / 插头转换器	true
+C756	C152	插线板	confirmed	排插		家用工具与五金 / 家用电气用品 / 插线板	true
+C758	C152	充电器	confirmed			家用工具与五金 / 家用电气用品 / 充电器	true
+C759	C152	干电池	confirmed			家用工具与五金 / 家用电气用品 / 干电池	true
+C1026	C152	家用门铃	confirmed			家用工具与五金 / 家用电气用品 / 家用门铃	true
+C762	C152	家用配电箱	confirmed			家用工具与五金 / 家用电气用品 / 家用配电箱	true
+C1027	C152	家用烟雾报警器	confirmed			家用工具与五金 / 家用电气用品 / 家用烟雾报警器	true
+C1028	C152	家用一氧化碳报警器	confirmed			家用工具与五金 / 家用电气用品 / 家用一氧化碳报警器	true
+C761	C152	墙面插座	confirmed			家用工具与五金 / 家用电气用品 / 墙面插座	true
+C760	C152	墙面开关	confirmed			家用工具与五金 / 家用电气用品 / 墙面开关	true
+C153	C012	家装设施	confirmed			家用工具与五金 / 家装设施	false
+C1030	C153	家用淋浴房	confirmed			家用工具与五金 / 家装设施 / 家用淋浴房	true
+C1031	C153	家用燃气灶	confirmed			家用工具与五金 / 家装设施 / 家用燃气灶	true
+C763	C153	家用水龙头	confirmed			家用工具与五金 / 家装设施 / 家用水龙头	true
+C765	C153	家用坐便器	confirmed	马桶		家用工具与五金 / 家装设施 / 家用坐便器	true
+C766	C153	淋浴喷头	confirmed	花洒		家用工具与五金 / 家装设施 / 淋浴喷头	true
+C767	C153	门挡	confirmed	门楔		家用工具与五金 / 家装设施 / 门挡	true
+C764	C153	洗手盆	confirmed	盥洗盆		家用工具与五金 / 家装设施 / 洗手盆	true
+C1029	C153	浴缸	confirmed			家用工具与五金 / 家装设施 / 浴缸	true
+C147	C012	手动工具	confirmed			家用工具与五金 / 手动工具	false
+C723	C147	扳手	confirmed			家用工具与五金 / 手动工具 / 扳手	true
+C721	C147	锤子	confirmed			家用工具与五金 / 手动工具 / 锤子	true
+C733	C147	锉刀	confirmed			家用工具与五金 / 手动工具 / 锉刀	true
+C732	C147	钢丝刷	confirmed			家用工具与五金 / 手动工具 / 钢丝刷	true
+C722	C147	螺丝刀	confirmed	起子		家用工具与五金 / 手动工具 / 螺丝刀	true
+C726	C147	美工刀	confirmed	壁纸刀		家用工具与五金 / 手动工具 / 美工刀	true
+C728	C147	木工刨	confirmed			家用工具与五金 / 手动工具 / 木工刨	true
+C724	C147	钳子	confirmed			家用工具与五金 / 手动工具 / 钳子	true
+C729	C147	手动打钉枪	confirmed			家用工具与五金 / 手动工具 / 手动打钉枪	true
+C731	C147	手动铆钉枪	confirmed			家用工具与五金 / 手动工具 / 手动铆钉枪	true
+C725	C147	手锯	confirmed			家用工具与五金 / 手动工具 / 手锯	true
+C730	C147	压胶枪	confirmed			家用工具与五金 / 手动工具 / 压胶枪	true
+C727	C147	錾子	confirmed			家用工具与五金 / 手动工具 / 錾子	true
+C151	C012	锁具	confirmed			家用工具与五金 / 锁具	false
+C752	C151	挂锁	confirmed			家用工具与五金 / 锁具 / 挂锁	true
+C754	C151	门锁	confirmed			家用工具与五金 / 锁具 / 门锁	true
+C755	C151	密码钥匙盒	confirmed			家用工具与五金 / 锁具 / 密码钥匙盒	true
+C753	C151	自行车锁	confirmed			家用工具与五金 / 锁具 / 自行车锁	true
+C020		乐器	confirmed			乐器	false
+C947	C020	打击乐器	confirmed			乐器 / 打击乐器	false
+C987	C947	管弦乐大鼓	confirmed			乐器 / 打击乐器 / 管弦乐大鼓	true
+C988	C947	架子鼓	confirmed	爵士鼓		乐器 / 打击乐器 / 架子鼓	true
+C989	C947	铃鼓	confirmed			乐器 / 打击乐器 / 铃鼓	true
+C990	C947	木琴	confirmed			乐器 / 打击乐器 / 木琴	true
+C991	C947	三角铁	confirmed			乐器 / 打击乐器 / 三角铁	true
+C992	C947	沙锤	confirmed			乐器 / 打击乐器 / 沙锤	true
+C986	C947	小军鼓	confirmed			乐器 / 打击乐器 / 小军鼓	true
+C945	C020	管乐器	confirmed			乐器 / 管乐器	false
+C975	C945	单簧管	confirmed			乐器 / 管乐器 / 单簧管	true
+C979	C945	口琴	confirmed			乐器 / 管乐器 / 口琴	true
+C976	C945	萨克斯管	confirmed	萨克斯		乐器 / 管乐器 / 萨克斯管	true
+C980	C945	竖笛	confirmed			乐器 / 管乐器 / 竖笛	true
+C982	C945	陶笛	confirmed			乐器 / 管乐器 / 陶笛	true
+C977	C945	小号	confirmed			乐器 / 管乐器 / 小号	true
+C974	C945	长笛	confirmed			乐器 / 管乐器 / 长笛	true
+C978	C945	长号	confirmed			乐器 / 管乐器 / 长号	true
+C981	C945	竹笛	confirmed			乐器 / 管乐器 / 竹笛	true
+C946	C020	键盘乐器	confirmed			乐器 / 键盘乐器	false
+C984	C946	电子键盘	confirmed	电子琴		乐器 / 键盘乐器 / 电子键盘	true
+C983	C946	钢琴	confirmed			乐器 / 键盘乐器 / 钢琴	true
+C985	C946	手风琴	confirmed			乐器 / 键盘乐器 / 手风琴	true
+C944	C020	弦乐器	confirmed			乐器 / 弦乐器	false
+C967	C944	贝斯	confirmed			乐器 / 弦乐器 / 贝斯	true
+C970	C944	大提琴	confirmed			乐器 / 弦乐器 / 大提琴	true
+C971	C944	二胡	confirmed			乐器 / 弦乐器 / 二胡	true
+C972	C944	古筝	confirmed			乐器 / 弦乐器 / 古筝	true
+C966	C944	吉他	confirmed			乐器 / 弦乐器 / 吉他	true
+C973	C944	琵琶	confirmed			乐器 / 弦乐器 / 琵琶	true
+C969	C944	小提琴	confirmed			乐器 / 弦乐器 / 小提琴	true
+C968	C944	尤克里里	confirmed			乐器 / 弦乐器 / 尤克里里	true
+C016		日常交通工具	confirmed			日常交通工具	false
+C853	C016	机动车辆	confirmed		小型轻型电动代步类有单独主归属。动力形式、车身造型按子类粒度核对；行业大型专用设备排除。	日常交通工具 / 机动车辆	false
+C1001	C853	城市公交车	confirmed	公交车		日常交通工具 / 机动车辆 / 城市公交车	true
+C872	C853	乘用汽车	confirmed			日常交通工具 / 机动车辆 / 乘用汽车	true
+C873	C853	摩托车	confirmed			日常交通工具 / 机动车辆 / 摩托车	true
+C852	C016	轻型电动交通工具	confirmed		此分类按车辆主体及出行功能区分。电动摩托车归机动车辆，电动轮椅归医疗与助行用品。	日常交通工具 / 轻型电动交通工具	false
+C870	C852	电动滑板车	confirmed			日常交通工具 / 轻型电动交通工具 / 电动滑板车	true
+C871	C852	电动平衡车	confirmed			日常交通工具 / 轻型电动交通工具 / 电动平衡车	true
+C869	C852	电动自行车	confirmed			日常交通工具 / 轻型电动交通工具 / 电动自行车	true
+C851	C016	人力代步工具	confirmed		玩具载具、固定式健身车以及主要用于康复或帮助行动的器具各随其主要用途归属。自行车按独立对象纳入，车架风格、轮径和骑行场地留待款式。	日常交通工具 / 人力代步工具	false
+C868	C851	脚踏滑板车	confirmed			日常交通工具 / 人力代步工具 / 脚踏滑板车	true
+C867	C851	脚踏三轮车	confirmed			日常交通工具 / 人力代步工具 / 脚踏三轮车	true
+C866	C851	自行车	confirmed	单车		日常交通工具 / 人力代步工具 / 自行车	true
+C017		商用日常设备	confirmed			商用日常设备	false
+C858	C017	办公会议设备	confirmed			商用日常设备 / 办公会议设备	false
+C893	C858	会议电话机	confirmed			商用日常设备 / 办公会议设备 / 会议电话机	true
+C896	C858	会议发言单元	confirmed			商用日常设备 / 办公会议设备 / 会议发言单元	true
+C894	C858	视频会议一体终端	confirmed			商用日常设备 / 办公会议设备 / 视频会议一体终端	true
+C1037	C858	投影幕装置	confirmed			商用日常设备 / 办公会议设备 / 投影幕装置	true
+C1038	C858	演讲台	confirmed			商用日常设备 / 办公会议设备 / 演讲台	true
+C895	C858	演示翻页器	confirmed			商用日常设备 / 办公会议设备 / 演示翻页器	true
+C856	C017	顾客取货搬运用具	confirmed			商用日常设备 / 顾客取货搬运用具	false
+C887	C856	购物车	confirmed			商用日常设备 / 顾客取货搬运用具 / 购物车	true
+C886	C856	购物篮	confirmed			商用日常设备 / 顾客取货搬运用具 / 购物篮	true
+C855	C017	结算设备	confirmed			商用日常设备 / 结算设备	false
+C1041	C855	点钞机	confirmed	纸币清点机		商用日常设备 / 结算设备 / 点钞机	true
+C885	C855	商用电子计价秤	confirmed			商用日常设备 / 结算设备 / 商用电子计价秤	true
+C880	C855	收银机	confirmed			商用日常设备 / 结算设备 / 收银机	true
+C882	C855	条码扫描器	confirmed	扫码枪		商用日常设备 / 结算设备 / 条码扫描器	true
+C884	C855	验钞机	confirmed			商用日常设备 / 结算设备 / 验钞机	true
+C1042	C855	硬币清分机	confirmed			商用日常设备 / 结算设备 / 硬币清分机	true
+C883	C855	支付终端	confirmed	POS机		商用日常设备 / 结算设备 / 支付终端	true
+C881	C855	自助结账机	confirmed	自助收银机		商用日常设备 / 结算设备 / 自助结账机	true
+C854	C017	商品陈列设备	confirmed			商用日常设备 / 商品陈列设备	false
+C879	C854	服装展示架	confirmed			商用日常设备 / 商品陈列设备 / 服装展示架	true
+C874	C854	零售货架	confirmed			商用日常设备 / 商品陈列设备 / 零售货架	true
+C877	C854	人体陈列模特	confirmed			商用日常设备 / 商品陈列设备 / 人体陈列模特	true
+C878	C854	商品促销堆头台	confirmed			商用日常设备 / 商品陈列设备 / 商品促销堆头台	true
+C875	C854	商品展示柜	confirmed			商用日常设备 / 商品陈列设备 / 商品展示柜	true
+C876	C854	旋转商品展示架	confirmed			商用日常设备 / 商品陈列设备 / 旋转商品展示架	true
+C1043	C854	展示柜台	confirmed			商用日常设备 / 商品陈列设备 / 展示柜台	true
+C857	C017	商用标价标识设备	confirmed			商用日常设备 / 商用标价标识设备	false
+C890	C857	电子价签	confirmed			商用日常设备 / 商用标价标识设备 / 电子价签	true
+C892	C857	店门迎宾铃	confirmed			商用日常设备 / 商用标价标识设备 / 店门迎宾铃	true
+C888	C857	价签打印机	confirmed			商用日常设备 / 商用标价标识设备 / 价签打印机	true
+C1044	C857	立式店铺招牌	confirmed			商用日常设备 / 商用标价标识设备 / 立式店铺招牌	true
+C891	C857	商店营业指示灯箱	confirmed			商用日常设备 / 商用标价标识设备 / 商店营业指示灯箱	true
+C889	C857	手动标价机	confirmed			商用日常设备 / 商用标价标识设备 / 手动标价机	true
+C003		食品	confirmed			食品	false
+C048	C003	蛋类	confirmed			食品 / 蛋类	false
+C276	C048	鹌鹑蛋	confirmed			食品 / 蛋类 / 鹌鹑蛋	true
+C275	C048	鹅蛋	confirmed			食品 / 蛋类 / 鹅蛋	true
+C273	C048	鸡蛋	confirmed			食品 / 蛋类 / 鸡蛋	true
+C274	C048	鸭蛋	confirmed			食品 / 蛋类 / 鸭蛋	true
+C057	C003	调味品	confirmed		散粒、粉末和液体限定为可摆放的盛装食品。	食品 / 调味品	false
+C359	C057	番茄酱	confirmed			食品 / 调味品 / 番茄酱	true
+C361	C057	蚝油	confirmed			食品 / 调味品 / 蚝油	true
+C357	C057	胡椒粉	confirmed			食品 / 调味品 / 胡椒粉	true
+C354	C057	酱油	confirmed			食品 / 调味品 / 酱油	true
+C362	C057	咖喱块	confirmed			食品 / 调味品 / 咖喱块	true
+C358	C057	辣椒酱	confirmed			食品 / 调味品 / 辣椒酱	true
+C355	C057	食醋	confirmed			食品 / 调味品 / 食醋	true
+C353	C057	食糖	confirmed			食品 / 调味品 / 食糖	true
+C352	C057	食盐	confirmed			食品 / 调味品 / 食盐	true
+C356	C057	食用油	confirmed			食品 / 调味品 / 食用油	true
+C360	C057	芝麻酱	confirmed			食品 / 调味品 / 芝麻酱	true
+C056	C003	豆制品	confirmed			食品 / 豆制品	false
+C348	C056	豆腐	confirmed			食品 / 豆制品 / 豆腐	true
+C349	C056	豆腐干	confirmed	豆干		食品 / 豆制品 / 豆腐干	true
+C351	C056	豆皮	confirmed			食品 / 豆制品 / 豆皮	true
+C350	C056	腐竹	confirmed			食品 / 豆制品 / 腐竹	true
+C051	C003	坚果与种仁	confirmed			食品 / 坚果与种仁	false
+C298	C051	巴旦木	confirmed	扁桃仁		食品 / 坚果与种仁 / 巴旦木	true
+C299	C051	板栗	confirmed	栗子		食品 / 坚果与种仁 / 板栗	true
+C292	C051	核桃	confirmed			食品 / 坚果与种仁 / 核桃	true
+C293	C051	花生	confirmed			食品 / 坚果与种仁 / 花生	true
+C297	C051	开心果	confirmed			食品 / 坚果与种仁 / 开心果	true
+C294	C051	葵花籽	confirmed			食品 / 坚果与种仁 / 葵花籽	true
+C295	C051	南瓜籽	confirmed			食品 / 坚果与种仁 / 南瓜籽	true
+C296	C051	腰果	confirmed			食品 / 坚果与种仁 / 腰果	true
+C300	C051	榛子	confirmed			食品 / 坚果与种仁 / 榛子	true
+C050	C003	粮食与豆类	confirmed			食品 / 粮食与豆类	false
+C281	C050	白米	confirmed			食品 / 粮食与豆类 / 白米	true
+C291	C050	扁豆	confirmed			食品 / 粮食与豆类 / 扁豆	true
+C286	C050	糙米	confirmed			食品 / 粮食与豆类 / 糙米	true
+C287	C050	干黄豆	confirmed			食品 / 粮食与豆类 / 干黄豆	true
+C285	C050	高粱米	confirmed			食品 / 粮食与豆类 / 高粱米	true
+C288	C050	红豆	confirmed			食品 / 粮食与豆类 / 红豆	true
+C289	C050	绿豆	confirmed			食品 / 粮食与豆类 / 绿豆	true
+C282	C050	小麦	confirmed			食品 / 粮食与豆类 / 小麦	true
+C284	C050	小米	confirmed			食品 / 粮食与豆类 / 小米	true
+C283	C050	燕麦	confirmed			食品 / 粮食与豆类 / 燕麦	true
+C290	C050	鹰嘴豆	confirmed			食品 / 粮食与豆类 / 鹰嘴豆	true
+C055	C003	零食与糖果	confirmed			食品 / 零食与糖果	false
+C337	C055	爆米花	confirmed			食品 / 零食与糖果 / 爆米花	true
+C346	C055	冰棒	confirmed			食品 / 零食与糖果 / 冰棒	true
+C345	C055	冰淇淋	confirmed			食品 / 零食与糖果 / 冰淇淋	true
+C344	C055	果冻	confirmed			食品 / 零食与糖果 / 果冻	true
+C347	C055	果脯	confirmed			食品 / 零食与糖果 / 果脯	true
+C341	C055	口香糖	confirmed			食品 / 零食与糖果 / 口香糖	true
+C343	C055	米饼	confirmed			食品 / 零食与糖果 / 米饼	true
+C338	C055	巧克力	confirmed			食品 / 零食与糖果 / 巧克力	true
+C340	C055	软糖	confirmed			食品 / 零食与糖果 / 软糖	true
+C336	C055	薯片	confirmed			食品 / 零食与糖果 / 薯片	true
+C342	C055	威化饼	confirmed			食品 / 零食与糖果 / 威化饼	true
+C339	C055	硬糖	confirmed			食品 / 零食与糖果 / 硬糖	true
+C052	C003	面包与点心	confirmed			食品 / 面包与点心	false
+C302	C052	蛋糕	confirmed			食品 / 面包与点心 / 蛋糕	true
+C305	C052	蛋挞	confirmed			食品 / 面包与点心 / 蛋挞	true
+C308	C052	华夫饼	confirmed			食品 / 面包与点心 / 华夫饼	true
+C301	C052	面包	confirmed			食品 / 面包与点心 / 面包	true
+C303	C052	曲奇	confirmed			食品 / 面包与点心 / 曲奇	true
+C309	C052	酥皮点心	confirmed			食品 / 面包与点心 / 酥皮点心	true
+C306	C052	甜派	confirmed			食品 / 面包与点心 / 甜派	true
+C304	C052	甜甜圈	confirmed			食品 / 面包与点心 / 甜甜圈	true
+C307	C052	月饼	confirmed			食品 / 面包与点心 / 月饼	true
+C310	C052	中式糕团	confirmed			食品 / 面包与点心 / 中式糕团	true
+C047	C003	肉类	confirmed			食品 / 肉类	false
+C089	C047	贝肉	confirmed		含作为食材的双壳贝类带壳或去壳形态。	食品 / 肉类 / 贝肉	true
+C085	C047	火鸡肉	confirmed			食品 / 肉类 / 火鸡肉	true
+C083	C047	鸡肉	confirmed			食品 / 肉类 / 鸡肉	true
+C081	C047	牛肉	confirmed			食品 / 肉类 / 牛肉	true
+C087	C047	虾肉	confirmed			食品 / 肉类 / 虾肉	true
+C088	C047	蟹肉	confirmed			食品 / 肉类 / 蟹肉	true
+C084	C047	鸭肉	confirmed			食品 / 肉类 / 鸭肉	true
+C082	C047	羊肉	confirmed			食品 / 肉类 / 羊肉	true
+C090	C047	鱿鱼肉	confirmed			食品 / 肉类 / 鱿鱼肉	true
+C086	C047	鱼肉	confirmed		含作为食材的整条鱼和鱼肉切块。	食品 / 肉类 / 鱼肉	true
+C091	C047	章鱼肉	confirmed			食品 / 肉类 / 章鱼肉	true
+C080	C047	猪肉	confirmed			食品 / 肉类 / 猪肉	true
+C054	C003	肉制品	confirmed			食品 / 肉制品	false
+C330	C054	火腿	confirmed			食品 / 肉制品 / 火腿	true
+C331	C054	培根	confirmed			食品 / 肉制品 / 培根	true
+C333	C054	肉饼	confirmed			食品 / 肉制品 / 肉饼	true
+C335	C054	肉干	confirmed			食品 / 肉制品 / 肉干	true
+C332	C054	肉丸	confirmed			食品 / 肉制品 / 肉丸	true
+C329	C054	香肠	confirmed			食品 / 肉制品 / 香肠	true
+C334	C054	鱼丸	confirmed			食品 / 肉制品 / 鱼丸	true
+C049	C003	乳制品	confirmed			食品 / 乳制品	false
+C278	C049	黄油	confirmed			食品 / 乳制品 / 黄油	true
+C277	C049	奶酪	confirmed	芝士		食品 / 乳制品 / 奶酪	true
+C280	C049	奶油	confirmed			食品 / 乳制品 / 奶油	true
+C279	C049	酸奶	confirmed			食品 / 乳制品 / 酸奶	true
+C046	C003	食用菌	confirmed			食品 / 食用菌	false
+C268	C046	金针菇	confirmed			食品 / 食用菌 / 金针菇	true
+C271	C046	木耳	confirmed			食品 / 食用菌 / 木耳	true
+C267	C046	平菇	confirmed			食品 / 食用菌 / 平菇	true
+C270	C046	双孢蘑菇	confirmed			食品 / 食用菌 / 双孢蘑菇	true
+C266	C046	香菇	confirmed			食品 / 食用菌 / 香菇	true
+C269	C046	杏鲍菇	confirmed			食品 / 食用菌 / 杏鲍菇	true
+C272	C046	银耳	confirmed			食品 / 食用菌 / 银耳	true
+C045	C003	蔬菜	confirmed			食品 / 蔬菜	false
+C236	C045	白萝卜	confirmed			食品 / 蔬菜 / 白萝卜	true
+C252	C045	菠菜	confirmed			食品 / 蔬菜 / 菠菜	true
+C249	C045	大白菜	confirmed			食品 / 蔬菜 / 大白菜	true
+C242	C045	大蒜	confirmed			食品 / 蔬菜 / 大蒜	true
+C258	C045	冬瓜	confirmed			食品 / 蔬菜 / 冬瓜	true
+C244	C045	番茄	confirmed	西红柿		食品 / 蔬菜 / 番茄	true
+C238	C045	红薯	confirmed	甘薯		食品 / 蔬菜 / 红薯	true
+C235	C045	胡萝卜	confirmed			食品 / 蔬菜 / 胡萝卜	true
+C255	C045	花椰菜	confirmed	菜花		食品 / 蔬菜 / 花椰菜	true
+C245	C045	黄瓜	confirmed			食品 / 蔬菜 / 黄瓜	true
+C246	C045	茄子	confirmed			食品 / 蔬菜 / 茄子	true
+C259	C045	苦瓜	confirmed			食品 / 蔬菜 / 苦瓜	true
+C248	C045	辣椒	confirmed			食品 / 蔬菜 / 辣椒	true
+C260	C045	莲藕	confirmed			食品 / 蔬菜 / 莲藕	true
+C256	C045	南瓜	confirmed			食品 / 蔬菜 / 南瓜	true
+C253	C045	芹菜	confirmed			食品 / 蔬菜 / 芹菜	true
+C265	C045	秋葵	confirmed			食品 / 蔬菜 / 秋葵	true
+C240	C045	山药	confirmed			食品 / 蔬菜 / 山药	true
+C251	C045	生菜	confirmed			食品 / 蔬菜 / 生菜	true
+C243	C045	生姜	confirmed			食品 / 蔬菜 / 生姜	true
+C261	C045	四季豆	confirmed			食品 / 蔬菜 / 四季豆	true
+C247	C045	甜椒	confirmed			食品 / 蔬菜 / 甜椒	true
+C237	C045	土豆	confirmed	马铃薯		食品 / 蔬菜 / 土豆	true
+C262	C045	豌豆荚	confirmed			食品 / 蔬菜 / 豌豆荚	true
+C257	C045	西葫芦	confirmed			食品 / 蔬菜 / 西葫芦	true
+C254	C045	西兰花	confirmed	青花菜		食品 / 蔬菜 / 西兰花	true
+C263	C045	鲜玉米	confirmed			食品 / 蔬菜 / 鲜玉米	true
+C241	C045	洋葱	confirmed			食品 / 蔬菜 / 洋葱	true
+C239	C045	芋头	confirmed			食品 / 蔬菜 / 芋头	true
+C250	C045	圆白菜	confirmed	卷心菜		食品 / 蔬菜 / 圆白菜	true
+C264	C045	竹笋	confirmed			食品 / 蔬菜 / 竹笋	true
+C044	C003	水果	confirmed			食品 / 水果	false
+C225	C044	菠萝	confirmed	凤梨		食品 / 水果 / 菠萝	true
+C217	C044	草莓	confirmed			食品 / 水果 / 草莓	true
+C220	C044	柑橘	confirmed			食品 / 水果 / 柑橘	true
+C227	C044	火龙果	confirmed			食品 / 水果 / 火龙果	true
+C218	C044	蓝莓	confirmed			食品 / 水果 / 蓝莓	true
+C212	C044	梨	confirmed			食品 / 水果 / 梨	true
+C214	C044	李子	confirmed			食品 / 水果 / 李子	true
+C228	C044	荔枝	confirmed			食品 / 水果 / 荔枝	true
+C233	C044	榴莲	confirmed			食品 / 水果 / 榴莲	true
+C229	C044	龙眼	confirmed			食品 / 水果 / 龙眼	true
+C226	C044	芒果	confirmed			食品 / 水果 / 芒果	true
+C219	C044	猕猴桃	confirmed			食品 / 水果 / 猕猴桃	true
+C221	C044	柠檬	confirmed			食品 / 水果 / 柠檬	true
+C234	C044	牛油果	confirmed	鳄梨		食品 / 水果 / 牛油果	true
+C209	C044	苹果	confirmed			食品 / 水果 / 苹果	true
+C211	C044	葡萄	confirmed			食品 / 水果 / 葡萄	true
+C230	C044	石榴	confirmed			食品 / 水果 / 石榴	true
+C213	C044	桃	confirmed			食品 / 水果 / 桃	true
+C224	C044	甜瓜	confirmed			食品 / 水果 / 甜瓜	true
+C223	C044	西瓜	confirmed			食品 / 水果 / 西瓜	true
+C210	C044	香蕉	confirmed			食品 / 水果 / 香蕉	true
+C215	C044	杏	confirmed			食品 / 水果 / 杏	true
+C232	C044	椰子	confirmed			食品 / 水果 / 椰子	true
+C216	C044	樱桃	confirmed			食品 / 水果 / 樱桃	true
+C222	C044	柚子	confirmed			食品 / 水果 / 柚子	true
+C231	C044	枣	confirmed			食品 / 水果 / 枣	true
+C058	C003	饮品	confirmed		液态饮品限定为可独立摆放的有容器整体。	食品 / 饮品	false
+C373	C058	白酒	confirmed			食品 / 饮品 / 白酒	true
+C366	C058	茶饮料	confirmed			食品 / 饮品 / 茶饮料	true
+C369	C058	豆浆	confirmed			食品 / 饮品 / 豆浆	true
+C364	C058	果汁	confirmed			食品 / 饮品 / 果汁	true
+C367	C058	咖啡饮品	confirmed			食品 / 饮品 / 咖啡饮品	true
+C368	C058	牛奶	confirmed			食品 / 饮品 / 牛奶	true
+C371	C058	啤酒	confirmed			食品 / 饮品 / 啤酒	true
+C372	C058	葡萄酒	confirmed			食品 / 饮品 / 葡萄酒	true
+C370	C058	汽水	confirmed			食品 / 饮品 / 汽水	true
+C365	C058	蔬菜汁	confirmed			食品 / 饮品 / 蔬菜汁	true
+C363	C058	饮用水	confirmed			食品 / 饮品 / 饮用水	true
+C053	C003	主食与餐食	confirmed			食品 / 主食与餐食	false
+C314	C053	包子	confirmed			食品 / 主食与餐食 / 包子	true
+C325	C053	春卷	confirmed			食品 / 主食与餐食 / 春卷	true
+C318	C053	饭团	confirmed			食品 / 主食与餐食 / 饭团	true
+C321	C053	汉堡	confirmed			食品 / 主食与餐食 / 汉堡	true
+C316	C053	馄饨	confirmed			食品 / 主食与餐食 / 馄饨	true
+C324	C053	煎饼	confirmed			食品 / 主食与餐食 / 煎饼	true
+C315	C053	饺子	confirmed			食品 / 主食与餐食 / 饺子	true
+C328	C053	卷饼	confirmed			食品 / 主食与餐食 / 卷饼	true
+C313	C053	馒头	confirmed			食品 / 主食与餐食 / 馒头	true
+C311	C053	米饭	confirmed			食品 / 主食与餐食 / 米饭	true
+C312	C053	面条	confirmed			食品 / 主食与餐食 / 面条	true
+C320	C053	披萨	confirmed			食品 / 主食与餐食 / 披萨	true
+C323	C053	热狗	confirmed			食品 / 主食与餐食 / 热狗	true
+C322	C053	三明治	confirmed			食品 / 主食与餐食 / 三明治	true
+C319	C053	寿司	confirmed			食品 / 主食与餐食 / 寿司	true
+C327	C053	汤圆	confirmed			食品 / 主食与餐食 / 汤圆	true
+C326	C053	油条	confirmed			食品 / 主食与餐食 / 油条	true
+C317	C053	粽子	confirmed			食品 / 主食与餐食 / 粽子	true
+C010		玩具与游戏用品	confirmed			玩具与游戏用品	false
+C138	C010	操作益智玩具	confirmed		以开放式组装构造为主要玩法的玩具归拼搭玩具。	玩具与游戏用品 / 操作益智玩具	false
+C660	C138	魔方	confirmed	扭计骰		玩具与游戏用品 / 操作益智玩具 / 魔方	true
+C659	C138	拼图	confirmed			玩具与游戏用品 / 操作益智玩具 / 拼图	true
+C662	C138	套娃	confirmed			玩具与游戏用品 / 操作益智玩具 / 套娃	true
+C661	C138	陀螺	confirmed			玩具与游戏用品 / 操作益智玩具 / 陀螺	true
+C664	C138	形状配对盒	confirmed			玩具与游戏用品 / 操作益智玩具 / 形状配对盒	true
+C663	C138	摇铃玩具	confirmed			玩具与游戏用品 / 操作益智玩具 / 摇铃玩具	true
+C139	C010	户外活动玩具	confirmed		运动规则或锻炼为产品主用途的归运动与户外用品，公共游乐装置归公共设施。	玩具与游戏用品 / 户外活动玩具	false
+C667	C139	蹦床	confirmed			玩具与游戏用品 / 户外活动玩具 / 蹦床	true
+C668	C139	儿童滑梯	confirmed		家用、可独立搬放的儿童玩具；公共固定式滑梯归公共游乐设施。	玩具与游戏用品 / 户外活动玩具 / 儿童滑梯	true
+C669	C139	儿童秋千	confirmed		家用、可独立搬放的儿童玩具；公共固定式秋千归公共游乐设施。	玩具与游戏用品 / 户外活动玩具 / 儿童秋千	true
+C665	C139	泡泡机	confirmed			玩具与游戏用品 / 户外活动玩具 / 泡泡机	true
+C666	C139	玩具水枪	confirmed			玩具与游戏用品 / 户外活动玩具 / 玩具水枪	true
+C136	C010	角色模型玩具	confirmed		限形态稳定的玩具。以静态陈列为主要用途的装饰摆件随家居装饰。	玩具与游戏用品 / 角色模型玩具	false
+C652	C136	动物模型	confirmed			玩具与游戏用品 / 角色模型玩具 / 动物模型	true
+C651	C136	人物玩偶	confirmed		限形态稳定主体；材质为类内属性。	玩具与游戏用品 / 角色模型玩具 / 人物玩偶	true
+C653	C136	玩具机器人	confirmed			玩具与游戏用品 / 角色模型玩具 / 玩具机器人	true
+C134	C010	拼搭玩具	confirmed		以按给定图案或顺序解题的益智物件归操作益智玩具。	玩具与游戏用品 / 拼搭玩具	false
+C644	C134	磁力拼搭片	confirmed			玩具与游戏用品 / 拼搭玩具 / 磁力拼搭片	true
+C642	C134	积木	confirmed			玩具与游戏用品 / 拼搭玩具 / 积木	true
+C643	C134	拼装模型	confirmed			玩具与游戏用品 / 拼搭玩具 / 拼装模型	true
+C135	C010	玩具载具	confirmed		玩家本人骑乘或以滑行锻炼为主要用途的用品另按实际功能归类。	玩具与游戏用品 / 玩具载具	false
+C647	C135	玩具船	confirmed			玩具与游戏用品 / 玩具载具 / 玩具船	true
+C648	C135	玩具飞机	confirmed			玩具与游戏用品 / 玩具载具 / 玩具飞机	true
+C649	C135	玩具工程车	confirmed			玩具与游戏用品 / 玩具载具 / 玩具工程车	true
+C646	C135	玩具火车	confirmed			玩具与游戏用品 / 玩具载具 / 玩具火车	true
+C645	C135	玩具汽车	confirmed			玩具与游戏用品 / 玩具载具 / 玩具汽车	true
+C650	C135	遥控玩具飞行器	confirmed			玩具与游戏用品 / 玩具载具 / 遥控玩具飞行器	true
+C137	C010	桌面游戏用品	confirmed		以完整可玩的用具归类，附属筹码或规则纸张随游戏归属。	玩具与游戏用品 / 桌面游戏用品	false
+C658	C137	多米诺骨牌	confirmed			玩具与游戏用品 / 桌面游戏用品 / 多米诺骨牌	true
+C657	C137	麻将牌	confirmed			玩具与游戏用品 / 桌面游戏用品 / 麻将牌	true
+C655	C137	扑克牌	confirmed			玩具与游戏用品 / 桌面游戏用品 / 扑克牌	true
+C654	C137	棋盘游戏	confirmed			玩具与游戏用品 / 桌面游戏用品 / 棋盘游戏	true
+C656	C137	骰子	confirmed			玩具与游戏用品 / 桌面游戏用品 / 骰子	true
+C001		文具	confirmed			文具	false
+C032	C001	白板	confirmed			文具 / 白板	true
+C034	C001	板擦	confirmed			文具 / 板擦	true
+C028	C001	办公裁切用品	confirmed			文具 / 办公裁切用品	false
+C183	C028	裁纸机	confirmed			文具 / 办公裁切用品 / 裁纸机	true
+C184	C028	开信刀	confirmed			文具 / 办公裁切用品 / 开信刀	true
+C182	C028	文具剪刀	confirmed			文具 / 办公裁切用品 / 文具剪刀	true
+C021	C001	笔	confirmed			文具 / 笔	false
+C067	C021	白板笔	confirmed	干擦笔		文具 / 笔 / 白板笔	true
+C065	C021	彩色铅笔	confirmed	彩铅		文具 / 笔 / 彩色铅笔	true
+C071	C021	粉笔	confirmed			文具 / 笔 / 粉笔	true
+C062	C021	钢笔	confirmed	自来水笔		文具 / 笔 / 钢笔	true
+C063	C021	固定芯石墨铅笔	confirmed	普通铅笔	以固定石墨芯书写，笔杆材质可变。	文具 / 笔 / 固定芯石墨铅笔	true
+C072	C021	蜡笔	confirmed			文具 / 笔 / 蜡笔	true
+C070	C021	毛笔	confirmed			文具 / 笔 / 毛笔	true
+C069	C021	水彩笔	confirmed			文具 / 笔 / 水彩笔	true
+C066	C021	荧光笔	confirmed	荧光标记笔		文具 / 笔 / 荧光笔	true
+C068	C021	永久性记号笔	confirmed	永久记号笔	用于留下持久标记，可采用不同墨水配方。	文具 / 笔 / 永久性记号笔	true
+C059	C021	圆珠笔	confirmed	原子笔	项目指油性圆珠笔。	文具 / 笔 / 圆珠笔	true
+C060	C021	中性笔	confirmed			文具 / 笔 / 中性笔	true
+C064	C021	自动铅笔	confirmed	活动铅笔		文具 / 笔 / 自动铅笔	true
+C061	C021	走珠笔	confirmed	滚珠水笔	此处指水性液墨滚珠笔。	文具 / 笔 / 走珠笔	true
+C033	C001	黑板	confirmed			文具 / 黑板	true
+C026	C001	绘图测量文具	confirmed			文具 / 绘图测量文具	false
+C178	C026	比例尺	confirmed			文具 / 绘图测量文具 / 比例尺	true
+C1034	C026	绘图板	confirmed			文具 / 绘图测量文具 / 绘图板	true
+C176	C026	量角器	confirmed			文具 / 绘图测量文具 / 量角器	true
+C175	C026	三角尺	confirmed			文具 / 绘图测量文具 / 三角尺	true
+C177	C026	圆规	confirmed			文具 / 绘图测量文具 / 圆规	true
+C174	C026	直尺	confirmed			文具 / 绘图测量文具 / 直尺	true
+C1035	C026	制图丁字尺	confirmed			文具 / 绘图测量文具 / 制图丁字尺	true
+C999	C001	计算器	confirmed		限独立使用的整机。	文具 / 计算器	true
+C036	C001	胶带座	confirmed	胶带切割器		文具 / 胶带座	true
+C031	C001	卷笔刀	confirmed	削笔器、转笔刀		文具 / 卷笔刀	true
+C1000	C001	美术绘画用具	confirmed		以美术绘画中的承托、调色或施画用具为主。水彩笔、蜡笔和彩色铅笔随笔类。	文具 / 美术绘画用具	false
+C1007	C1000	笔洗	confirmed			文具 / 美术绘画用具 / 笔洗	true
+C1006	C1000	调色刀	confirmed			文具 / 美术绘画用具 / 调色刀	true
+C1004	C1000	调色盘	confirmed			文具 / 美术绘画用具 / 调色盘	true
+C1003	C1000	画架	confirmed			文具 / 美术绘画用具 / 画架	true
+C1005	C1000	绘画笔刷	confirmed		适用于颜料绘画的蘸色笔刷。书写毛笔及自带墨水的水彩笔随笔类归属。	文具 / 美术绘画用具 / 绘画笔刷	true
+C1008	C1000	油画布板	confirmed		表面用于直接受色。承托另外纸张的绘图板随绘图用品。	文具 / 美术绘画用具 / 油画布板	true
+C029	C001	日历	confirmed			文具 / 日历	false
+C186	C029	挂历	confirmed			文具 / 日历 / 挂历	true
+C185	C029	台历	confirmed			文具 / 日历 / 台历	true
+C035	C001	碎纸机	confirmed			文具 / 碎纸机	true
+C027	C001	涂改用品	confirmed			文具 / 涂改用品	false
+C179	C027	橡皮擦	confirmed	橡皮		文具 / 涂改用品 / 橡皮擦	true
+C180	C027	修正带	confirmed	涂改带		文具 / 涂改用品 / 修正带	true
+C181	C027	修正液	confirmed			文具 / 涂改用品 / 修正液	true
+C023	C001	文件归档用品	confirmed			文具 / 文件归档用品	false
+C163	C023	档案盒	confirmed			文具 / 文件归档用品 / 档案盒	true
+C164	C023	风琴文件夹	confirmed			文具 / 文件归档用品 / 风琴文件夹	true
+C161	C023	活页夹	confirmed			文具 / 文件归档用品 / 活页夹	true
+C162	C023	文件袋	confirmed			文具 / 文件归档用品 / 文件袋	true
+C160	C023	文件夹	confirmed			文具 / 文件归档用品 / 文件夹	true
+C1036	C023	写字板夹	confirmed			文具 / 文件归档用品 / 写字板夹	true
+C024	C001	文具收纳用品	confirmed			文具 / 文具收纳用品	false
+C165	C024	笔筒	confirmed			文具 / 文具收纳用品 / 笔筒	true
+C166	C024	铅笔盒	confirmed	文具盒		文具 / 文具收纳用品 / 铅笔盒	true
+C1009	C024	书挡	confirmed	书立		文具 / 文具收纳用品 / 书挡	true
+C167	C024	桌面文件托盘	confirmed			文具 / 文具收纳用品 / 桌面文件托盘	true
+C030	C001	印章	confirmed			文具 / 印章	true
+C025	C001	纸张装订与固定用品	confirmed			文具 / 纸张装订与固定用品	false
+C169	C025	办公打孔机	confirmed			文具 / 纸张装订与固定用品 / 办公打孔机	true
+C168	C025	订书机	confirmed			文具 / 纸张装订与固定用品 / 订书机	true
+C170	C025	回形针	confirmed	曲别针		文具 / 纸张装订与固定用品 / 回形针	true
+C1032	C025	胶棒	confirmed			文具 / 纸张装订与固定用品 / 胶棒	true
+C1033	C025	胶水瓶	confirmed			文具 / 纸张装订与固定用品 / 胶水瓶	true
+C173	C025	起钉器	confirmed			文具 / 纸张装订与固定用品 / 起钉器	true
+C172	C025	图钉	confirmed			文具 / 纸张装订与固定用品 / 图钉	true
+C171	C025	长尾夹	confirmed	燕尾夹		文具 / 纸张装订与固定用品 / 长尾夹	true
+C022	C001	纸质记录用品	confirmed			文具 / 纸质记录用品	false
+C155	C022	便签本	confirmed			文具 / 纸质记录用品 / 便签本	true
+C158	C022	活页纸	confirmed			文具 / 纸质记录用品 / 活页纸	true
+C157	C022	素描本	confirmed			文具 / 纸质记录用品 / 素描本	true
+C159	C022	索引卡	confirmed			文具 / 纸质记录用品 / 索引卡	true
+C156	C022	账簿	confirmed			文具 / 纸质记录用品 / 账簿	true
+C154	C022	纸质笔记本	confirmed			文具 / 纸质记录用品 / 纸质笔记本	true
+C007		消费电子	confirmed			消费电子	false
+C122	C007	穿戴电子设备	confirmed		独立医学用途设备归医疗与助行用品。	消费电子 / 穿戴电子设备	false
+C575	C122	智能手表	confirmed			消费电子 / 穿戴电子设备 / 智能手表	true
+C576	C122	智能手环	confirmed			消费电子 / 穿戴电子设备 / 智能手环	true
+C577	C122	智能眼镜	confirmed			消费电子 / 穿戴电子设备 / 智能眼镜	true
+C116	C007	个人计算设备	confirmed			消费电子 / 个人计算设备	false
+C530	C116	笔记本电脑	confirmed	手提电脑		消费电子 / 个人计算设备 / 笔记本电脑	true
+C532	C116	电子书阅读器	confirmed			消费电子 / 个人计算设备 / 电子书阅读器	true
+C531	C116	平板电脑	confirmed			消费电子 / 个人计算设备 / 平板电脑	true
+C529	C116	台式电脑	confirmed			消费电子 / 个人计算设备 / 台式电脑	true
+C117	C007	计算机外设	confirmed		商店专用的收银终端和条码扫描器归商用日常设备。	消费电子 / 计算机外设	false
+C1040	C117	不间断电源	confirmed	UPS电源		消费电子 / 计算机外设 / 不间断电源	true
+C539	C117	打印机	confirmed			消费电子 / 计算机外设 / 打印机	true
+C538	C117	电脑摄像头	confirmed			消费电子 / 计算机外设 / 电脑摄像头	true
+C544	C117	读卡器	confirmed			消费电子 / 计算机外设 / 读卡器	true
+C536	C117	轨迹球	confirmed			消费电子 / 计算机外设 / 轨迹球	true
+C533	C117	键盘	confirmed			消费电子 / 计算机外设 / 键盘	true
+C541	C117	扩展坞	confirmed			消费电子 / 计算机外设 / 扩展坞	true
+C540	C117	扫描仪	confirmed			消费电子 / 计算机外设 / 扫描仪	true
+C537	C117	手写板	confirmed			消费电子 / 计算机外设 / 手写板	true
+C534	C117	鼠标	confirmed			消费电子 / 计算机外设 / 鼠标	true
+C1039	C117	网络存储设备	confirmed	NAS设备		消费电子 / 计算机外设 / 网络存储设备	true
+C535	C117	显示器	confirmed			消费电子 / 计算机外设 / 显示器	true
+C542	C117	移动硬盘	confirmed			消费电子 / 计算机外设 / 移动硬盘	true
+C543	C117	U盘	confirmed	闪存盘		消费电子 / 计算机外设 / U盘	true
+C120	C007	摄影摄像设备	confirmed		具独立成套拍摄功能的航拍无人机可在此归属，娱乐遥控飞行器归玩具。	消费电子 / 摄影摄像设备	false
+C565	C120	航拍无人机	confirmed			消费电子 / 摄影摄像设备 / 航拍无人机	true
+C569	C120	家用监控摄像机	confirmed			消费电子 / 摄影摄像设备 / 家用监控摄像机	true
+C566	C120	摄影三脚架	confirmed			消费电子 / 摄影摄像设备 / 摄影三脚架	true
+C563	C120	手持摄像机	confirmed			消费电子 / 摄影摄像设备 / 手持摄像机	true
+C568	C120	手持相机稳定器	confirmed			消费电子 / 摄影摄像设备 / 手持相机稳定器	true
+C562	C120	通用照相机	confirmed			消费电子 / 摄影摄像设备 / 通用照相机	true
+C564	C120	运动相机	confirmed			消费电子 / 摄影摄像设备 / 运动相机	true
+C567	C120	自拍杆	confirmed			消费电子 / 摄影摄像设备 / 自拍杆	true
+C119	C007	通信与网络设备	confirmed		智能家居网关按网络连接功能归入，具体终端依主要用途归属。	消费电子 / 通信与网络设备	false
+C560	C119	调制解调器	confirmed			消费电子 / 通信与网络设备 / 调制解调器	true
+C557	C119	对讲机	confirmed			消费电子 / 通信与网络设备 / 对讲机	true
+C556	C119	固定电话机	confirmed	座机		消费电子 / 通信与网络设备 / 固定电话机	true
+C555	C119	手机	confirmed			消费电子 / 通信与网络设备 / 手机	true
+C559	C119	网络交换机	confirmed			消费电子 / 通信与网络设备 / 网络交换机	true
+C558	C119	网络路由器	confirmed			消费电子 / 通信与网络设备 / 网络路由器	true
+C561	C119	智能家居网关	confirmed			消费电子 / 通信与网络设备 / 智能家居网关	true
+C118	C007	影音设备	confirmed		计算机显示器归计算机外设，监看或取景系统随设备类型各自归属。	消费电子 / 影音设备	false
+C552	C118	唱片机	confirmed	电唱机		消费电子 / 影音设备 / 唱片机	true
+C545	C118	电视机	confirmed			消费电子 / 影音设备 / 电视机	true
+C548	C118	耳机	confirmed			消费电子 / 影音设备 / 耳机	true
+C550	C118	功放机	confirmed			消费电子 / 影音设备 / 功放机	true
+C553	C118	光盘播放机	confirmed			消费电子 / 影音设备 / 光盘播放机	true
+C549	C118	话筒	confirmed	麦克风		消费电子 / 影音设备 / 话筒	true
+C551	C118	收音机	confirmed			消费电子 / 影音设备 / 收音机	true
+C554	C118	数字录音笔	confirmed			消费电子 / 影音设备 / 数字录音笔	true
+C546	C118	投影仪	confirmed	投影机		消费电子 / 影音设备 / 投影仪	true
+C547	C118	音箱	confirmed			消费电子 / 影音设备 / 音箱	true
+C121	C007	游戏电子设备	confirmed		通用个人电脑按计算设备归类，独立数字游戏平台附件依用途判断。	消费电子 / 游戏电子设备	false
+C570	C121	电视游戏机	confirmed	家用游戏主机		消费电子 / 游戏电子设备 / 电视游戏机	true
+C574	C121	虚拟现实头显	confirmed	VR头显		消费电子 / 游戏电子设备 / 虚拟现实头显	true
+C573	C121	游戏方向盘	confirmed			消费电子 / 游戏电子设备 / 游戏方向盘	true
+C572	C121	游戏手柄	confirmed			消费电子 / 游戏电子设备 / 游戏手柄	true
+C571	C121	掌上游戏机	confirmed	掌机		消费电子 / 游戏电子设备 / 掌上游戏机	true
+C019		医疗与助行用品	confirmed			医疗与助行用品	false
+C942	C019	家庭护理设备	confirmed		限可在家庭独立使用或摆放的整件，不纳入大型专业设备或护理装置的专用耗材及部件。	医疗与助行用品 / 家庭护理设备	false
+C960	C942	急救箱	confirmed			医疗与助行用品 / 家庭护理设备 / 急救箱	true
+C961	C942	家用雾化器	confirmed			医疗与助行用品 / 家庭护理设备 / 家用雾化器	true
+C962	C942	热敷理疗灯	confirmed			医疗与助行用品 / 家庭护理设备 / 热敷理疗灯	true
+C963	C942	药片切割器	confirmed			医疗与助行用品 / 家庭护理设备 / 药片切割器	true
+C940	C019	家用健康测量设备	confirmed		婴儿护理秤已有独立归属，健康测量分支采用家庭通用物件。	医疗与助行用品 / 家用健康测量设备	false
+C951	C940	家用血压计	confirmed			医疗与助行用品 / 家用健康测量设备 / 家用血压计	true
+C950	C940	体温计	confirmed			医疗与助行用品 / 家用健康测量设备 / 体温计	true
+C954	C940	体重秤	confirmed			医疗与助行用品 / 家用健康测量设备 / 体重秤	true
+C952	C940	血糖仪	confirmed			医疗与助行用品 / 家用健康测量设备 / 血糖仪	true
+C953	C940	指夹式脉搏血氧仪	confirmed			医疗与助行用品 / 家用健康测量设备 / 指夹式脉搏血氧仪	true
+C943	C019	视听辅助用具	confirmed		智能眼镜与普通耳机归消费电子。可单独使用的完整辅助物件纳入。	医疗与助行用品 / 视听辅助用具	false
+C964	C943	矫正眼镜	confirmed			医疗与助行用品 / 视听辅助用具 / 矫正眼镜	true
+C965	C943	助听器	confirmed			医疗与助行用品 / 视听辅助用具 / 助听器	true
+C941	C019	助行用具	confirmed		限帮助行动的完整器具。运动登山杖、普通电动代步工具按主要功能归属。	医疗与助行用品 / 助行用具	false
+C958	C941	带轮助行器	confirmed			医疗与助行用品 / 助行用具 / 带轮助行器	true
+C959	C941	轮椅	confirmed			医疗与助行用品 / 助行用具 / 轮椅	true
+C956	C941	腋拐	confirmed			医疗与助行用品 / 助行用具 / 腋拐	true
+C957	C941	助行架	confirmed			医疗与助行用品 / 助行用具 / 助行架	true
+C955	C941	助行手杖	confirmed	手杖		医疗与助行用品 / 助行用具 / 助行手杖	true
+C014		婴幼儿用品	confirmed			婴幼儿用品	false
+C774	C014	婴幼儿出行用具	confirmed			婴幼儿用品 / 婴幼儿出行用具	false
+C815	C774	儿童汽车安全座椅	confirmed			婴幼儿用品 / 婴幼儿出行用具 / 儿童汽车安全座椅	true
+C816	C774	婴儿提篮	confirmed			婴幼儿用品 / 婴幼儿出行用具 / 婴儿提篮	true
+C814	C774	婴儿推车	confirmed	婴儿车		婴幼儿用品 / 婴幼儿出行用具 / 婴儿推车	true
+C775	C014	婴幼儿护理用具	confirmed			婴幼儿用品 / 婴幼儿护理用具	false
+C821	C775	儿童便盆	confirmed			婴幼儿用品 / 婴幼儿护理用具 / 儿童便盆	true
+C818	C775	手动吸鼻器	confirmed			婴幼儿用品 / 婴幼儿护理用具 / 手动吸鼻器	true
+C819	C775	婴儿护理秤	confirmed			婴幼儿用品 / 婴幼儿护理用具 / 婴儿护理秤	true
+C820	C775	婴儿监护器	confirmed			婴幼儿用品 / 婴幼儿护理用具 / 婴儿监护器	true
+C817	C775	婴儿浴盆	confirmed			婴幼儿用品 / 婴幼儿护理用具 / 婴儿浴盆	true
+C776	C014	婴幼儿家具	confirmed			婴幼儿用品 / 婴幼儿家具	false
+C822	C776	婴儿床	confirmed			婴幼儿用品 / 婴幼儿家具 / 婴儿床	true
+C823	C776	婴儿高脚餐椅	confirmed			婴幼儿用品 / 婴幼儿家具 / 婴儿高脚餐椅	true
+C826	C776	婴儿换尿布台	confirmed			婴幼儿用品 / 婴幼儿家具 / 婴儿换尿布台	true
+C824	C776	婴儿围栏	confirmed			婴幼儿用品 / 婴幼儿家具 / 婴儿围栏	true
+C827	C776	婴儿学步车	confirmed			婴幼儿用品 / 婴幼儿家具 / 婴儿学步车	true
+C825	C776	婴儿摇篮	confirmed			婴幼儿用品 / 婴幼儿家具 / 婴儿摇篮	true
+C773	C014	婴幼儿喂养用具	confirmed			婴幼儿用品 / 婴幼儿喂养用具	false
+C807	C773	奶瓶	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 奶瓶	true
+C808	C773	奶瓶消毒器	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 奶瓶消毒器	true
+C809	C773	温奶器	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 温奶器	true
+C812	C773	吸奶器	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 吸奶器	true
+C811	C773	学饮杯	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 学饮杯	true
+C810	C773	婴儿辅食研磨碗	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 婴儿辅食研磨碗	true
+C813	C773	婴儿喂食勺	confirmed			婴幼儿用品 / 婴幼儿喂养用具 / 婴儿喂食勺	true
+C013		园艺用品	confirmed			园艺用品	false
+C771	C013	家用园艺机具	confirmed		限日常住宅使用的完整机具。	园艺用品 / 家用园艺机具	false
+C797	C771	草坪修边机	confirmed			园艺用品 / 家用园艺机具 / 草坪修边机	true
+C796	C771	吹叶机	confirmed			园艺用品 / 家用园艺机具 / 吹叶机	true
+C794	C771	家用割草机	confirmed			园艺用品 / 家用园艺机具 / 家用割草机	true
+C795	C771	绿篱机	confirmed	修篱机		园艺用品 / 家用园艺机具 / 绿篱机	true
+C769	C013	浇灌用具	confirmed		清洁用喷雾瓶从家居日用品归属，日常可便携的浇灌设备与建筑固定管线分开。	园艺用品 / 浇灌用具	false
+C786	C769	花园水管卷盘	confirmed			园艺用品 / 浇灌用具 / 花园水管卷盘	true
+C784	C769	浇花壶	confirmed	洒水壶		园艺用品 / 浇灌用具 / 浇花壶	true
+C787	C769	雨水收集桶	confirmed			园艺用品 / 浇灌用具 / 雨水收集桶	true
+C785	C769	园艺喷灌器	confirmed			园艺用品 / 浇灌用具 / 园艺喷灌器	true
+C772	C013	室内盆栽	confirmed		仅纳入可独立摆放的室内盆栽。仿真植物按装饰品归属。	园艺用品 / 室内盆栽	false
+C799	C772	吊兰盆栽	confirmed			园艺用品 / 室内盆栽 / 吊兰盆栽	true
+C800	C772	龟背竹盆栽	confirmed			园艺用品 / 室内盆栽 / 龟背竹盆栽	true
+C804	C772	蝴蝶兰盆栽	confirmed			园艺用品 / 室内盆栽 / 蝴蝶兰盆栽	true
+C801	C772	虎尾兰盆栽	confirmed			园艺用品 / 室内盆栽 / 虎尾兰盆栽	true
+C802	C772	芦荟盆栽	confirmed			园艺用品 / 室内盆栽 / 芦荟盆栽	true
+C798	C772	绿萝盆栽	confirmed			园艺用品 / 室内盆栽 / 绿萝盆栽	true
+C805	C772	文竹盆栽	confirmed			园艺用品 / 室内盆栽 / 文竹盆栽	true
+C803	C772	仙人掌盆栽	confirmed			园艺用品 / 室内盆栽 / 仙人掌盆栽	true
+C806	C772	橡皮树盆栽	confirmed			园艺用品 / 室内盆栽 / 橡皮树盆栽	true
+C770	C013	园艺手工具	confirmed		归入为植物、栽培介质或庭院维护设计的工具。通用手工具归家用工具与五金。	园艺用品 / 园艺手工具	false
+C789	C770	耙子	confirmed			园艺用品 / 园艺手工具 / 耙子	true
+C790	C770	锄头	confirmed			园艺用品 / 园艺手工具 / 锄头	true
+C791	C770	修枝剪	confirmed			园艺用品 / 园艺手工具 / 修枝剪	true
+C793	C770	移苗器	confirmed	移栽器		园艺用品 / 园艺手工具 / 移苗器	true
+C788	C770	园艺铲	confirmed			园艺用品 / 园艺手工具 / 园艺铲	true
+C792	C770	园艺手推车	confirmed			园艺用品 / 园艺手工具 / 园艺手推车	true
+C768	C013	种植容器	confirmed		随容器使用的专用底托、嵌件和内盆并入整体。室内盆栽以植物和原盆作为对象。	园艺用品 / 种植容器	false
+C783	C768	花槽	confirmed			园艺用品 / 种植容器 / 花槽	true
+C781	C768	花盆	confirmed			园艺用品 / 种植容器 / 花盆	true
+C782	C768	育苗盘	confirmed			园艺用品 / 种植容器 / 育苗盘	true
+C011		运动与户外用品	confirmed			运动与户外用品	false
+C143	C011	垂钓用具	confirmed			运动与户外用品 / 垂钓用具	false
+C700	C143	钓竿	confirmed	鱼竿		运动与户外用品 / 垂钓用具 / 钓竿	true
+C702	C143	钓鱼浮标	confirmed			运动与户外用品 / 垂钓用具 / 钓鱼浮标	true
+C703	C143	钓鱼箱	confirmed			运动与户外用品 / 垂钓用具 / 钓鱼箱	true
+C704	C143	鱼护筒	confirmed			运动与户外用品 / 垂钓用具 / 鱼护筒	true
+C701	C143	渔线轮	confirmed			运动与户外用品 / 垂钓用具 / 渔线轮	true
+C141	C011	健身器材	confirmed			运动与户外用品 / 健身器材	false
+C686	C141	杠铃	confirmed			运动与户外用品 / 健身器材 / 杠铃	true
+C688	C141	固定式健身车	confirmed			运动与户外用品 / 健身器材 / 固定式健身车	true
+C685	C141	壶铃	confirmed			运动与户外用品 / 健身器材 / 壶铃	true
+C690	C141	划船机	confirmed			运动与户外用品 / 健身器材 / 划船机	true
+C692	C141	健腹轮	confirmed			运动与户外用品 / 健身器材 / 健腹轮	true
+C687	C141	跑步机	confirmed			运动与户外用品 / 健身器材 / 跑步机	true
+C693	C141	踏步机	confirmed			运动与户外用品 / 健身器材 / 踏步机	true
+C689	C141	椭圆机	confirmed			运动与户外用品 / 健身器材 / 椭圆机	true
+C691	C141	握力器	confirmed			运动与户外用品 / 健身器材 / 握力器	true
+C694	C141	训练踏板	confirmed			运动与户外用品 / 健身器材 / 训练踏板	true
+C684	C141	哑铃	confirmed			运动与户外用品 / 健身器材 / 哑铃	true
+C145	C011	陆地与冰雪滑行器材	confirmed			运动与户外用品 / 陆地与冰雪滑行器材	false
+C711	C145	冰刀鞋	confirmed			运动与户外用品 / 陆地与冰雪滑行器材 / 冰刀鞋	true
+C710	C145	滑板	confirmed			运动与户外用品 / 陆地与冰雪滑行器材 / 滑板	true
+C712	C145	滑雪板	confirmed			运动与户外用品 / 陆地与冰雪滑行器材 / 滑雪板	true
+C713	C145	滑雪杖	confirmed			运动与户外用品 / 陆地与冰雪滑行器材 / 滑雪杖	true
+C709	C145	轮滑鞋	confirmed	旱冰鞋		运动与户外用品 / 陆地与冰雪滑行器材 / 轮滑鞋	true
+C142	C011	露营用具	confirmed			运动与户外用品 / 露营用具	false
+C699	C142	防风点火器	confirmed			运动与户外用品 / 露营用具 / 防风点火器	true
+C696	C142	户外炉具	confirmed			运动与户外用品 / 露营用具 / 户外炉具	true
+C697	C142	露营保冷箱	confirmed			运动与户外用品 / 露营用具 / 露营保冷箱	true
+C695	C142	露营灯	confirmed			运动与户外用品 / 露营用具 / 露营灯	true
+C698	C142	野餐篮	confirmed			运动与户外用品 / 露营用具 / 野餐篮	true
+C140	C011	球类运动器材	confirmed			运动与户外用品 / 球类运动器材	false
+C676	C140	棒球	confirmed			运动与户外用品 / 球类运动器材 / 棒球	true
+C680	C140	棒球棒	confirmed			运动与户外用品 / 球类运动器材 / 棒球棒	true
+C670	C140	篮球	confirmed			运动与户外用品 / 球类运动器材 / 篮球	true
+C681	C140	篮球架	confirmed			运动与户外用品 / 球类运动器材 / 篮球架	true
+C672	C140	排球	confirmed			运动与户外用品 / 球类运动器材 / 排球	true
+C674	C140	乒乓球	confirmed			运动与户外用品 / 球类运动器材 / 乒乓球	true
+C678	C140	乒乓球拍	confirmed			运动与户外用品 / 球类运动器材 / 乒乓球拍	true
+C683	C140	乒乓球台	confirmed			运动与户外用品 / 球类运动器材 / 乒乓球台	true
+C673	C140	网球	confirmed			运动与户外用品 / 球类运动器材 / 网球	true
+C677	C140	网球拍	confirmed			运动与户外用品 / 球类运动器材 / 网球拍	true
+C675	C140	羽毛球	confirmed			运动与户外用品 / 球类运动器材 / 羽毛球	true
+C679	C140	羽毛球拍	confirmed			运动与户外用品 / 球类运动器材 / 羽毛球拍	true
+C671	C140	足球	confirmed			运动与户外用品 / 球类运动器材 / 足球	true
+C682	C140	足球球门	confirmed			运动与户外用品 / 球类运动器材 / 足球球门	true
+C146	C011	水上运动器材	confirmed			运动与户外用品 / 水上运动器材	false
+C716	C146	冲浪板	confirmed			运动与户外用品 / 水上运动器材 / 冲浪板	true
+C715	C146	浮板	confirmed			运动与户外用品 / 水上运动器材 / 浮板	true
+C720	C146	划桨	confirmed			运动与户外用品 / 水上运动器材 / 划桨	true
+C719	C146	划艇	confirmed			运动与户外用品 / 水上运动器材 / 划艇	true
+C717	C146	桨板	confirmed			运动与户外用品 / 水上运动器材 / 桨板	true
+C718	C146	皮艇	confirmed			运动与户外用品 / 水上运动器材 / 皮艇	true
+C714	C146	泳镜	confirmed			运动与户外用品 / 水上运动器材 / 泳镜	true
+C144	C011	运动防护用品	confirmed			运动与户外用品 / 运动防护用品	false
+C708	C144	护齿器	confirmed			运动与户外用品 / 运动防护用品 / 护齿器	true
+C706	C144	硬壳运动护膝	confirmed			运动与户外用品 / 运动防护用品 / 硬壳运动护膝	true
+C707	C144	硬壳运动护肘	confirmed			运动与户外用品 / 运动防护用品 / 硬壳运动护肘	true
+C705	C144	运动头盔	confirmed			运动与户外用品 / 运动防护用品 / 运动头盔	true

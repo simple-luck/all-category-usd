@@ -1,0 +1,10 @@
+{"line":1,"name":"长笛","id":"C974","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C974","parent_id":"C945","name":"长笛","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"单簧管","id":"C975","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C975","parent_id":"C945","name":"单簧管","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"萨克斯管","id":"C976","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C976","parent_id":"C945","name":"萨克斯管","status":"confirmed","aliases":"萨克斯","note":""}}
+{"line":4,"name":"小号","id":"C977","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C977","parent_id":"C945","name":"小号","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"长号","id":"C978","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C978","parent_id":"C945","name":"长号","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"口琴","id":"C979","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C979","parent_id":"C945","name":"口琴","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"竖笛","id":"C980","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C980","parent_id":"C945","name":"竖笛","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"竹笛","id":"C981","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C981","parent_id":"C945","name":"竹笛","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"陶笛","id":"C982","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C982","parent_id":"C945","name":"陶笛","status":"confirmed","aliases":"","note":""}}
+{"line":10,"decision":"完成","remaining":[],"review":""}

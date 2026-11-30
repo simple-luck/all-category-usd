@@ -1,0 +1,6 @@
+{"action":"add","parent_id":"C121","name":"电视游戏机","aliases":["家用游戏主机"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C121","name":"掌上游戏机","aliases":["掌机"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C121","name":"游戏手柄","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C121","name":"游戏方向盘","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C121","name":"虚拟现实头显","aliases":["VR头显"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"done","parent_id":"C121","remaining":[]}

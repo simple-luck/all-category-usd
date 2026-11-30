@@ -1,0 +1,3 @@
+{"parent_id":"C855","action":"add","name":"点钞机","aliases":["纸币清点机"],"expand":false,"reason":"店铺现金清点复查。纯验钞与自动计数区分。"}
+{"parent_id":"C855","action":"add","name":"硬币清分机","aliases":[],"expand":false,"reason":"店铺现金清点复查。纯验钞与自动计数区分。"}
+{"action":"done","parent_id":"C855","remaining":[]}

@@ -1,0 +1,6 @@
+{"line":1,"name":"公共长椅","id":"C907","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C907","parent_id":"C860","name":"公共长椅","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"公共自行车停放架","id":"C908","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C908","parent_id":"C860","name":"公共自行车停放架","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"公交候车亭","id":"C909","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C909","parent_id":"C860","name":"公交候车亭","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"公共场地花箱","id":"C910","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C910","parent_id":"C860","name":"公共场地花箱","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"公共野餐桌","id":"C911","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C911","parent_id":"C860","name":"公共野餐桌","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

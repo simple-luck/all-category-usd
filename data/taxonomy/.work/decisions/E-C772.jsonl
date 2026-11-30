@@ -1,0 +1,10 @@
+{"line":1,"name":"绿萝盆栽","id":"C798","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C798","parent_id":"C772","name":"绿萝盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"吊兰盆栽","id":"C799","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C799","parent_id":"C772","name":"吊兰盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"龟背竹盆栽","id":"C800","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C800","parent_id":"C772","name":"龟背竹盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"虎尾兰盆栽","id":"C801","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C801","parent_id":"C772","name":"虎尾兰盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"芦荟盆栽","id":"C802","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C802","parent_id":"C772","name":"芦荟盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"仙人掌盆栽","id":"C803","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C803","parent_id":"C772","name":"仙人掌盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"蝴蝶兰盆栽","id":"C804","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C804","parent_id":"C772","name":"蝴蝶兰盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"文竹盆栽","id":"C805","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C805","parent_id":"C772","name":"文竹盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"橡皮树盆栽","id":"C806","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C806","parent_id":"C772","name":"橡皮树盆栽","status":"confirmed","aliases":"","note":""}}
+{"line":10,"decision":"完成","remaining":[],"review":""}

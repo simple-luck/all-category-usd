@@ -1,0 +1,9 @@
+{"line":1,"name":"手动工具","id":"C147","decision":"新增","reason":"整理螺丝刀、扳手、榔头、钳子、手锯等用于施力加工或拆装的完整手工具；用于持续夹紧工件的设备归夹持与支撑工具。","node":{"id":"C147","parent_id":"C012","name":"手动工具","status":"pending","aliases":"","note":""}}
+{"line":2,"name":"家用电动工具","id":"C148","decision":"新增","reason":"整理电钻、电动螺丝刀、家用电锯、砂磨机、热熔胶枪等常见家庭维修机具；专用于修剪或维护园林的器具归园艺用品。","node":{"id":"C148","parent_id":"C012","name":"家用电动工具","status":"pending","aliases":"","note":""}}
+{"line":3,"name":"测量与检测工具","id":"C149","decision":"新增","reason":"整理卷尺、水平尺、游标卡尺、激光测距仪、测电笔等以判断尺寸、位置或状态为主的维修工具。","node":{"id":"C149","parent_id":"C012","name":"测量与检测工具","status":"pending","aliases":"","note":""}}
+{"line":4,"name":"夹持与支撑工具","id":"C150","decision":"新增","reason":"整理台钳、木工夹、支撑架等以固定工件或提供维修作业支撑为主的独立器具。","node":{"id":"C150","parent_id":"C012","name":"夹持与支撑工具","status":"pending","aliases":"","note":""}}
+{"line":5,"name":"锁具","id":"C151","decision":"新增","reason":"整理挂锁、门锁、链条锁等能够独立识别的锁具；随锁配套的锁芯、锁舌等部件随完整锁具。","node":{"id":"C151","parent_id":"C012","name":"锁具","status":"pending","aliases":"","note":""}}
+{"line":6,"name":"家用电气用品","id":"C152","decision":"新增","reason":"整理插线板、电源转换插头、延长线、插座、开关等供电或控制回路的完整装置。","node":{"id":"C152","parent_id":"C012","name":"家用电气用品","status":"pending","aliases":"","note":""}}
+{"line":7,"name":"家装设施","id":"C153","decision":"新增","reason":"整理水龙头、淋浴器、洗手盆、坐便器、完整家装门等家庭装修中按独立设施安装与使用的对象。","node":{"id":"C153","parent_id":"C012","name":"家装设施","status":"pending","aliases":"","note":""}}
+{"line":8,"name":"连接件与配套部件","decision":"范围外","reason":"只保留可独立操作的完整工具、锁具、接电用品和设施。"}
+{"line":9,"decision":"完成","remaining":[],"review":""}

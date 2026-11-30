@@ -1,0 +1,6 @@
+{"line":1,"name":"轮滑鞋","id":"C709","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C709","parent_id":"C145","name":"轮滑鞋","status":"confirmed","aliases":"旱冰鞋","note":""}}
+{"line":2,"name":"滑板","id":"C710","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C710","parent_id":"C145","name":"滑板","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"冰刀鞋","id":"C711","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C711","parent_id":"C145","name":"冰刀鞋","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"滑雪板","id":"C712","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C712","parent_id":"C145","name":"滑雪板","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"滑雪杖","id":"C713","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C713","parent_id":"C145","name":"滑雪杖","status":"confirmed","aliases":"","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

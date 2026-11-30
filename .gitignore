@@ -1,9 +1,5 @@
 /debug.log
-/taxonomy/
-/furniture-pilot/
-/furniture-delivery-100/
 /furniture-research/
-/outputs/scope-planning/
 /data/raw/
 /data/backups/
 /data/catalog.sqlite*
@@ -18,3 +14,4 @@
 **/*service_account*.json
 **/*gcp*key*.json
 /.workbuddy/
+/archive/

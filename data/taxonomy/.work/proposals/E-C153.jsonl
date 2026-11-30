@@ -1,0 +1,6 @@
+{"action":"add","parent_id":"C153","name":"家用水龙头","aliases":[],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C153","name":"洗手盆","aliases":["盥洗盆"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C153","name":"家用坐便器","aliases":["马桶"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C153","name":"淋浴喷头","aliases":["花洒"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"add","parent_id":"C153","name":"门挡","aliases":["门楔"],"expand":false,"reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。"}
+{"action":"done","parent_id":"C153","remaining":[]}

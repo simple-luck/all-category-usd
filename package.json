@@ -6,7 +6,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "check:docs": "node scripts/check-project-docs.mjs",
+    "check:docs": "node tools/evaluation/check-project-docs.mjs",
     "test": "npm run check:docs && node --test tests/handoff.test.mjs",
     "test:public": "npm test",
     "test:history": "node --test tests/*.test.mjs"

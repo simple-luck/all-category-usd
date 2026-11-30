@@ -1,0 +1,14 @@
+{"line":1,"name":"家用微波炉","id":"C479","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C479","parent_id":"C108","name":"家用微波炉","status":"confirmed","aliases":"微波炉","note":""}}
+{"line":2,"name":"电烤箱","id":"C480","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C480","parent_id":"C108","name":"电烤箱","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"电饭煲","id":"C481","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C481","parent_id":"C108","name":"电饭煲","status":"confirmed","aliases":"电饭锅","note":""}}
+{"line":4,"name":"电压力锅","id":"C482","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C482","parent_id":"C108","name":"电压力锅","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"空气炸锅","id":"C483","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C483","parent_id":"C108","name":"空气炸锅","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"电磁炉","id":"C484","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C484","parent_id":"C108","name":"电磁炉","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"面包机","id":"C485","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C485","parent_id":"C108","name":"面包机","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"烤面包机","id":"C486","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C486","parent_id":"C108","name":"烤面包机","status":"confirmed","aliases":"多士炉","note":""}}
+{"line":9,"name":"电蒸锅","id":"C487","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C487","parent_id":"C108","name":"电蒸锅","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"电饼铛","id":"C488","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C488","parent_id":"C108","name":"电饼铛","status":"confirmed","aliases":"","note":""}}
+{"line":11,"name":"电炖锅","id":"C489","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C489","parent_id":"C108","name":"电炖锅","status":"confirmed","aliases":"","note":""}}
+{"line":12,"name":"电火锅","id":"C490","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C490","parent_id":"C108","name":"电火锅","status":"confirmed","aliases":"","note":""}}
+{"line":13,"name":"电煎烤炉","id":"C491","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C491","parent_id":"C108","name":"电煎烤炉","status":"confirmed","aliases":"","note":""}}
+{"line":14,"decision":"完成","remaining":[],"review":""}

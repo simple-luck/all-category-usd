@@ -1,0 +1,5 @@
+{"line":1,"name":"平台床","id":"C396","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C396","parent_id":"C095","name":"平台床","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"双层床","id":"C397","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C397","parent_id":"C095","name":"双层床","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"单层高架床","id":"C398","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C398","parent_id":"C095","name":"单层高架床","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"折叠床","id":"C399","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C399","parent_id":"C095","name":"折叠床","status":"confirmed","aliases":"","note":""}}
+{"line":5,"decision":"完成","remaining":[],"review":""}

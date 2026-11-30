@@ -1,0 +1,8 @@
+{"line":1,"name":"手机","id":"C555","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C555","parent_id":"C119","name":"手机","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"固定电话机","id":"C556","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C556","parent_id":"C119","name":"固定电话机","status":"confirmed","aliases":"座机","note":""}}
+{"line":3,"name":"对讲机","id":"C557","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C557","parent_id":"C119","name":"对讲机","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"网络路由器","id":"C558","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C558","parent_id":"C119","name":"网络路由器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"网络交换机","id":"C559","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C559","parent_id":"C119","name":"网络交换机","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"调制解调器","id":"C560","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C560","parent_id":"C119","name":"调制解调器","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"智能家居网关","id":"C561","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C561","parent_id":"C119","name":"智能家居网关","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

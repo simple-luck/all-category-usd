@@ -1,0 +1,4 @@
+{"line":1,"name":"家用冰箱","id":"C502","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C502","parent_id":"C110","name":"家用冰箱","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"家用冷柜","id":"C503","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C503","parent_id":"C110","name":"家用冷柜","status":"confirmed","aliases":"冰柜","note":""}}
+{"line":3,"name":"家用葡萄酒柜","id":"C504","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C504","parent_id":"C110","name":"家用葡萄酒柜","status":"confirmed","aliases":"","note":""}}
+{"line":4,"decision":"完成","remaining":[],"review":""}

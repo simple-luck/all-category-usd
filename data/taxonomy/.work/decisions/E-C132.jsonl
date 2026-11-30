@@ -1,0 +1,8 @@
+{"line":1,"name":"化妆刷","id":"C631","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C631","parent_id":"C132","name":"化妆刷","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"睫毛夹","id":"C632","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C632","parent_id":"C132","name":"睫毛夹","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"美容镊子","id":"C633","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C633","parent_id":"C132","name":"美容镊子","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"粉盒","id":"C634","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C634","parent_id":"C132","name":"粉盒","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"手持化妆镜","id":"C635","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C635","parent_id":"C132","name":"手持化妆镜","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"指甲抛光器","id":"C636","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C636","parent_id":"C132","name":"指甲抛光器","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"美甲固化灯","id":"C637","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C637","parent_id":"C132","name":"美甲固化灯","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}

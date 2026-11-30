@@ -1,0 +1,6 @@
+{"line":1,"name":"保鲜盒","id":"C474","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C474","parent_id":"C107","name":"保鲜盒","status":"confirmed","aliases":"食品收纳盒","note":""}}
+{"line":2,"name":"食品储存罐","id":"C475","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C475","parent_id":"C107","name":"食品储存罐","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"便当盒","id":"C476","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C476","parent_id":"C107","name":"便当盒","status":"confirmed","aliases":"饭盒","note":""}}
+{"line":4,"name":"鸡蛋收纳盒","id":"C477","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C477","parent_id":"C107","name":"鸡蛋收纳盒","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"冰块模具","id":"C478","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C478","parent_id":"C107","name":"冰块模具","status":"confirmed","aliases":"冰格","note":""}}
+{"line":6,"decision":"完成","remaining":[],"review":""}

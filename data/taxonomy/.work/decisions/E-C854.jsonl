@@ -1,0 +1,7 @@
+{"line":1,"name":"零售货架","id":"C874","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C874","parent_id":"C854","name":"零售货架","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"商品展示柜","id":"C875","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C875","parent_id":"C854","name":"商品展示柜","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"旋转商品展示架","id":"C876","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C876","parent_id":"C854","name":"旋转商品展示架","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"人体陈列模特","id":"C877","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C877","parent_id":"C854","name":"人体陈列模特","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"商品促销堆头台","id":"C878","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C878","parent_id":"C854","name":"商品促销堆头台","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"服装展示架","id":"C879","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C879","parent_id":"C854","name":"服装展示架","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

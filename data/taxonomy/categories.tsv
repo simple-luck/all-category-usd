@@ -1,0 +1,1052 @@
+id	parent_id	name	status	aliases	note
+C001		文具	confirmed		
+C002		宠物用品	confirmed		
+C003		食品	confirmed		
+C004		家具	confirmed		
+C005		餐厨用具	confirmed		
+C006		家用电器	confirmed		
+C007		消费电子	confirmed		
+C008		家居日用品	confirmed		
+C009		个人护理用品	confirmed		
+C010		玩具与游戏用品	confirmed		
+C011		运动与户外用品	confirmed		
+C012		家用工具与五金	confirmed		
+C013		园艺用品	confirmed		
+C014		婴幼儿用品	confirmed		
+C015		家居装饰与灯具	confirmed		
+C016		日常交通工具	confirmed		
+C017		商用日常设备	confirmed		
+C018		公共设施	confirmed		
+C019		医疗与助行用品	confirmed		
+C020		乐器	confirmed		
+C021	C001	笔	confirmed		
+C022	C001	纸质记录用品	confirmed		
+C023	C001	文件归档用品	confirmed		
+C024	C001	文具收纳用品	confirmed		
+C025	C001	纸张装订与固定用品	confirmed		
+C026	C001	绘图测量文具	confirmed		
+C027	C001	涂改用品	confirmed		
+C028	C001	办公裁切用品	confirmed		
+C029	C001	日历	confirmed		
+C030	C001	印章	confirmed		
+C031	C001	卷笔刀	confirmed	削笔器、转笔刀	
+C032	C001	白板	confirmed		
+C033	C001	黑板	confirmed		
+C034	C001	板擦	confirmed		
+C035	C001	碎纸机	confirmed		
+C036	C001	胶带座	confirmed	胶带切割器	
+C037	C002	宠物喂食饮水用具	confirmed		
+C038	C002	宠物玩具	confirmed		
+C039	C002	宠物居住用具	confirmed		
+C040	C002	宠物携行用具	confirmed		
+C041	C002	宠物清洁用具	confirmed		
+C042	C002	宠物梳理用具	confirmed		
+C043	C002	水族维生设备	confirmed		
+C044	C003	水果	confirmed		
+C045	C003	蔬菜	confirmed		
+C046	C003	食用菌	confirmed		
+C047	C003	肉类	confirmed		
+C048	C003	蛋类	confirmed		
+C049	C003	乳制品	confirmed		
+C050	C003	粮食与豆类	confirmed		
+C051	C003	坚果与种仁	confirmed		
+C052	C003	面包与点心	confirmed		
+C053	C003	主食与餐食	confirmed		
+C054	C003	肉制品	confirmed		
+C055	C003	零食与糖果	confirmed		
+C056	C003	豆制品	confirmed		
+C057	C003	调味品	confirmed		散粒、粉末和液体限定为可摆放的盛装食品。
+C058	C003	饮品	confirmed		液态饮品限定为可独立摆放的有容器整体。
+C059	C021	圆珠笔	confirmed	原子笔	项目指油性圆珠笔。
+C060	C021	中性笔	confirmed		
+C061	C021	走珠笔	confirmed	滚珠水笔	此处指水性液墨滚珠笔。
+C062	C021	钢笔	confirmed	自来水笔	
+C063	C021	固定芯石墨铅笔	confirmed	普通铅笔	以固定石墨芯书写，笔杆材质可变。
+C064	C021	自动铅笔	confirmed	活动铅笔	
+C065	C021	彩色铅笔	confirmed	彩铅	
+C066	C021	荧光笔	confirmed	荧光标记笔	
+C067	C021	白板笔	confirmed	干擦笔	
+C068	C021	永久性记号笔	confirmed	永久记号笔	用于留下持久标记，可采用不同墨水配方。
+C069	C021	水彩笔	confirmed		
+C070	C021	毛笔	confirmed		
+C071	C021	粉笔	confirmed		
+C072	C021	蜡笔	confirmed		
+C073	C038	猫抓板	confirmed	猫挠板	
+C074	C038	逗猫棒	confirmed		
+C075	C038	宠物玩具球	confirmed		
+C076	C038	宠物飞盘	confirmed		
+C077	C038	宠物咬嚼玩具	confirmed		以咬嚼为主要用途的形态稳定、不可食用玩具。
+C078	C038	宠物漏食玩具	confirmed		以拨动或推滚取食的玩耍动作为主，与定时喂食设备区分。
+C079	C038	宠物跑轮	confirmed		
+C080	C047	猪肉	confirmed		
+C081	C047	牛肉	confirmed		
+C082	C047	羊肉	confirmed		
+C083	C047	鸡肉	confirmed		
+C084	C047	鸭肉	confirmed		
+C085	C047	火鸡肉	confirmed		
+C086	C047	鱼肉	confirmed		含作为食材的整条鱼和鱼肉切块。
+C087	C047	虾肉	confirmed		
+C088	C047	蟹肉	confirmed		
+C089	C047	贝肉	confirmed		含作为食材的双壳贝类带壳或去壳形态。
+C090	C047	鱿鱼肉	confirmed		
+C091	C047	章鱼肉	confirmed		
+C092	C004	桌类	confirmed		
+C093	C004	椅凳	confirmed		家用、学校或办公的可独立布置坐具。
+C094	C004	沙发	confirmed		限有稳定承重主体的完整坐具。
+C095	C004	床类	confirmed		
+C096	C004	柜类	confirmed		包括开放电视柜和定制安装的完整柜体；商用专用设备另归商用日常设备。
+C097	C004	架类家具	confirmed		以家具尺度的独立开放承托结构为主。便携收纳架按其明确专用领域归类。
+C098	C004	屏风	confirmed		
+C099	C005	食材处理用具	confirmed		
+C100	C005	炉灶烹饪容器	confirmed		
+C101	C005	烘焙盛装与成型用具	confirmed		
+C102	C005	烹饪操作用具	confirmed		
+C103	C005	盛餐与上菜器皿	confirmed		
+C104	C005	取食餐具	confirmed		
+C105	C005	饮用与盛饮器具	confirmed		
+C106	C005	手动饮品制备用具	confirmed		
+C107	C005	食品储存容器	confirmed		
+C108	C006	烹饪与加热电器	confirmed		
+C109	C006	食材处理与饮品制作电器	confirmed		
+C110	C006	食品冷藏与保鲜电器	confirmed		
+C111	C006	餐厨清洁与排烟电器	confirmed		
+C112	C006	衣物洗护电器	confirmed		
+C113	C006	室内表面清洁电器	confirmed		
+C114	C006	室内环境调节电器	confirmed		
+C115	C006	家用给水电器	confirmed		
+C116	C007	个人计算设备	confirmed		
+C117	C007	计算机外设	confirmed		商店专用的收银终端和条码扫描器归商用日常设备。
+C118	C007	影音设备	confirmed		计算机显示器归计算机外设，监看或取景系统随设备类型各自归属。
+C119	C007	通信与网络设备	confirmed		智能家居网关按网络连接功能归入，具体终端依主要用途归属。
+C120	C007	摄影摄像设备	confirmed		具独立成套拍摄功能的航拍无人机可在此归属，娱乐遥控飞行器归玩具。
+C121	C007	游戏电子设备	confirmed		通用个人电脑按计算设备归类，独立数字游戏平台附件依用途判断。
+C122	C007	穿戴电子设备	confirmed		独立医学用途设备归医疗与助行用品。
+C123	C008	通用收纳用品	confirmed		
+C124	C008	清扫用具	confirmed		
+C125	C008	洗晾用具	confirmed		
+C126	C008	卫生间用具	confirmed		
+C127	C008	废弃物收集用品	confirmed		
+C128	C008	通用搬运与行李用品	confirmed		
+C129	C009	口腔护理用品	confirmed		
+C130	C009	梳理与造型用具	confirmed		
+C131	C009	剃须与修剪用具	confirmed		
+C132	C009	美妆与美甲工具	confirmed		
+C133	C009	沐浴与皮肤清洁用具	confirmed		
+C134	C010	拼搭玩具	confirmed		以按给定图案或顺序解题的益智物件归操作益智玩具。
+C135	C010	玩具载具	confirmed		玩家本人骑乘或以滑行锻炼为主要用途的用品另按实际功能归类。
+C136	C010	角色模型玩具	confirmed		限形态稳定的玩具。以静态陈列为主要用途的装饰摆件随家居装饰。
+C137	C010	桌面游戏用品	confirmed		以完整可玩的用具归类，附属筹码或规则纸张随游戏归属。
+C138	C010	操作益智玩具	confirmed		以开放式组装构造为主要玩法的玩具归拼搭玩具。
+C139	C010	户外活动玩具	confirmed		运动规则或锻炼为产品主用途的归运动与户外用品，公共游乐装置归公共设施。
+C140	C011	球类运动器材	confirmed		
+C141	C011	健身器材	confirmed		
+C142	C011	露营用具	confirmed		
+C143	C011	垂钓用具	confirmed		
+C144	C011	运动防护用品	confirmed		
+C145	C011	陆地与冰雪滑行器材	confirmed		
+C146	C011	水上运动器材	confirmed		
+C147	C012	手动工具	confirmed		
+C148	C012	家用电动工具	confirmed		
+C149	C012	测量与检测工具	confirmed		
+C150	C012	夹持与支撑工具	confirmed		
+C151	C012	锁具	confirmed		
+C152	C012	家用电气用品	confirmed		
+C153	C012	家装设施	confirmed		
+C154	C022	纸质笔记本	confirmed		
+C155	C022	便签本	confirmed		
+C156	C022	账簿	confirmed		
+C157	C022	素描本	confirmed		
+C158	C022	活页纸	confirmed		
+C159	C022	索引卡	confirmed		
+C160	C023	文件夹	confirmed		
+C161	C023	活页夹	confirmed		
+C162	C023	文件袋	confirmed		
+C163	C023	档案盒	confirmed		
+C164	C023	风琴文件夹	confirmed		
+C165	C024	笔筒	confirmed		
+C166	C024	铅笔盒	confirmed	文具盒	
+C167	C024	桌面文件托盘	confirmed		
+C168	C025	订书机	confirmed		
+C169	C025	办公打孔机	confirmed		
+C170	C025	回形针	confirmed	曲别针	
+C171	C025	长尾夹	confirmed	燕尾夹	
+C172	C025	图钉	confirmed		
+C173	C025	起钉器	confirmed		
+C174	C026	直尺	confirmed		
+C175	C026	三角尺	confirmed		
+C176	C026	量角器	confirmed		
+C177	C026	圆规	confirmed		
+C178	C026	比例尺	confirmed		
+C179	C027	橡皮擦	confirmed	橡皮	
+C180	C027	修正带	confirmed	涂改带	
+C181	C027	修正液	confirmed		
+C182	C028	文具剪刀	confirmed		
+C183	C028	裁纸机	confirmed		
+C184	C028	开信刀	confirmed		
+C185	C029	台历	confirmed		
+C186	C029	挂历	confirmed		
+C187	C037	宠物食盆	confirmed		
+C188	C037	宠物饮水器	confirmed		
+C189	C037	宠物自动喂食器	confirmed		
+C190	C037	鸟用喂食器	confirmed		
+C191	C039	狗屋	confirmed	犬舍	
+C192	C039	猫爬架	confirmed		
+C193	C039	鸟笼	confirmed		
+C194	C039	小宠笼	confirmed		
+C195	C039	鱼缸	confirmed	水族箱	
+C196	C039	龟晒台	confirmed		
+C197	C040	宠物航空箱	confirmed		
+C198	C040	宠物推车	confirmed		
+C199	C041	猫砂盆	confirmed		
+C200	C041	猫砂铲	confirmed		
+C201	C041	犬用拾便器	confirmed		
+C202	C042	宠物梳	confirmed		
+C203	C042	宠物指甲剪	confirmed		
+C204	C042	宠物电推剪	confirmed		
+C205	C043	水族过滤器	confirmed		
+C206	C043	水族加热器	confirmed		
+C207	C043	水族增氧泵	confirmed		
+C208	C043	水族灯	confirmed		
+C209	C044	苹果	confirmed		
+C210	C044	香蕉	confirmed		
+C211	C044	葡萄	confirmed		
+C212	C044	梨	confirmed		
+C213	C044	桃	confirmed		
+C214	C044	李子	confirmed		
+C215	C044	杏	confirmed		
+C216	C044	樱桃	confirmed		
+C217	C044	草莓	confirmed		
+C218	C044	蓝莓	confirmed		
+C219	C044	猕猴桃	confirmed		
+C220	C044	柑橘	confirmed		
+C221	C044	柠檬	confirmed		
+C222	C044	柚子	confirmed		
+C223	C044	西瓜	confirmed		
+C224	C044	甜瓜	confirmed		
+C225	C044	菠萝	confirmed	凤梨	
+C226	C044	芒果	confirmed		
+C227	C044	火龙果	confirmed		
+C228	C044	荔枝	confirmed		
+C229	C044	龙眼	confirmed		
+C230	C044	石榴	confirmed		
+C231	C044	枣	confirmed		
+C232	C044	椰子	confirmed		
+C233	C044	榴莲	confirmed		
+C234	C044	牛油果	confirmed	鳄梨	
+C235	C045	胡萝卜	confirmed		
+C236	C045	白萝卜	confirmed		
+C237	C045	土豆	confirmed	马铃薯	
+C238	C045	红薯	confirmed	甘薯	
+C239	C045	芋头	confirmed		
+C240	C045	山药	confirmed		
+C241	C045	洋葱	confirmed		
+C242	C045	大蒜	confirmed		
+C243	C045	生姜	confirmed		
+C244	C045	番茄	confirmed	西红柿	
+C245	C045	黄瓜	confirmed		
+C246	C045	茄子	confirmed		
+C247	C045	甜椒	confirmed		
+C248	C045	辣椒	confirmed		
+C249	C045	大白菜	confirmed		
+C250	C045	圆白菜	confirmed	卷心菜	
+C251	C045	生菜	confirmed		
+C252	C045	菠菜	confirmed		
+C253	C045	芹菜	confirmed		
+C254	C045	西兰花	confirmed	青花菜	
+C255	C045	花椰菜	confirmed	菜花	
+C256	C045	南瓜	confirmed		
+C257	C045	西葫芦	confirmed		
+C258	C045	冬瓜	confirmed		
+C259	C045	苦瓜	confirmed		
+C260	C045	莲藕	confirmed		
+C261	C045	四季豆	confirmed		
+C262	C045	豌豆荚	confirmed		
+C263	C045	鲜玉米	confirmed		
+C264	C045	竹笋	confirmed		
+C265	C045	秋葵	confirmed		
+C266	C046	香菇	confirmed		
+C267	C046	平菇	confirmed		
+C268	C046	金针菇	confirmed		
+C269	C046	杏鲍菇	confirmed		
+C270	C046	双孢蘑菇	confirmed		
+C271	C046	木耳	confirmed		
+C272	C046	银耳	confirmed		
+C273	C048	鸡蛋	confirmed		
+C274	C048	鸭蛋	confirmed		
+C275	C048	鹅蛋	confirmed		
+C276	C048	鹌鹑蛋	confirmed		
+C277	C049	奶酪	confirmed	芝士	
+C278	C049	黄油	confirmed		
+C279	C049	酸奶	confirmed		
+C280	C049	奶油	confirmed		
+C281	C050	白米	confirmed		
+C282	C050	小麦	confirmed		
+C283	C050	燕麦	confirmed		
+C284	C050	小米	confirmed		
+C285	C050	高粱米	confirmed		
+C286	C050	糙米	confirmed		
+C287	C050	干黄豆	confirmed		
+C288	C050	红豆	confirmed		
+C289	C050	绿豆	confirmed		
+C290	C050	鹰嘴豆	confirmed		
+C291	C050	扁豆	confirmed		
+C292	C051	核桃	confirmed		
+C293	C051	花生	confirmed		
+C294	C051	葵花籽	confirmed		
+C295	C051	南瓜籽	confirmed		
+C296	C051	腰果	confirmed		
+C297	C051	开心果	confirmed		
+C298	C051	巴旦木	confirmed	扁桃仁	
+C299	C051	板栗	confirmed	栗子	
+C300	C051	榛子	confirmed		
+C301	C052	面包	confirmed		
+C302	C052	蛋糕	confirmed		
+C303	C052	曲奇	confirmed		
+C304	C052	甜甜圈	confirmed		
+C305	C052	蛋挞	confirmed		
+C306	C052	甜派	confirmed		
+C307	C052	月饼	confirmed		
+C308	C052	华夫饼	confirmed		
+C309	C052	酥皮点心	confirmed		
+C310	C052	中式糕团	confirmed		
+C311	C053	米饭	confirmed		
+C312	C053	面条	confirmed		
+C313	C053	馒头	confirmed		
+C314	C053	包子	confirmed		
+C315	C053	饺子	confirmed		
+C316	C053	馄饨	confirmed		
+C317	C053	粽子	confirmed		
+C318	C053	饭团	confirmed		
+C319	C053	寿司	confirmed		
+C320	C053	披萨	confirmed		
+C321	C053	汉堡	confirmed		
+C322	C053	三明治	confirmed		
+C323	C053	热狗	confirmed		
+C324	C053	煎饼	confirmed		
+C325	C053	春卷	confirmed		
+C326	C053	油条	confirmed		
+C327	C053	汤圆	confirmed		
+C328	C053	卷饼	confirmed		
+C329	C054	香肠	confirmed		
+C330	C054	火腿	confirmed		
+C331	C054	培根	confirmed		
+C332	C054	肉丸	confirmed		
+C333	C054	肉饼	confirmed		
+C334	C054	鱼丸	confirmed		
+C335	C054	肉干	confirmed		
+C336	C055	薯片	confirmed		
+C337	C055	爆米花	confirmed		
+C338	C055	巧克力	confirmed		
+C339	C055	硬糖	confirmed		
+C340	C055	软糖	confirmed		
+C341	C055	口香糖	confirmed		
+C342	C055	威化饼	confirmed		
+C343	C055	米饼	confirmed		
+C344	C055	果冻	confirmed		
+C345	C055	冰淇淋	confirmed		
+C346	C055	冰棒	confirmed		
+C347	C055	果脯	confirmed		
+C348	C056	豆腐	confirmed		
+C349	C056	豆腐干	confirmed	豆干	
+C350	C056	腐竹	confirmed		
+C351	C056	豆皮	confirmed		
+C352	C057	食盐	confirmed		
+C353	C057	食糖	confirmed		
+C354	C057	酱油	confirmed		
+C355	C057	食醋	confirmed		
+C356	C057	食用油	confirmed		
+C357	C057	胡椒粉	confirmed		
+C358	C057	辣椒酱	confirmed		
+C359	C057	番茄酱	confirmed		
+C360	C057	芝麻酱	confirmed		
+C361	C057	蚝油	confirmed		
+C362	C057	咖喱块	confirmed		
+C363	C058	饮用水	confirmed		
+C364	C058	果汁	confirmed		
+C365	C058	蔬菜汁	confirmed		
+C366	C058	茶饮料	confirmed		
+C367	C058	咖啡饮品	confirmed		
+C368	C058	牛奶	confirmed		
+C369	C058	豆浆	confirmed		
+C370	C058	汽水	confirmed		
+C371	C058	啤酒	confirmed		
+C372	C058	葡萄酒	confirmed		
+C373	C058	白酒	confirmed		
+C374	C092	餐桌	confirmed		
+C375	C092	书桌	confirmed		
+C376	C092	办公桌	confirmed		
+C377	C092	茶几	confirmed		
+C378	C092	边桌	confirmed		
+C379	C092	梳妆台	confirmed		
+C380	C092	会议桌	confirmed		
+C381	C092	课桌	confirmed		
+C382	C092	玄关桌	confirmed		
+C383	C093	扶手椅	confirmed		
+C384	C093	餐椅	confirmed		
+C385	C093	办公椅	confirmed		
+C386	C093	吧台凳	confirmed		
+C387	C093	换鞋凳	confirmed		
+C388	C093	脚凳	confirmed		
+C389	C093	摇椅	confirmed		
+C390	C093	折叠椅	confirmed		
+C391	C093	课椅	confirmed		
+C392	C093	家用长凳	confirmed		
+C393	C094	固定式直排沙发	confirmed		
+C394	C094	固定式转角沙发	confirmed		
+C395	C094	沙发床	confirmed		
+C396	C095	平台床	confirmed		
+C397	C095	双层床	confirmed		
+C398	C095	单层高架床	confirmed		
+C399	C095	折叠床	confirmed		
+C400	C096	衣柜	confirmed		
+C401	C096	床头柜	confirmed		
+C402	C096	斗柜	confirmed	抽屉柜	
+C403	C096	书柜	confirmed		
+C404	C096	鞋柜	confirmed		
+C405	C096	电视柜	confirmed		
+C406	C096	餐边柜	confirmed		
+C407	C096	文件柜	confirmed		
+C408	C096	家用橱柜	confirmed		
+C409	C096	浴室柜	confirmed		
+C410	C097	书架	confirmed		
+C411	C097	通用置物架	confirmed		
+C412	C097	落地衣帽架	confirmed		
+C413	C097	壁挂层架	confirmed		
+C414	C099	菜刀	confirmed		
+C415	C099	削皮器	confirmed	刨皮刀	
+C416	C099	厨房剪刀	confirmed		
+C417	C099	擦丝器	confirmed		
+C418	C099	砧板	confirmed	菜板	
+C419	C099	压蒜器	confirmed		
+C420	C099	压泥器	confirmed		
+C421	C099	研钵	confirmed		
+C422	C099	滤水篮	confirmed		
+C423	C099	筛粉器	confirmed		
+C424	C099	去核器	confirmed		
+C425	C099	开罐器	confirmed		
+C426	C099	开瓶器	confirmed		
+C427	C099	厨房秤	confirmed		
+C428	C100	炒锅	confirmed		
+C429	C100	煎锅	confirmed		
+C430	C100	汤锅	confirmed		
+C431	C100	高压锅	confirmed	压力锅	
+C432	C100	蒸锅	confirmed		
+C433	C100	炉灶煎板	confirmed		
+C434	C101	烤盘	confirmed		
+C435	C101	蛋糕模具	confirmed		
+C436	C101	饼干切模	confirmed		
+C437	C101	面团擀杖	confirmed	擀面杖	
+C438	C101	量杯	confirmed		
+C439	C101	量勺	confirmed		
+C440	C101	手动打蛋器	confirmed		
+C441	C101	裱花筒	confirmed		
+C442	C102	锅铲	confirmed		
+C443	C102	汤勺	confirmed		
+C444	C102	漏勺	confirmed		
+C445	C102	食物夹	confirmed		
+C446	C102	食品温度计	confirmed		
+C447	C102	锅垫	confirmed		
+C448	C102	捞面勺	confirmed		
+C449	C103	餐盘	confirmed		
+C450	C103	饭碗	confirmed		
+C451	C103	汤碗	confirmed		
+C452	C103	盛菜盆	confirmed		
+C453	C103	沙拉碗	confirmed		
+C454	C103	上菜托盘	confirmed		
+C455	C103	酱料碟	confirmed		
+C456	C104	筷子	confirmed		
+C457	C104	餐叉	confirmed		
+C458	C104	餐刀	confirmed		
+C459	C104	餐匙	confirmed	饭勺	
+C460	C105	敞口饮水杯	confirmed		
+C461	C105	酒杯	confirmed		
+C462	C105	吸管杯	confirmed		通用饮用器具；以过渡学习饮水为明确用途的婴幼儿学饮杯归婴幼儿喂养。
+C463	C105	旅行水壶	confirmed		
+C464	C105	保温水瓶	confirmed		
+C465	C105	分酒器	confirmed		
+C466	C105	冷水壶	confirmed		
+C467	C106	茶壶	confirmed		
+C468	C106	茶滤	confirmed		
+C469	C106	法压壶	confirmed		
+C470	C106	摩卡壶	confirmed		
+C471	C106	手冲咖啡滤杯	confirmed		
+C472	C106	手摇咖啡研磨机	confirmed		
+C473	C106	手动榨汁器	confirmed		
+C474	C107	保鲜盒	confirmed	食品收纳盒	
+C475	C107	食品储存罐	confirmed		
+C476	C107	便当盒	confirmed	饭盒	
+C477	C107	鸡蛋收纳盒	confirmed		
+C478	C107	冰块模具	confirmed	冰格	
+C479	C108	家用微波炉	confirmed	微波炉	
+C480	C108	电烤箱	confirmed		
+C481	C108	电饭煲	confirmed	电饭锅	
+C482	C108	电压力锅	confirmed		
+C483	C108	空气炸锅	confirmed		
+C484	C108	电磁炉	confirmed		
+C485	C108	面包机	confirmed		
+C486	C108	烤面包机	confirmed	多士炉	
+C487	C108	电蒸锅	confirmed		
+C488	C108	电饼铛	confirmed		
+C489	C108	电炖锅	confirmed		
+C490	C108	电火锅	confirmed		
+C491	C108	电煎烤炉	confirmed		
+C492	C109	台式搅拌机	confirmed		
+C493	C109	手持搅拌机	confirmed		
+C494	C109	食物料理机	confirmed		
+C495	C109	电动打蛋器	confirmed		
+C496	C109	电动绞肉机	confirmed		
+C497	C109	电动榨汁机	confirmed		
+C498	C109	电热水壶	confirmed		
+C499	C109	电动咖啡机	confirmed		
+C500	C109	豆浆机	confirmed		
+C501	C109	制冰机	confirmed		
+C502	C110	家用冰箱	confirmed		
+C503	C110	家用冷柜	confirmed	冰柜	
+C504	C110	家用葡萄酒柜	confirmed		
+C505	C111	洗碗机	confirmed		
+C506	C111	吸油烟机	confirmed	抽油烟机	
+C507	C111	餐具消毒柜	confirmed		
+C508	C111	家用厨余粉碎机	confirmed		
+C509	C112	洗衣机	confirmed		
+C510	C112	干衣机	confirmed	烘衣机	
+C511	C112	洗烘一体机	confirmed		
+C512	C112	电熨斗	confirmed		
+C513	C112	蒸汽挂烫机	confirmed		
+C514	C112	衣物去毛球器	confirmed		
+C515	C113	吸尘器	confirmed		
+C516	C113	扫地机器人	confirmed		
+C517	C113	洗地机	confirmed		
+C518	C113	蒸汽拖把	confirmed		
+C519	C114	电风扇	confirmed		
+C520	C114	空调机	confirmed		
+C521	C114	空气净化器	confirmed		
+C522	C114	加湿器	confirmed		
+C523	C114	除湿机	confirmed		
+C524	C114	电暖器	confirmed		
+C525	C114	排气扇	confirmed		
+C526	C115	饮水机	confirmed		
+C527	C115	家用净水器	confirmed		
+C528	C115	家用热水器	confirmed		
+C529	C116	台式电脑	confirmed		
+C530	C116	笔记本电脑	confirmed	手提电脑	
+C531	C116	平板电脑	confirmed		
+C532	C116	电子书阅读器	confirmed		
+C533	C117	键盘	confirmed		
+C534	C117	鼠标	confirmed		
+C535	C117	显示器	confirmed		
+C536	C117	轨迹球	confirmed		
+C537	C117	手写板	confirmed		
+C538	C117	电脑摄像头	confirmed		
+C539	C117	打印机	confirmed		
+C540	C117	扫描仪	confirmed		
+C541	C117	扩展坞	confirmed		
+C542	C117	移动硬盘	confirmed		
+C543	C117	U盘	confirmed	闪存盘	
+C544	C117	读卡器	confirmed		
+C545	C118	电视机	confirmed		
+C546	C118	投影仪	confirmed	投影机	
+C547	C118	音箱	confirmed		
+C548	C118	耳机	confirmed		
+C549	C118	话筒	confirmed	麦克风	
+C550	C118	功放机	confirmed		
+C551	C118	收音机	confirmed		
+C552	C118	唱片机	confirmed	电唱机	
+C553	C118	光盘播放机	confirmed		
+C554	C118	数字录音笔	confirmed		
+C555	C119	手机	confirmed		
+C556	C119	固定电话机	confirmed	座机	
+C557	C119	对讲机	confirmed		
+C558	C119	网络路由器	confirmed		
+C559	C119	网络交换机	confirmed		
+C560	C119	调制解调器	confirmed		
+C561	C119	智能家居网关	confirmed		
+C562	C120	通用照相机	confirmed		
+C563	C120	手持摄像机	confirmed		
+C564	C120	运动相机	confirmed		
+C565	C120	航拍无人机	confirmed		
+C566	C120	摄影三脚架	confirmed		
+C567	C120	自拍杆	confirmed		
+C568	C120	手持相机稳定器	confirmed		
+C569	C120	家用监控摄像机	confirmed		
+C570	C121	电视游戏机	confirmed	家用游戏主机	
+C571	C121	掌上游戏机	confirmed	掌机	
+C572	C121	游戏手柄	confirmed		
+C573	C121	游戏方向盘	confirmed		
+C574	C121	虚拟现实头显	confirmed	VR头显	
+C575	C122	智能手表	confirmed		
+C576	C122	智能手环	confirmed		
+C577	C122	智能眼镜	confirmed		
+C578	C123	储物箱	confirmed	整理箱	
+C579	C123	储物篮	confirmed		
+C580	C123	储物托盘	confirmed		
+C581	C123	分格收纳盒	confirmed		
+C582	C123	防潮箱	confirmed		
+C583	C123	药品分装盒	confirmed		
+C584	C123	家用保险箱	confirmed		
+C585	C124	扫帚	confirmed	笤帚	
+C586	C124	簸箕	confirmed		
+C587	C124	拖把	confirmed		
+C588	C124	清洁刷	confirmed		
+C589	C124	马桶刷	confirmed		
+C590	C124	玻璃刮水器	confirmed		
+C591	C124	地面刮水器	confirmed		
+C592	C124	手持喷壶	confirmed		
+C593	C124	清洁水桶	confirmed		
+C594	C125	洗衣篮	confirmed	脏衣篮	
+C595	C125	搓衣板	confirmed		
+C596	C125	衣架	confirmed		
+C597	C125	晾衣架	confirmed		
+C598	C125	晾衣夹	confirmed	晒衣夹	
+C599	C125	熨衣板	confirmed		
+C600	C126	皂盒	confirmed		
+C601	C126	皂液分配器	confirmed		
+C602	C126	纸巾盒	confirmed		
+C603	C126	漱口杯	confirmed		
+C604	C126	家用脸盆	confirmed		
+C605	C126	家用厕纸架	confirmed		
+C606	C126	家用洗澡凳	confirmed		
+C607	C126	皮搋子	confirmed	马桶吸	
+C608	C127	家用垃圾桶	confirmed		
+C609	C127	家用回收桶	confirmed		
+C610	C127	家用厨余堆肥桶	confirmed		
+C611	C128	硬壳行李箱	confirmed		
+C612	C128	手推平板车	confirmed		
+C613	C128	手拉搬运车	confirmed		
+C614	C128	直立搬运手推车	confirmed		
+C615	C129	手动牙刷	confirmed		
+C616	C129	电动牙刷	confirmed		
+C617	C129	冲牙器	confirmed	水牙线	
+C618	C129	刮舌器	confirmed		
+C619	C130	梳子	confirmed		
+C620	C130	发刷	confirmed		
+C621	C130	吹风机	confirmed	电吹风	
+C622	C130	卷发棒	confirmed		
+C623	C130	直发夹板	confirmed		
+C624	C130	发夹	confirmed		
+C625	C131	手动剃须刀	confirmed		
+C626	C131	电动剃须刀	confirmed		
+C627	C131	理发推剪	confirmed		
+C628	C131	鼻毛修剪器	confirmed		
+C629	C131	指甲剪	confirmed	指甲刀	
+C630	C131	指甲锉	confirmed		
+C631	C132	化妆刷	confirmed		
+C632	C132	睫毛夹	confirmed		
+C633	C132	美容镊子	confirmed		
+C634	C132	粉盒	confirmed		
+C635	C132	手持化妆镜	confirmed		
+C636	C132	指甲抛光器	confirmed		
+C637	C132	美甲固化灯	confirmed		
+C638	C133	浴刷	confirmed		
+C639	C133	洁面仪	confirmed		
+C640	C133	磨脚器	confirmed		
+C641	C133	沐浴皂	confirmed		
+C642	C134	积木	confirmed		
+C643	C134	拼装模型	confirmed		
+C644	C134	磁力拼搭片	confirmed		
+C645	C135	玩具汽车	confirmed		
+C646	C135	玩具火车	confirmed		
+C647	C135	玩具船	confirmed		
+C648	C135	玩具飞机	confirmed		
+C649	C135	玩具工程车	confirmed		
+C650	C135	遥控玩具飞行器	confirmed		
+C651	C136	人物玩偶	confirmed		限形态稳定主体；材质为类内属性。
+C652	C136	动物模型	confirmed		
+C653	C136	玩具机器人	confirmed		
+C654	C137	棋盘游戏	confirmed		
+C655	C137	扑克牌	confirmed		
+C656	C137	骰子	confirmed		
+C657	C137	麻将牌	confirmed		
+C658	C137	多米诺骨牌	confirmed		
+C659	C138	拼图	confirmed		
+C660	C138	魔方	confirmed	扭计骰	
+C661	C138	陀螺	confirmed		
+C662	C138	套娃	confirmed		
+C663	C138	摇铃玩具	confirmed		
+C664	C138	形状配对盒	confirmed		
+C665	C139	泡泡机	confirmed		
+C666	C139	玩具水枪	confirmed		
+C667	C139	蹦床	confirmed		
+C668	C139	儿童滑梯	confirmed		家用、可独立搬放的儿童玩具；公共固定式滑梯归公共游乐设施。
+C669	C139	儿童秋千	confirmed		家用、可独立搬放的儿童玩具；公共固定式秋千归公共游乐设施。
+C670	C140	篮球	confirmed		
+C671	C140	足球	confirmed		
+C672	C140	排球	confirmed		
+C673	C140	网球	confirmed		
+C674	C140	乒乓球	confirmed		
+C675	C140	羽毛球	confirmed		
+C676	C140	棒球	confirmed		
+C677	C140	网球拍	confirmed		
+C678	C140	乒乓球拍	confirmed		
+C679	C140	羽毛球拍	confirmed		
+C680	C140	棒球棒	confirmed		
+C681	C140	篮球架	confirmed		
+C682	C140	足球球门	confirmed		
+C683	C140	乒乓球台	confirmed		
+C684	C141	哑铃	confirmed		
+C685	C141	壶铃	confirmed		
+C686	C141	杠铃	confirmed		
+C687	C141	跑步机	confirmed		
+C688	C141	固定式健身车	confirmed		
+C689	C141	椭圆机	confirmed		
+C690	C141	划船机	confirmed		
+C691	C141	握力器	confirmed		
+C692	C141	健腹轮	confirmed		
+C693	C141	踏步机	confirmed		
+C694	C141	训练踏板	confirmed		
+C695	C142	露营灯	confirmed		
+C696	C142	户外炉具	confirmed		
+C697	C142	露营保冷箱	confirmed		
+C698	C142	野餐篮	confirmed		
+C699	C142	防风点火器	confirmed		
+C700	C143	钓竿	confirmed	鱼竿	
+C701	C143	渔线轮	confirmed		
+C702	C143	钓鱼浮标	confirmed		
+C703	C143	钓鱼箱	confirmed		
+C704	C143	鱼护筒	confirmed		
+C705	C144	运动头盔	confirmed		
+C706	C144	硬壳运动护膝	confirmed		
+C707	C144	硬壳运动护肘	confirmed		
+C708	C144	护齿器	confirmed		
+C709	C145	轮滑鞋	confirmed	旱冰鞋	
+C710	C145	滑板	confirmed		
+C711	C145	冰刀鞋	confirmed		
+C712	C145	滑雪板	confirmed		
+C713	C145	滑雪杖	confirmed		
+C714	C146	泳镜	confirmed		
+C715	C146	浮板	confirmed		
+C716	C146	冲浪板	confirmed		
+C717	C146	桨板	confirmed		
+C718	C146	皮艇	confirmed		
+C719	C146	划艇	confirmed		
+C720	C146	划桨	confirmed		
+C721	C147	锤子	confirmed		
+C722	C147	螺丝刀	confirmed	起子	
+C723	C147	扳手	confirmed		
+C724	C147	钳子	confirmed		
+C725	C147	手锯	confirmed		
+C726	C147	美工刀	confirmed	壁纸刀	
+C727	C147	錾子	confirmed		
+C728	C147	木工刨	confirmed		
+C729	C147	手动打钉枪	confirmed		
+C730	C147	压胶枪	confirmed		
+C731	C147	手动铆钉枪	confirmed		
+C732	C147	钢丝刷	confirmed		
+C733	C147	锉刀	confirmed		
+C734	C148	家用电钻	confirmed		
+C735	C148	电动螺丝刀	confirmed		
+C736	C148	电动打磨机	confirmed		
+C737	C148	家用电锯	confirmed		
+C738	C148	电烙铁	confirmed		
+C739	C148	热风枪	confirmed		
+C740	C148	热熔胶枪	confirmed		
+C741	C149	卷尺	confirmed		
+C742	C149	水平尺	confirmed		
+C743	C149	游标卡尺	confirmed		
+C744	C149	万用表	confirmed		
+C745	C149	测电笔	confirmed		
+C746	C149	激光测距仪	confirmed		
+C747	C149	墙体探测仪	confirmed		
+C748	C150	台虎钳	confirmed		
+C749	C150	木工夹	confirmed		
+C750	C150	人字梯	confirmed		
+C751	C150	工作台	confirmed		
+C752	C151	挂锁	confirmed		
+C753	C151	自行车锁	confirmed		
+C754	C151	门锁	confirmed		
+C755	C151	密码钥匙盒	confirmed		
+C756	C152	插线板	confirmed	排插	
+C757	C152	插头转换器	confirmed		
+C758	C152	充电器	confirmed		
+C759	C152	干电池	confirmed		
+C760	C152	墙面开关	confirmed		
+C761	C152	墙面插座	confirmed		
+C762	C152	家用配电箱	confirmed		
+C763	C153	家用水龙头	confirmed		
+C764	C153	洗手盆	confirmed	盥洗盆	
+C765	C153	家用坐便器	confirmed	马桶	
+C766	C153	淋浴喷头	confirmed	花洒	
+C767	C153	门挡	confirmed	门楔	
+C768	C013	种植容器	confirmed		随容器使用的专用底托、嵌件和内盆并入整体。室内盆栽以植物和原盆作为对象。
+C769	C013	浇灌用具	confirmed		清洁用喷雾瓶从家居日用品归属，日常可便携的浇灌设备与建筑固定管线分开。
+C770	C013	园艺手工具	confirmed		归入为植物、栽培介质或庭院维护设计的工具。通用手工具归家用工具与五金。
+C771	C013	家用园艺机具	confirmed		限日常住宅使用的完整机具。
+C772	C013	室内盆栽	confirmed		仅纳入可独立摆放的室内盆栽。仿真植物按装饰品归属。
+C773	C014	婴幼儿喂养用具	confirmed		
+C774	C014	婴幼儿出行用具	confirmed		
+C775	C014	婴幼儿护理用具	confirmed		
+C776	C014	婴幼儿家具	confirmed		
+C777	C015	家居灯具	confirmed		
+C778	C015	计时摆设	confirmed		
+C779	C015	装饰摆件	confirmed		
+C780	C015	墙面装饰用品	confirmed		
+C781	C768	花盆	confirmed		
+C782	C768	育苗盘	confirmed		
+C783	C768	花槽	confirmed		
+C784	C769	浇花壶	confirmed	洒水壶	
+C785	C769	园艺喷灌器	confirmed		
+C786	C769	花园水管卷盘	confirmed		
+C787	C769	雨水收集桶	confirmed		
+C788	C770	园艺铲	confirmed		
+C789	C770	耙子	confirmed		
+C790	C770	锄头	confirmed		
+C791	C770	修枝剪	confirmed		
+C792	C770	园艺手推车	confirmed		
+C793	C770	移苗器	confirmed	移栽器	
+C794	C771	家用割草机	confirmed		
+C795	C771	绿篱机	confirmed	修篱机	
+C796	C771	吹叶机	confirmed		
+C797	C771	草坪修边机	confirmed		
+C798	C772	绿萝盆栽	confirmed		
+C799	C772	吊兰盆栽	confirmed		
+C800	C772	龟背竹盆栽	confirmed		
+C801	C772	虎尾兰盆栽	confirmed		
+C802	C772	芦荟盆栽	confirmed		
+C803	C772	仙人掌盆栽	confirmed		
+C804	C772	蝴蝶兰盆栽	confirmed		
+C805	C772	文竹盆栽	confirmed		
+C806	C772	橡皮树盆栽	confirmed		
+C807	C773	奶瓶	confirmed		
+C808	C773	奶瓶消毒器	confirmed		
+C809	C773	温奶器	confirmed		
+C810	C773	婴儿辅食研磨碗	confirmed		
+C811	C773	学饮杯	confirmed		
+C812	C773	吸奶器	confirmed		
+C813	C773	婴儿喂食勺	confirmed		
+C814	C774	婴儿推车	confirmed	婴儿车	
+C815	C774	儿童汽车安全座椅	confirmed		
+C816	C774	婴儿提篮	confirmed		
+C817	C775	婴儿浴盆	confirmed		
+C818	C775	手动吸鼻器	confirmed		
+C819	C775	婴儿护理秤	confirmed		
+C820	C775	婴儿监护器	confirmed		
+C821	C775	儿童便盆	confirmed		
+C822	C776	婴儿床	confirmed		
+C823	C776	婴儿高脚餐椅	confirmed		
+C824	C776	婴儿围栏	confirmed		
+C825	C776	婴儿摇篮	confirmed		
+C826	C776	婴儿换尿布台	confirmed		
+C827	C776	婴儿学步车	confirmed		
+C828	C777	台灯	confirmed		
+C829	C777	落地灯	confirmed		
+C830	C777	吊灯	confirmed		
+C831	C777	吸顶灯	confirmed		
+C832	C777	壁灯	confirmed		
+C833	C777	小夜灯	confirmed		
+C834	C777	家用射灯	confirmed		
+C835	C778	挂钟	confirmed	壁钟	
+C836	C778	闹钟	confirmed		
+C837	C778	座钟	confirmed		
+C838	C778	沙漏	confirmed		
+C839	C779	花瓶	confirmed		
+C840	C779	相框	confirmed		收录摆放与挂墙使用的相框。
+C841	C779	装饰雕塑	confirmed		
+C842	C779	仿真花束	confirmed		仅收独立站立或具有形态稳定主体的人工植物装饰。
+C843	C779	雪球摆件	confirmed	水晶球摆件	
+C844	C779	烛台	confirmed		
+C845	C779	香薰炉	confirmed		
+C846	C779	装饰地球仪	confirmed		
+C847	C780	装饰画	confirmed		
+C848	C780	装饰镜	confirmed		
+C849	C780	装饰挂盘	confirmed		
+C850	C780	墙面饰牌	confirmed		
+C851	C016	人力代步工具	confirmed		玩具载具、固定式健身车以及主要用于康复或帮助行动的器具各随其主要用途归属。自行车按独立对象纳入，车架风格、轮径和骑行场地留待款式。
+C852	C016	轻型电动交通工具	confirmed		此分类按车辆主体及出行功能区分。电动摩托车归机动车辆，电动轮椅归医疗与助行用品。
+C853	C016	机动车辆	confirmed		小型轻型电动代步类有单独主归属。动力形式、车身造型按子类粒度核对；行业大型专用设备排除。
+C854	C017	商品陈列设备	confirmed		
+C855	C017	结算设备	confirmed		
+C856	C017	顾客取货搬运用具	confirmed		
+C857	C017	商用标价标识设备	confirmed		
+C858	C017	办公会议设备	confirmed		
+C859	C018	交通设施	confirmed		
+C860	C018	公共场地家具	confirmed		
+C861	C018	公共照明设施	confirmed		
+C862	C018	公共服务终端	confirmed		
+C863	C018	公共安全设施	confirmed		
+C864	C018	公共卫生设施	confirmed		
+C865		出版物与实体媒介	confirmed		按可独立持用的实体媒介形态归类。
+C866	C851	自行车	confirmed	单车	
+C867	C851	脚踏三轮车	confirmed		
+C868	C851	脚踏滑板车	confirmed		
+C869	C852	电动自行车	confirmed		
+C870	C852	电动滑板车	confirmed		
+C871	C852	电动平衡车	confirmed		
+C872	C853	乘用汽车	confirmed		
+C873	C853	摩托车	confirmed		
+C874	C854	零售货架	confirmed		
+C875	C854	商品展示柜	confirmed		
+C876	C854	旋转商品展示架	confirmed		
+C877	C854	人体陈列模特	confirmed		
+C878	C854	商品促销堆头台	confirmed		
+C879	C854	服装展示架	confirmed		
+C880	C855	收银机	confirmed		
+C881	C855	自助结账机	confirmed	自助收银机	
+C882	C855	条码扫描器	confirmed	扫码枪	
+C883	C855	支付终端	confirmed	POS机	
+C884	C855	验钞机	confirmed		
+C885	C855	商用电子计价秤	confirmed		
+C886	C856	购物篮	confirmed		
+C887	C856	购物车	confirmed		
+C888	C857	价签打印机	confirmed		
+C889	C857	手动标价机	confirmed		
+C890	C857	电子价签	confirmed		
+C891	C857	商店营业指示灯箱	confirmed		
+C892	C857	店门迎宾铃	confirmed		
+C893	C858	会议电话机	confirmed		
+C894	C858	视频会议一体终端	confirmed		
+C895	C858	演示翻页器	confirmed		
+C896	C858	会议发言单元	confirmed		
+C897	C859	交通信号灯	confirmed	红绿灯	本节点指机动车交通信号灯；行人信号灯单列。
+C898	C859	行人信号灯	confirmed		
+C899	C859	交通标志牌	confirmed		
+C900	C859	交通锥	confirmed	路锥	
+C901	C859	道路护栏	confirmed		
+C902	C859	阻车柱	confirmed	防撞柱	
+C903	C859	停车挡轮器	confirmed	车轮定位器	
+C904	C859	减速带	confirmed		
+C905	C859	道闸	confirmed	栏杆机	
+C906	C859	道路广角镜	confirmed		
+C907	C860	公共长椅	confirmed		
+C908	C860	公共自行车停放架	confirmed		
+C909	C860	公交候车亭	confirmed		
+C910	C860	公共场地花箱	confirmed		
+C911	C860	公共野餐桌	confirmed		
+C912	C861	道路照明灯	confirmed	路灯	
+C913	C861	公共步道地灯	confirmed		
+C914	C861	公共场地投光灯	confirmed		
+C915	C862	自动售货机	confirmed		
+C916	C862	自动柜员机	confirmed	ATM机	
+C917	C862	自助售票机	confirmed		
+C918	C862	自助取票机	confirmed		
+C919	C862	车站检票闸机	confirmed		
+C920	C862	公共自助查询机	confirmed		
+C921	C862	临时寄存柜	confirmed		
+C922	C862	快递柜	confirmed		
+C923	C862	公共充电桩	confirmed		
+C924	C863	灭火器	confirmed		
+C925	C863	消火栓	confirmed	消防栓	
+C926	C863	疏散指示灯	confirmed		
+C927	C863	公共防护栏	confirmed		
+C928	C863	可伸缩排队隔离柱	confirmed		
+C929	C863	消防警报器	confirmed		
+C930	C863	安全警示牌	confirmed		
+C931	C863	应急呼叫柱	confirmed		
+C932	C863	公共急救柜	confirmed		
+C933	C864	公共垃圾桶	confirmed		
+C934	C864	公共分类回收桶	confirmed		
+C935	C864	干手机	confirmed	烘手机	
+C936	C864	公共卫生纸分配器	confirmed		
+C937	C864	公共皂液分配器	confirmed		
+C938	C864	公共直饮水台	confirmed		
+C939	C864	公共洗手台	confirmed		
+C940	C019	家用健康测量设备	confirmed		婴儿护理秤已有独立归属，健康测量分支采用家庭通用物件。
+C941	C019	助行用具	confirmed		限帮助行动的完整器具。运动登山杖、普通电动代步工具按主要功能归属。
+C942	C019	家庭护理设备	confirmed		限可在家庭独立使用或摆放的整件，不纳入大型专业设备或护理装置的专用耗材及部件。
+C943	C019	视听辅助用具	confirmed		智能眼镜与普通耳机归消费电子。可单独使用的完整辅助物件纳入。
+C944	C020	弦乐器	confirmed		
+C945	C020	管乐器	confirmed		
+C946	C020	键盘乐器	confirmed		
+C947	C020	打击乐器	confirmed		
+C948	C865	实体印刷读物	confirmed		
+C949	C865	实体音像媒介	confirmed		
+C950	C940	体温计	confirmed		
+C951	C940	家用血压计	confirmed		
+C952	C940	血糖仪	confirmed		
+C953	C940	指夹式脉搏血氧仪	confirmed		
+C954	C940	体重秤	confirmed		
+C955	C941	助行手杖	confirmed	手杖	
+C956	C941	腋拐	confirmed		
+C957	C941	助行架	confirmed		
+C958	C941	带轮助行器	confirmed		
+C959	C941	轮椅	confirmed		
+C960	C942	急救箱	confirmed		
+C961	C942	家用雾化器	confirmed		
+C962	C942	热敷理疗灯	confirmed		
+C963	C942	药片切割器	confirmed		
+C964	C943	矫正眼镜	confirmed		
+C965	C943	助听器	confirmed		
+C966	C944	吉他	confirmed		
+C967	C944	贝斯	confirmed		
+C968	C944	尤克里里	confirmed		
+C969	C944	小提琴	confirmed		
+C970	C944	大提琴	confirmed		
+C971	C944	二胡	confirmed		
+C972	C944	古筝	confirmed		
+C973	C944	琵琶	confirmed		
+C974	C945	长笛	confirmed		
+C975	C945	单簧管	confirmed		
+C976	C945	萨克斯管	confirmed	萨克斯	
+C977	C945	小号	confirmed		
+C978	C945	长号	confirmed		
+C979	C945	口琴	confirmed		
+C980	C945	竖笛	confirmed		
+C981	C945	竹笛	confirmed		
+C982	C945	陶笛	confirmed		
+C983	C946	钢琴	confirmed		
+C984	C946	电子键盘	confirmed	电子琴	
+C985	C946	手风琴	confirmed		
+C986	C947	小军鼓	confirmed		
+C987	C947	管弦乐大鼓	confirmed		
+C988	C947	架子鼓	confirmed	爵士鼓	
+C989	C947	铃鼓	confirmed		
+C990	C947	木琴	confirmed		
+C991	C947	三角铁	confirmed		
+C992	C947	沙锤	confirmed		
+C993	C948	纸质书	confirmed		
+C994	C948	杂志	confirmed		
+C995	C948	报纸	confirmed		
+C996	C949	黑胶唱片	confirmed		
+C997	C949	光盘	confirmed		
+C998	C949	盒式磁带	confirmed	卡带	
+C999	C001	计算器	confirmed		限独立使用的整机。
+C1000	C001	美术绘画用具	confirmed		以美术绘画中的承托、调色或施画用具为主。水彩笔、蜡笔和彩色铅笔随笔类。
+C1001	C853	城市公交车	confirmed	公交车	
+C1002	C018	公共游乐设施	confirmed		
+C1003	C1000	画架	confirmed		
+C1004	C1000	调色盘	confirmed		
+C1005	C1000	绘画笔刷	confirmed		适用于颜料绘画的蘸色笔刷。书写毛笔及自带墨水的水彩笔随笔类归属。
+C1006	C1000	调色刀	confirmed		
+C1007	C1000	笔洗	confirmed		
+C1008	C1000	油画布板	confirmed		表面用于直接受色。承托另外纸张的绘图板随绘图用品。
+C1009	C024	书挡	confirmed	书立	
+C1010	C1002	公共滑梯	confirmed		
+C1011	C1002	公共秋千	confirmed		
+C1012	C1002	公共跷跷板	confirmed		
+C1013	C1002	公共攀爬架	confirmed		
+C1014	C1002	公共游乐转盘	confirmed		
+C1015	C1002	公共组合游乐架	confirmed		
+C1016	C008	穿衣镜	confirmed		
+C1017	C008	雨伞架	confirmed		
+C1018	C008	鞋拔	confirmed	鞋拔子	
+C1019	C008	家庭防虫用具	confirmed		
+C1020	C123	钥匙托盘	confirmed		
+C1021	C123	首饰盒	confirmed		
+C1022	C102	厨房计时器	confirmed		
+C1023	C102	洗米器	confirmed		
+C1024	C102	隔热夹	confirmed		
+C1025	C006	家用缝纫机	confirmed		
+C1026	C152	家用门铃	confirmed		
+C1027	C152	家用烟雾报警器	confirmed		
+C1028	C152	家用一氧化碳报警器	confirmed		
+C1029	C153	浴缸	confirmed		
+C1030	C153	家用淋浴房	confirmed		
+C1031	C153	家用燃气灶	confirmed		
+C1032	C025	胶棒	confirmed		
+C1033	C025	胶水瓶	confirmed		
+C1034	C026	绘图板	confirmed		
+C1035	C026	制图丁字尺	confirmed		
+C1036	C023	写字板夹	confirmed		
+C1037	C858	投影幕装置	confirmed		
+C1038	C858	演讲台	confirmed		
+C1039	C117	网络存储设备	confirmed	NAS设备	
+C1040	C117	不间断电源	confirmed	UPS电源	
+C1041	C855	点钞机	confirmed	纸币清点机	
+C1042	C855	硬币清分机	confirmed		
+C1043	C854	展示柜台	confirmed		
+C1044	C857	立式店铺招牌	confirmed		
+C1045	C860	公共遮阳亭	confirmed		
+C1046	C863	自动体外除颤器	confirmed	AED	
+C1047	C864	公共小便器	confirmed		
+C1048	C859	步行导向牌	confirmed		
+C1049	C1019	捕蝇器	confirmed		
+C1050	C1019	捕虫灯	confirmed		
+C1051	C1019	电蚊拍	confirmed		

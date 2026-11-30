@@ -1,9 +1,9 @@
 import {existsSync, readFileSync} from 'node:fs';
 import {dirname, extname, relative, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {loadPolicyManifest} from '../tools/shared/audit-contract.mjs';
+import {loadPolicyManifest} from '../shared/audit-contract.mjs';
 
-const root = fileURLToPath(new URL('../', import.meta.url));
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const active = [
   'AGENTS.md', 'README.md', 'docs/INDEX.md', 'docs/STATUS.md', 'docs/policies/knowledge-governance.md',
   'docs/requirements/business-requirements.md', 'tools/README.md',

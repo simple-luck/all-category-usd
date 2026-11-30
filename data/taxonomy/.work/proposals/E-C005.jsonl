@@ -1,0 +1,10 @@
+{"action":"add","parent_id":"C005","name":"食材处理用具","aliases":[],"expand":true,"reason":"按食材切分、清洗、过滤、搅拌、定量和整形等备料操作展开，例如菜刀、砧板、刨丝器、滤篮、量勺。"}
+{"action":"add","parent_id":"C005","name":"炉灶烹饪容器","aliases":[],"expand":true,"reason":"按炉灶加热的烹饪方式展开，例如炒锅、煎锅、汤锅、蒸锅、炉灶压力锅。"}
+{"action":"add","parent_id":"C005","name":"烘焙盛装与成型用具","aliases":[],"expand":true,"reason":"按烤箱内承托和成型功能展开，例如烤盘、蛋糕模、面包模；烘焙前使用的擀面杖、打蛋器归食材处理用具。"}
+{"action":"add","parent_id":"C005","name":"烹饪操作用具","aliases":[],"expand":true,"reason":"按翻动、舀取或夹取等烹饪动作展开，例如锅铲、汤勺、漏勺和烹饪夹。"}
+{"action":"add","parent_id":"C005","name":"盛餐与上菜器皿","aliases":[],"expand":true,"reason":"按盛装、分餐和递送菜品的功能展开，例如饭碗、餐盘、餐用托盘和蛋糕展示架。"}
+{"action":"add","parent_id":"C005","name":"取食餐具","aliases":[],"expand":true,"reason":"按直接取食的动作展开，例如餐叉、餐刀、筷子和餐勺。"}
+{"action":"add","parent_id":"C005","name":"饮用与盛饮器具","aliases":[],"expand":true,"reason":"按饮用、斟倒和随身携饮等功能展开，例如饮水杯、酒杯、饮料壶和水壶。"}
+{"action":"add","parent_id":"C005","name":"手动饮品制备用具","aliases":[],"expand":true,"reason":"按煮水、浸泡或冲滤饮品的操作展开，例如炉灶烧水壶、茶壶、法压壶、咖啡滤杯。"}
+{"action":"add","parent_id":"C005","name":"食品储存容器","aliases":[],"expand":true,"reason":"按储存方式展开，例如保鲜盒、食品储存罐、面包箱和便当盒；通用收纳箱归家居日用品。"}
+{"action":"done","parent_id":"C005","remaining":[]}

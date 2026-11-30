@@ -1,0 +1,7 @@
+{"line":1,"name":"公共滑梯","id":"C1010","decision":"新增","reason":"面向公共游乐场地固定安装、可独立使用的滑行装置。","node":{"id":"C1010","parent_id":"C1002","name":"公共滑梯","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"公共秋千","id":"C1011","decision":"新增","reason":"面向公共游乐场地固定安装的悬挂摆动装置，座椅与吊件随整套装置。","node":{"id":"C1011","parent_id":"C1002","name":"公共秋千","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"公共跷跷板","id":"C1012","decision":"新增","reason":"面向公共游乐场地固定安装、通过支点交替上下的游乐装置。","node":{"id":"C1012","parent_id":"C1002","name":"公共跷跷板","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"公共攀爬架","id":"C1013","decision":"新增","reason":"面向公共游乐场地固定安装、以攀爬为主要活动方式的独立游乐架。","node":{"id":"C1013","parent_id":"C1002","name":"公共攀爬架","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"公共游乐转盘","id":"C1014","decision":"新增","reason":"面向公共游乐场地固定安装、以绕竖轴旋转为主要活动方式的独立游乐装置。","node":{"id":"C1014","parent_id":"C1002","name":"公共游乐转盘","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"公共组合游乐架","id":"C1015","decision":"新增","reason":"公园和学校常见的整体游乐构筑物，整合攀爬、滑行等多个固定使用区；组合内部的滑道和踏板随整架。","node":{"id":"C1015","parent_id":"C1002","name":"公共组合游乐架","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

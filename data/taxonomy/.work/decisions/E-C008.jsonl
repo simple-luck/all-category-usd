@@ -1,0 +1,7 @@
+{"line":1,"name":"通用收纳用品","id":"C123","decision":"新增","reason":"按收纳方式细分为收纳箱、收纳篮、抽屉整理盒等。家具级的储物柜、餐厨专用食品储存容器与文具专用收纳用品各归对应大类。","node":{"id":"C123","parent_id":"C008","name":"通用收纳用品","status":"pending","aliases":"","note":""}}
+{"line":2,"name":"清扫用具","id":"C124","decision":"新增","reason":"按扫拢、擦洗、收拢或刮洗等手动保洁方式展开，例如扫帚、拖把、簸箕、玻璃刮；电动清洁设备归家用电器。","node":{"id":"C124","parent_id":"C008","name":"清扫用具","status":"pending","aliases":"","note":""}}
+{"line":3,"name":"洗晾用具","id":"C125","decision":"新增","reason":"按衣物收集、手洗、晾晒和熨烫支撑等环节展开，例如脏衣篮、搓衣板、晾衣架和熨衣板。","node":{"id":"C125","parent_id":"C008","name":"洗晾用具","status":"pending","aliases":"","note":""}}
+{"line":4,"name":"卫生间用具","id":"C126","decision":"新增","reason":"按如厕、浴室洗漱与沐浴配套用途展开，例如坐便器、肥皂盒、厕纸架。个人护理工具和公共场所专用设施各归对应大类。","node":{"id":"C126","parent_id":"C008","name":"卫生间用具","status":"pending","aliases":"","note":""}}
+{"line":5,"name":"废弃物收集用品","id":"C127","decision":"新增","reason":"按直接接收、暂存与分类废弃物的方式展开，例如家用垃圾桶和家用厨余堆肥桶；公共空间专用设施归公共设施。","node":{"id":"C127","parent_id":"C008","name":"废弃物收集用品","status":"pending","aliases":"","note":""}}
+{"line":6,"name":"通用搬运与行李用品","id":"C128","decision":"新增","reason":"按日用物品携行与短距离搬移的方式展开，例如硬壳旅行箱、通用搬运手推车。商店专用购物车与工业搬运设备依用途另行归属。","node":{"id":"C128","parent_id":"C008","name":"通用搬运与行李用品","status":"pending","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

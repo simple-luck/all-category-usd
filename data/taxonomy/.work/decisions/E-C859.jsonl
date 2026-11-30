@@ -1,0 +1,11 @@
+{"line":1,"name":"交通信号灯","id":"C897","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C897","parent_id":"C859","name":"交通信号灯","status":"confirmed","aliases":"红绿灯","note":""}}
+{"line":2,"name":"行人信号灯","id":"C898","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C898","parent_id":"C859","name":"行人信号灯","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"交通标志牌","id":"C899","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C899","parent_id":"C859","name":"交通标志牌","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"交通锥","id":"C900","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C900","parent_id":"C859","name":"交通锥","status":"confirmed","aliases":"路锥","note":""}}
+{"line":5,"name":"道路护栏","id":"C901","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C901","parent_id":"C859","name":"道路护栏","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"阻车柱","id":"C902","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C902","parent_id":"C859","name":"阻车柱","status":"confirmed","aliases":"防撞柱","note":""}}
+{"line":7,"name":"停车挡轮器","id":"C903","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C903","parent_id":"C859","name":"停车挡轮器","status":"confirmed","aliases":"车轮定位器","note":""}}
+{"line":8,"name":"减速带","id":"C904","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C904","parent_id":"C859","name":"减速带","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"道闸","id":"C905","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C905","parent_id":"C859","name":"道闸","status":"confirmed","aliases":"栏杆机","note":""}}
+{"line":10,"name":"道路广角镜","id":"C906","decision":"新增","reason":"按主要用途或独立对象类型细分；同类常见属性保留在同一节点。","node":{"id":"C906","parent_id":"C859","name":"道路广角镜","status":"confirmed","aliases":"","note":""}}
+{"line":11,"decision":"完成","remaining":[],"review":""}

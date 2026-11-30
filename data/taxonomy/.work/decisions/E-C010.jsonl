@@ -1,0 +1,8 @@
+{"line":1,"name":"拼搭玩具","id":"C134","decision":"新增","reason":"以自由拼接构造为主要玩法，可拆积木、磁力片、机械拼装玩具等。","node":{"id":"C134","parent_id":"C010","name":"拼搭玩具","status":"pending","aliases":"","note":"以按给定图案或顺序解题的益智物件归操作益智玩具。"}}
+{"line":2,"name":"玩具载具","id":"C135","decision":"新增","reason":"以模拟交通载具或操控其运动为主要玩法，可拆玩具汽车、玩具火车、玩具船和玩具飞机。","node":{"id":"C135","parent_id":"C010","name":"玩具载具","status":"pending","aliases":"","note":"玩家本人骑乘或以滑行锻炼为主要用途的用品另按实际功能归类。"}}
+{"line":3,"name":"角色模型玩具","id":"C136","decision":"新增","reason":"将娃娃、动物玩具模型、关节人偶等可独立把玩的玩具归为一类。","node":{"id":"C136","parent_id":"C010","name":"角色模型玩具","status":"pending","aliases":"","note":"限形态稳定的玩具。以静态陈列为主要用途的装饰摆件随家居装饰。"}}
+{"line":4,"name":"桌面游戏用品","id":"C137","decision":"新增","reason":"依棋盘、牌组或桌上匹配规则进行游戏，可拆棋盘游戏、扑克牌、麻将等。","node":{"id":"C137","parent_id":"C010","name":"桌面游戏用品","status":"pending","aliases":"","note":"以完整可玩的用具归类，附属筹码或规则纸张随游戏归属。"}}
+{"line":5,"name":"操作益智玩具","id":"C138","decision":"新增","reason":"将以转动、调序、解锁等操作达成预设目标的益智用品归入，可拆拼图、魔方、九连环等。","node":{"id":"C138","parent_id":"C010","name":"操作益智玩具","status":"pending","aliases":"","note":"以开放式组装构造为主要玩法的玩具归拼搭玩具。"}}
+{"line":6,"name":"户外活动玩具","id":"C139","decision":"新增","reason":"面向一般家庭户外娱乐活动，可拆风筝、泡泡机、沙滩玩具等。","node":{"id":"C139","parent_id":"C010","name":"户外活动玩具","status":"pending","aliases":"","note":"运动规则或锻炼为产品主用途的归运动与户外用品，公共游乐装置归公共设施。"}}
+{"line":7,"name":"构造与益智玩具","decision":"已覆盖","reason":"协调为操作益智玩具，与开放拼搭分开。"}
+{"line":8,"decision":"完成","remaining":[],"review":""}

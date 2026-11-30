@@ -1,0 +1,11 @@
+{"line":1,"name":"衣柜","id":"C400","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C400","parent_id":"C096","name":"衣柜","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"床头柜","id":"C401","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C401","parent_id":"C096","name":"床头柜","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"斗柜","id":"C402","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C402","parent_id":"C096","name":"斗柜","status":"confirmed","aliases":"抽屉柜","note":""}}
+{"line":4,"name":"书柜","id":"C403","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C403","parent_id":"C096","name":"书柜","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"鞋柜","id":"C404","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C404","parent_id":"C096","name":"鞋柜","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"电视柜","id":"C405","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C405","parent_id":"C096","name":"电视柜","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"餐边柜","id":"C406","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C406","parent_id":"C096","name":"餐边柜","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"文件柜","id":"C407","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C407","parent_id":"C096","name":"文件柜","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"家用橱柜","id":"C408","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C408","parent_id":"C096","name":"家用橱柜","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"浴室柜","id":"C409","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C409","parent_id":"C096","name":"浴室柜","status":"confirmed","aliases":"","note":""}}
+{"line":11,"decision":"完成","remaining":[],"review":""}

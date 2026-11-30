@@ -1,0 +1,9 @@
+{"line":1,"name":"皂盒","id":"C600","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C600","parent_id":"C126","name":"皂盒","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"皂液分配器","id":"C601","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C601","parent_id":"C126","name":"皂液分配器","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"纸巾盒","id":"C602","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C602","parent_id":"C126","name":"纸巾盒","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"漱口杯","id":"C603","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C603","parent_id":"C126","name":"漱口杯","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"家用脸盆","id":"C604","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C604","parent_id":"C126","name":"家用脸盆","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"家用厕纸架","id":"C605","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C605","parent_id":"C126","name":"家用厕纸架","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"家用洗澡凳","id":"C606","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C606","parent_id":"C126","name":"家用洗澡凳","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"皮搋子","id":"C607","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C607","parent_id":"C126","name":"皮搋子","status":"confirmed","aliases":"马桶吸","note":""}}
+{"line":9,"decision":"完成","remaining":[],"review":""}

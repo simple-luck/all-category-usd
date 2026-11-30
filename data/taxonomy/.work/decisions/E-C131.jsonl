@@ -1,0 +1,7 @@
+{"line":1,"name":"手动剃须刀","id":"C625","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C625","parent_id":"C131","name":"手动剃须刀","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"电动剃须刀","id":"C626","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C626","parent_id":"C131","name":"电动剃须刀","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"理发推剪","id":"C627","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C627","parent_id":"C131","name":"理发推剪","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"鼻毛修剪器","id":"C628","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C628","parent_id":"C131","name":"鼻毛修剪器","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"指甲剪","id":"C629","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C629","parent_id":"C131","name":"指甲剪","status":"confirmed","aliases":"指甲刀","note":""}}
+{"line":6,"name":"指甲锉","id":"C630","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C630","parent_id":"C131","name":"指甲锉","status":"confirmed","aliases":"","note":""}}
+{"line":7,"decision":"完成","remaining":[],"review":""}

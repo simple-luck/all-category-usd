@@ -1,0 +1,12 @@
+{"line":1,"name":"哑铃","id":"C684","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C684","parent_id":"C141","name":"哑铃","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"壶铃","id":"C685","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C685","parent_id":"C141","name":"壶铃","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"杠铃","id":"C686","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C686","parent_id":"C141","name":"杠铃","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"跑步机","id":"C687","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C687","parent_id":"C141","name":"跑步机","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"固定式健身车","id":"C688","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C688","parent_id":"C141","name":"固定式健身车","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"椭圆机","id":"C689","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C689","parent_id":"C141","name":"椭圆机","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"划船机","id":"C690","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C690","parent_id":"C141","name":"划船机","status":"confirmed","aliases":"","note":""}}
+{"line":8,"name":"握力器","id":"C691","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C691","parent_id":"C141","name":"握力器","status":"confirmed","aliases":"","note":""}}
+{"line":9,"name":"健腹轮","id":"C692","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C692","parent_id":"C141","name":"健腹轮","status":"confirmed","aliases":"","note":""}}
+{"line":10,"name":"踏步机","id":"C693","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C693","parent_id":"C141","name":"踏步机","status":"confirmed","aliases":"","note":""}}
+{"line":11,"name":"训练踏板","id":"C694","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C694","parent_id":"C141","name":"训练踏板","status":"confirmed","aliases":"","note":""}}
+{"line":12,"decision":"完成","remaining":[],"review":""}

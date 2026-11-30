@@ -1,0 +1,6 @@
+{"action":"add","parent_id":"C013","name":"种植容器","aliases":[],"expand":true,"reason":"以容纳基质、根系及幼苗为主，可拆花盆、育苗盘、种植箱等。","note":"随容器使用的专用底托、嵌件和内盆并入整体。室内盆栽以植物和原盆作为对象。"}
+{"action":"add","parent_id":"C013","name":"浇灌用具","aliases":[],"expand":true,"reason":"按送水、蓄水、喷淋方式可拆洒水壶、园艺喷壶、庭院洒水器、成套滴灌装置。","note":"清洁用喷雾瓶从家居日用品归属，日常可便携的浇灌设备与建筑固定管线分开。"}
+{"action":"add","parent_id":"C013","name":"园艺手工具","aliases":[],"expand":true,"reason":"以手力修剪、松土、移栽或整理庭院，可拆修枝剪、园艺手铲、移栽器、园艺耙。","note":"归入为植物、栽培介质或庭院维护设计的工具。通用手工具归家用工具与五金。"}
+{"action":"add","parent_id":"C013","name":"家用园艺机具","aliases":[],"expand":true,"reason":"以有动力的家用庭院维护器具为边界，可拆割草机、绿篱机、吹叶机等。","note":"限日常住宅使用的完整机具。"}
+{"action":"add","parent_id":"C013","name":"室内盆栽","aliases":[],"expand":true,"reason":"按实际室内栽培植株的通用对象类型可展开绿萝盆栽、虎尾兰盆栽、多肉盆栽等。","note":"仅纳入可独立摆放的室内盆栽。仿真植物按装饰品归属。"}
+{"action":"done","parent_id":"C013","remaining":[]}

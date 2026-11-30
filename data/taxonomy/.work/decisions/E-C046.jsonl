@@ -1,0 +1,8 @@
+{"line":1,"name":"香菇","id":"C266","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C266","parent_id":"C046","name":"香菇","status":"confirmed","aliases":"","note":""}}
+{"line":2,"name":"平菇","id":"C267","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C267","parent_id":"C046","name":"平菇","status":"confirmed","aliases":"","note":""}}
+{"line":3,"name":"金针菇","id":"C268","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C268","parent_id":"C046","name":"金针菇","status":"confirmed","aliases":"","note":""}}
+{"line":4,"name":"杏鲍菇","id":"C269","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C269","parent_id":"C046","name":"杏鲍菇","status":"confirmed","aliases":"","note":""}}
+{"line":5,"name":"双孢蘑菇","id":"C270","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C270","parent_id":"C046","name":"双孢蘑菇","status":"confirmed","aliases":"","note":""}}
+{"line":6,"name":"木耳","id":"C271","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C271","parent_id":"C046","name":"木耳","status":"confirmed","aliases":"","note":""}}
+{"line":7,"name":"银耳","id":"C272","decision":"新增","reason":"按父类内可辨识的日常用途、功能或食材来源区分，至可独立识别的实物类。","node":{"id":"C272","parent_id":"C046","name":"银耳","status":"confirmed","aliases":"","note":""}}
+{"line":8,"decision":"完成","remaining":[],"review":""}
