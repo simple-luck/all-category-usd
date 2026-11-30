@@ -9,6 +9,7 @@ import {lookup} from './src/wikidata.mjs';
 import {auditQ} from './src/q-audit.mjs';
 import {auditTree} from './src/tree-audit.mjs';
 import {migrateTreeReview} from './src/tree-migration.mjs';
+import {quota} from './src/production-quota.mjs';
 
 const root=dirname(fileURLToPath(import.meta.url));
 const defaults={db:join(root,'data','catalog.sqlite'),raw:join(root,'data','raw'),reports:join(root,'reports'),
@@ -16,7 +17,7 @@ const defaults={db:join(root,'data','catalog.sqlite'),raw:join(root,'data','raw'
 const specs={
   'extract':['input','out'], 'init-db':['db'], 'import-legacy':['input','db','out'],
   audit:['db','out'], 'export-legacy':['db','out'], 'propose-migration':['db','out','reports'],
-  validate:['db','out','reviews','strict'], 'render-site':['db','out'], 'pilot-sample':['db','out','seed','input'],
+  validate:['db','out','reviews','strict','quota'], 'render-site':['db','out'], 'pilot-sample':['db','out','seed','input'],
   'stage-candidates':['db','input','batch'], 'add-spec':['db','input','id'],
   'review-import':['db','input','reviewer'], publish:['db','out','dry-run','report'],
   'q-lookup':['qcodes','cache','online'], 'audit-q':['db','out'], 'audit-tree':['db','out'],
@@ -50,6 +51,8 @@ try {
     return content;
   };
   const inputJSON=()=>JSON.parse(input().toString('utf8').replace(/^\uFEFF/,''));
+  if (options.quota) check(options.db && options.out && options.reviews,
+    '配额预演须显式指定 --db --out --reviews');
   let result;
   if (command==='extract') {
     const html=input(), payload=extract(html);
@@ -100,6 +103,11 @@ try {
         const invalid=f.evaluated.filter(r => r.asset.status==='candidate_approved' && r.preReviewBlockers.length);
         check(!f.critical.length && (!options.strict || !invalid.length),
           [...f.critical,...invalid.map(r => r.asset.id+' '+r.preReviewBlockers.join('；'))].join('\n'));
+        if (options.quota) {
+          const quotaInput=readFileSync(options.quota);
+          inputHash=hash(quotaInput);
+          quota(db,f,JSON.parse(quotaInput.toString('utf8')),options.out ?? defaults.reports);
+        }
         result=f.counts;
         break;
       }

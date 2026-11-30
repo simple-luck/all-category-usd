@@ -1,0 +1,39 @@
+{
+  "origin": "synthetic",
+  "categories": [
+    {
+      "category_id": "C492",
+      "floor": 2,
+      "target": 4,
+      "sources": [
+        {
+          "design": "immersion_removable_arm",
+          "url": "https://www.kitchenaid.com/content/dam/global/documents/202001/owners-manual-w11376223-reva.pdf",
+          "locator": "KHBV53，Parts and Features",
+          "difference": "手持电机壳可拆装浸入式刀杆，工作时由手握持"
+        },
+        {
+          "design": "countertop_dispensing_jar",
+          "url": "https://hamiltonbeach.com/dispensing-blenders",
+          "locator": "型号 58615，Dispensing Spout",
+          "difference": "台式底座承托大杯，杯体有出料口，能在杯体留在底座时分配内容物"
+        }
+      ],
+      "backlog": "台式出料设计先与 blender_tap 比对。补核真空杯机构和完整便携杯式的制造商图纸或手册；款式证据同时要覆盖实际锁止、主体部件和动作范围。"
+    },
+    {
+      "category_id": "C093",
+      "floor": 1,
+      "target": 2,
+      "sources": [
+        {
+          "design": "compact_folding_seat",
+          "url": "https://www.ikea.com/ma/en/p/nisse-folding-chair-black-30115066/",
+          "locator": "30115066，Product details 与 Measurements",
+          "difference": "完整座椅可折叠收纳，折叠和展开同属一款"
+        }
+      ],
+      "backlog": "补核堆叠椅的腿部让位和承托证据，折叠椅先与现有 C093 库存比对。排除需要另行审核交付 Q 的登高凳。"
+    }
+  ]
+}
