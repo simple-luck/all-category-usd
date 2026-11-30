@@ -265,7 +265,7 @@ loop:
 
 ## 七、文档整理：五层结构与迁移映射
 
-### 7.1 迁移映射表（Phase 3 执行，全部 git mv 保历史）
+### 7.1 迁移映射表（Phase 1 执行，全部 git mv 保历史）
 
 | 现位置 | 新位置 |
 | --- | --- |
@@ -296,39 +296,33 @@ loop:
 
 ## 八、实施阶段
 
-**顺序原则：先让 30 份任务能续跑（P1–P2），再做目录重构（P3），最后文档治理（P4）。** 目录大挪移是机械动作，放在机制验证之后，避免重构中途断流。
+**顺序原则（负责人 2026-11-30 决定）：先目录重构，再在新路径下原生补全工具与调度层，最后续跑 30 份。** 理由：Phase 0 已固化基线（工作区干净、测试绿、无在跑批次），重构先行无断流风险，且 `commit-batch`、`run-batch` 等新工具直接落在新路径，避免写完再迁两次。
 
-### Phase 0 — 固化基线（半天）
+### Phase 0 — 固化基线 ✅ 已完成（2026-11-30）
 
-- 工作区当前有大量未提交改动（Codex 的 A/M 文件）。按 Git 协作指南先由相关负责人提交/封存，**重构不与他人未提交改动混在同一提交**。
-- 跑通 `npm test` 基线；记录生产库当前哈希（`3f4c8c26…c1545`，= batch4 回执 source_after，已核验）。
-- 把 `hinge-30-pilot` 收编：对账 JSON、四批回执、可复用脚本（import-vertex-batch、final-production-reconciliation）复制进 `data/batches/hinge-30-pilot/`。
-- **验收**：git 状态干净、测试绿、回执入库。
+- Codex 未提交改动按 5 组提交（`fde0d9f`–`cb7ec00`），重构方案单独提交（`1a8fd05`），`.workbuddy/` 入忽略（`9cb2c27`）。
+- `npm test` 基线绿（check:docs + handoff 3/3）；生产库哈希 `3f4c8c26…c1545` = batch4 source_after（核验未变）。
+- `hinge-30-pilot` 收编入 `asset_catalog/data/batches/hinge-30-pilot/`（四批回执计数复核 2/5/9/14 一致，提交 `3c9eafa`）。
+- 30 款花名册已核对：14 committed（3 款 legacy 标签）+ 16 evidence_gap（其中 14 款从未进入正式库，2 款为已登记候选；待审 0）。
 
-### Phase 1 — 记事本 + 写库入口（1–2 天）
-
-- 建 `data/batches/` 三层结构；从对账 JSON + 四批回执导入 30 款初始账本（14 committed——含 3 款库内标签为 legacy 的款，按花名册归批、`db_batch_tag` 如实记录；16 缺口按 phase 分类）。
-- `commit-batch.mjs` 转正（6.2），用现有 16 缺口中 `ready_for_b1` 的款做隔离演练。
-- **验收**：新会话只给 `hinge-30-pilot`，能报出 accepted=14/30（与 `findings()` 现算一致，不受 legacy 标签影响）、缺口 16 的 phase 分布；对 ready_for_b1 款 preflight 通过、apply 后 validate 计数 +N 且回执落账。
-
-### Phase 2 — 调度器 + 补证通道（2–3 天）
-
-- `run-batch.mjs`（6.1）+ `close-gaps.mjs`（6.3）+ provider_error 重试修复 + 代理配置收敛（6.4）。
-- 用剩余 16 缺口做实战：允许的自动补证、复审、写库全走调度器；需要人判断的生成判断任务卡。
-- **验收**：断点续跑（中途 kill 再跑，无重复计数、无遗漏）；拔代理演练——仅审核分支挂起，其他分支继续，恢复后自动续审；小批补位演练通过。
-
-### Phase 3 — 目录重构（1 天，机械 git mv）
+### Phase 1 — 目录重构（1 天，机械 git mv）
 
 - 按 7.1 映射执行；同步更新全部 import 路径、`catalog.mjs` 默认路径、production-profiles 注册表、两个 .cmd、CI 配置、测试。
 - 旧路径不留副本，git mv 保历史；`asset_catalog/` 目录消失。
-- **验收**：`npm test` 绿；Run-Production / Resume-Production 双击可用；run-batch 全链路在新路径复跑一次。
+- **验收**：`npm test` 绿；Run-Production / Resume-Production 双击可用；生产库哈希不变。
 
-### Phase 4 — 文档治理（1 天）
+### Phase 2 — 记事本 + 写库入口 + 调度器 + 补证通道（2–3 天，全部在新路径原生实现）
+
+- 回填 30 款账本：`data/batches/hinge-30-pilot/` 写 `task.json` + `ledger.ndjson`（14 committed——含 3 款库内标签为 legacy 的款，按花名册归批、`db_batch_tag` 如实记录；16 缺口记 `evidence_gap`，14 款未登记款的 `next_action` 含"先登记候选"前置步骤）。
+- `tools/commit/commit-batch.mjs` 转正（6.2）；`tools/orchestration/run-batch.mjs`（6.1）；`tools/evidence/close-gaps.mjs`（6.3）；provider_error 重试修复 + 代理配置收敛（6.4）。
+- **验收**：新会话只给 `hinge-30-pilot`，能报出 accepted=14/30（与 `findings()` 现算一致，不受 legacy 标签影响）、缺口 16 的 phase 分布；断点续跑（中途 kill 再跑，无重复计数、无遗漏）；拔代理演练——仅审核分支挂起，其他分支继续，恢复后自动续审；小批补位演练通过。
+
+### Phase 3 — 文档治理（1 天）
 
 - 按 7.1/7.2 完成迁移；重写 INDEX、status、AGENTS；本文件移入 proposals。
 - **验收**：新会话按"开工只读 INDEX + status + 当前任务"能正确找到工具和账本；全库无孤儿文档。
 
-### Phase 5 — 总验收
+### Phase 4 — 总验收 + 续跑 30 份
 
 - **核心场景**：开全新会话，只给批次 ID `hinge-30-pilot`。期望：无需读旧聊天、重拼队列或重述目标，直接报出 14/30 + 缺口分布，并自动执行下一项有授权的工作直到达标或明确阻塞。
 - **口径断言**：报出的 accepted 必须等于当场对正式库 validate 的输出。
@@ -347,7 +341,7 @@ loop:
 
 | 风险 | 对策 |
 | --- | --- |
-| 重构撞上他人并行开发（A/B 分工） | Phase 0 强制干净工作区；迁移集中在 Phase 3 单日完成，前后通知协作方 |
+| 重构撞上他人并行开发（A/B 分工） | Phase 0 强制干净工作区；迁移集中在 Phase 1 单日完成，前后通知协作方 |
 | import 路径改动遗漏 | Phase 3 全量 grep 旧路径 `asset_catalog/`；CI + 测试兜底 |
 | 账本与库漂移 | 4.3 规则：账本不落汇总数字，报数永远现算；归属只看花名册、库标签仅备查 |
 | 调度器循环空转（补位失败反复重试） | stop_when 显式枚举；每款重试上限 + blocked 终态 |
