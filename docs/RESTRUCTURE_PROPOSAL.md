@@ -305,17 +305,20 @@ loop:
 - `hinge-30-pilot` 收编入 `asset_catalog/data/batches/hinge-30-pilot/`（四批回执计数复核 2/5/9/14 一致，提交 `3c9eafa`）。
 - 30 款花名册已核对：14 committed（3 款 legacy 标签）+ 16 evidence_gap（其中 14 款从未进入正式库，2 款为已登记候选；待审 0）。
 
-### Phase 1 — 目录重构（1 天，机械 git mv）
+### Phase 1 — 目录重构 ✅ 已完成（2026-11-30，提交 `a361291`）
 
 - 按 7.1 映射执行；同步更新全部 import 路径、`catalog.mjs` 默认路径、production-profiles 注册表、两个 .cmd、CI 配置、测试。
 - 旧路径不留副本，git mv 保历史；`asset_catalog/` 目录消失。
 - **验收**：`npm test` 绿；Run-Production / Resume-Production 双击可用；生产库哈希不变。
 
-### Phase 2 — 记事本 + 写库入口 + 调度器 + 补证通道（2–3 天，全部在新路径原生实现）
+### Phase 2 — 记事本 + 写库入口 + 调度器 + 补证通道 ✅ 已完成（2026-11-30，提交 `629c6e5`、`0542fa7`）
 
 - 回填 30 款账本：`data/batches/hinge-30-pilot/` 写 `task.json` + `ledger.ndjson`（14 committed——含 3 款库内标签为 legacy 的款，按花名册归批、`db_batch_tag` 如实记录；16 缺口记 `evidence_gap`，14 款未登记款的 `next_action` 含"先登记候选"前置步骤）。
 - `tools/commit/commit-batch.mjs` 转正（6.2）；`tools/orchestration/run-batch.mjs`（6.1）；`tools/evidence/close-gaps.mjs`（6.3）；provider_error 重试修复 + 代理配置收敛（6.4）。
 - **验收**：新会话只给 `hinge-30-pilot`，能报出 accepted=14/30（与 `findings()` 现算一致，不受 legacy 标签影响）、缺口 16 的 phase 分布；断点续跑（中途 kill 再跑，无重复计数、无遗漏）；拔代理演练——仅审核分支挂起，其他分支继续，恢复后自动续审；小批补位演练通过。
+- **实际结果**：`backfill-ledger` 生成 30 行（14 committed 全部带 spec hash 与回执指针、16 缺口全部带 gaps 与 next_action、覆盖 20 品类），口径不符即拒绝写入；`run-batch` 连续三次重跑账本哈希不变（`94eb458b…`），报出 14/30 与 16 款待办；`commit-batch` 在库副本上完成"删审批→preflight 13→14→apply 写入→账本回写→重复提交被幂等拦截"全链验证，无授权时拒绝写库；`close-gaps` 对真实页面抓取、存证（sha256）、双语关键词提取、生成判断卡并支持 `--answer` 回写，实测台灯一款走通；补位演练构造 C828 三款全 blocked，调度器正确报 `candidate_pool_exhausted` 并列出需补位品类。
+- **顺带修掉的真实故障**：`production-profiles.json` 的 `source_db` 仍指重构前路径，导致 `Run-Production.cmd` 实际无法启动；`category-batch` 模板路径少跳一级；两处网络工具静态导入 Node 24 专属 API，在 Node 22 上直接崩溃；代理端口不可达会拖垮整轮抓取，现改为探测后回退直连（`--require-proxy` 可强制）。
+- **未完成**：`ready_for_b1 → --apply` 尚未用真实的 16 款走完，因为缺口款目前全部停在 `evidence_gap`，需先补证并重出稿；C498 的 `category-e2e` 只能跑到 discovery，后续判同款复审需要真实审核凭证。
 
 ### Phase 3 — 文档治理（1 天）
 

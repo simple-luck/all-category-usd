@@ -2,6 +2,20 @@
 
 核对日期 2026-11-25，已提交基线 `1794b614c55e1780f2d3a5fdf626edf3f9b30bd1`（共享增量已合入）。本页将基线能力、未合入试点和历史证据分开记录。正式数据的最新数字须以授权快照和运行回执复核。
 
+## 批次执行入口（2026-11-30 起可用）
+
+| 要做的事 | 命令 |
+| --- | --- |
+| 看批次状态与下一步 | `node tools/orchestration/run-batch.mjs --batch hinge-30-pilot`（加 `--json` 供程序读） |
+| 补证并生成判断卡 | `node tools/evidence/close-gaps.mjs --batch hinge-30-pilot [--id <款>]`；结论用 `--answer` 回写 |
+| 演练写库（不落库） | `node tools/commit/commit-batch.mjs --batch <id> --reviews <复审结果> --drafts <草稿目录>` |
+| 真正写库 | 同上加 `--apply --preflight <演练回执>`，并设 `PRODUCTION_COMMIT_APPROVED=<批次 id>` |
+| 重建账本（从对账+回执） | `node tools/orchestration/backfill-ledger.mjs --batch <id>`，口径不符时拒绝写入 |
+
+- 批次 `hinge-30-pilot` 当前：正式库现算 accepted **14/30**，缺口 16 款全部 `evidence_gap`（10 款取证失败、6 款建模缺证），覆盖 20 个已批准品类。
+- 账本 `data/batches/hinge-30-pilot/ledger.ndjson` 一行一款，**只记每款走到哪一步，不记汇总数字**；accepted 与缺口一律由 `findings()` 对正式库现算。
+- 批次归属以花名册为准，库内 `assets.batch` 标签仅作 `db_batch_tag` 出处备注（本批 14 款中有 3 款标签为 `legacy`，不影响计数）。
+
 ## 已提交与已验证
 
 | 领域 | 实际状态 |
