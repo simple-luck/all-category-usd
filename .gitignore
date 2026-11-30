@@ -17,3 +17,4 @@
 **/*service-account*.json
 **/*service_account*.json
 **/*gcp*key*.json
+/.workbuddy/
