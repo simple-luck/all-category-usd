@@ -1,0 +1,47 @@
+{
+  "mode": "production",
+  "source_before": "31b941ffae6e4f02fb7488018be9710cab8051ef253c6ef034ecbc0f0e536a03",
+  "source_after": "7481dc9dd14bbb9296d4b695e30a2b24aabbb5eedf1a83965c3f40c9af1b0f64",
+  "list": [
+    {
+      "id": "laptop_turnover_360",
+      "version": 1,
+      "sha256": "22bb24b693265ce8947f32ac89b9b82cf11db3320b907f134d0265dc92c60d50",
+      "assetReview": 242,
+      "specReview": 243
+    },
+    {
+      "id": "microwave_drop",
+      "version": 2,
+      "sha256": "90eb9fd00e4c26a83ecf702052293da4b152c3c23ecfc6b80ac25e62f78a6ddd",
+      "assetReview": 244,
+      "specReview": 245
+    },
+    {
+      "id": "real_b_folding_stand_metronome",
+      "version": 1,
+      "sha256": "ef9dda8437aa4e491fea3f73c363909c8fed49eadb681824f1f674f799beb3ad",
+      "assetReview": 246,
+      "specReview": 247
+    }
+  ],
+  "blocked": [],
+  "strict": {
+    "registered": 138,
+    "has_spec": 123,
+    "candidate_approved": 5,
+    "accepted": 5,
+    "published": 0
+  },
+  "preview": {
+    "counts": {
+      "registered": 138,
+      "has_spec": 123,
+      "candidate_approved": 5,
+      "accepted": 5,
+      "published": 0
+    },
+    "manifest_rows": 5,
+    "report": "C:\\Users\\admin\\.codex\\visualizations\\2026\\11\\25\\01a2115b-e610-7df0-ae75-4a7c68a104db\\hinge-30-pilot\\batch2-production\\publish-preview.json"
+  }
+}

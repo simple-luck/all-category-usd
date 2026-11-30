@@ -1,0 +1,39 @@
+{
+  "mode": "production",
+  "source_before": "39ca0b70ccd965ede19709f22a62c136ffdaf881986aa5bbe4d4d38236a05057",
+  "source_after": "31b941ffae6e4f02fb7488018be9710cab8051ef253c6ef034ecbc0f0e536a03",
+  "list": [
+    {
+      "id": "laptop_dual_screen_barrel",
+      "version": 1,
+      "sha256": "6e123d1636e1358395001d0e875d1f1d86a80a53555c29eada4789922829cae7",
+      "assetReview": 238,
+      "specReview": 239
+    },
+    {
+      "id": "tablet_friction_backstand",
+      "version": 1,
+      "sha256": "1363ebbf3ff9cb7dd7906d893833c10405fd1e6482443dfd763f68c29860850f",
+      "assetReview": 240,
+      "specReview": 241
+    }
+  ],
+  "strict": {
+    "registered": 137,
+    "has_spec": 121,
+    "candidate_approved": 2,
+    "accepted": 2,
+    "published": 0
+  },
+  "preview": {
+    "counts": {
+      "registered": 137,
+      "has_spec": 121,
+      "candidate_approved": 2,
+      "accepted": 2,
+      "published": 0
+    },
+    "manifest_rows": 2,
+    "report": "C:\\Users\\admin\\.codex\\visualizations\\2026\\11\\25\\01a2115b-e610-7df0-ae75-4a7c68a104db\\hinge-30-pilot\\vertex-final-production\\publish-preview.json"
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "rows": [
+    {
+      "id": "chair_wood_folding_slatted",
+      "title": "实木条板折叠椅",
+      "category": "C093",
+      "q": "Q15026",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "cfe2f49f4aae49ef2f34c0e7a01117b922f109164de5fc46a63d038af7f44f3d",
+      "source": "https://www.ikea.com/no/en/p/froesvi-folding-chair-white-80534329/",
+      "locator": "规格及折叠态商品图",
+      "issues": [
+        "折叠椅收合止挡和精确连接",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "chair_fold_steel_molded",
+      "title": "冲孔背板钢架折叠椅",
+      "category": "C093",
+      "q": "Q15026",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "5bddea7c428f47c5fdc9b689437a839399ad747796e37779df1159b787b702b4",
+      "source": "https://www.ikea.com/no/en/p/gunde-folding-chair-black-00217797/",
+      "locator": "Measurements、Product details、折叠图",
+      "issues": [
+        "腿架枢轴连杆及展开止挡待测",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "microwave_drop",
+      "title": "下翻门平底微波炉",
+      "category": "C479",
+      "q": "Q127956",
+      "scope": "approved",
+      "db_asset": {
+        "id": "microwave_drop",
+        "status": "pending",
+        "identity": null
+      },
+      "sha": "90eb9fd00e4c26a83ecf702052293da4b152c3c23ecfc6b80ac25e62f78a6ddd",
+      "source": "https://shop.panasonic.com/es/products/1-cu-ft-japanese-microwave-with-genuis-sensor-2-0-inverter-technology-12000w-nn-sf57rm",
+      "locator": "Specs 的 Exterior Dimensions，另见原厂手册 https://help.na.panasonic.com/wp-content/uploads/2026/06/NNSF57RM_OwnersManual_ENG_USA-Copy.pdf",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "kettle_glass",
+      "title": "手柄按钮开启的透明翻盖电热水壶",
+      "category": "C498",
+      "q": "Q1364042",
+      "scope": "approved",
+      "db_asset": {
+        "id": "kettle_glass",
+        "status": "pending",
+        "identity": null
+      },
+      "sha": "8c3127c099d8de05ba3a955738c8dc8bf4bf15b0812686ddc4de7e924d1e626b",
+      "source": "https://useandcares.hamiltonbeach.com/files/840228502.pdf",
+      "locator": "Parts and Features、开盖图",
+      "issues": [
+        "历史整机型号与手册 40864 的绑定及盖止挡",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "real_b_folding_stand_metronome",
+      "title": "带后折叠支脚的电子节拍器",
+      "category": "C1488",
+      "q": "Q156424",
+      "scope": "approved",
+      "db_asset": {
+        "id": "real_b_folding_stand_metronome",
+        "status": "pending",
+        "identity": null
+      },
+      "sha": "ef9dda8437aa4e491fea3f73c363909c8fed49eadb681824f1f674f799beb3ad",
+      "source": "https://cdn.korg.com/us/support/download/files/140e093e24cabe8a34360e8b3e5c4dd0.pdf?response-content-disposition=inline%3Bfilename%3DMA2_OM_EFGSJ2.pdf&response-content-type=application%2Fpdf",
+      "locator": "编号 7 支架、操作第 6 步及规格",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "real_p_mirror_three_door_wardrobe",
+      "title": "带中央镜面的三扇铰链衣柜",
+      "category": "C400",
+      "q": "Q106106",
+      "scope": "approved",
+      "db_asset": {
+        "id": "real_p_mirror_three_door_wardrobe",
+        "status": "pending",
+        "identity": null
+      },
+      "sha": "edbcd779fa8d869bb5395005e033ba0b743e502f98705d593260466f16bb68a4",
+      "source": "https://www.ikea.com/gb/en/p/brimnes-wardrobe-with-3-doors-white-40407922/",
+      "locator": "产品图、Measurements、装配下载",
+      "issues": [
+        "中门内侧合页安装侧和多门同开碰撞",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "bookcase_panel_glass_side_hinge",
+      "title": "上玻璃下实板双门书柜",
+      "category": "C403",
+      "q": "Q215857",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "f494c8a65096282f4e976e8d4f8e3cc855a5b03a3de485135420a036a04495e1",
+      "source": "https://www.ikea.com/gb/en/files/pdf/66/62/66621138/billy_buying_guide.pdf",
+      "locator": "第 4 页，panel/glass doors",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "laptop_turnover_360",
+      "title": "双后轴全翻转笔记本电脑",
+      "category": "C530",
+      "q": "Q3962",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "22bb24b693265ce8947f32ac89b9b82cf11db3320b907f134d0265dc92c60d50",
+      "source": "https://psref.lenovo.com/syspool/Sys/PDF/datasheet/Yoga%207%2014IAL7_datasheet_EN.pdf",
+      "locator": "DESIGN 尺寸和 Hinge，整机图",
+      "issues": [
+        "真实 Vertex 双角色尝试未形成有效通过意见"
+      ],
+      "gate": true,
+      "model": "pending_review",
+      "eligible": false
+    },
+    {
+      "id": "stapler_tacking_latch",
+      "title": "带开启闩锁和旋转砧座的订书机",
+      "category": "C168",
+      "q": "Q489157",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "2ad893e7abfd0fd216c156b50c6edd18ee24d23d5fa11687538a82955bea2280",
+      "source": "https://www.swingline.com/p/staplers/desktop-staplers/full-size-staplers/747-business-stapler-30-sheets-steel-gray-s7074759/",
+      "locator": "产品图、Details 的按钮闩锁和可旋转砧座",
+      "issues": [
+        "释放行程和开启角度未公开",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "hole_punch_adjustable_lever",
+      "title": "宽压杆可调整打孔头打孔机",
+      "category": "C169",
+      "q": "Q183413",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "900582065ad33df073bcfc914a8aa8184e6f8fe371d046f34298e033f5b34837",
+      "source": "https://www.swingline.com/p/punches/manual-punches/lighttouch-high-capacity-desktop-punch-20-sheets-a7074030e/",
+      "locator": "产品图、Details、孔位数量",
+      "issues": [
+        "压杆销轴及孔头行程待剖视或实测",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "laptop_dual_screen_barrel",
+      "title": "双屏长筒铰链笔记本电脑",
+      "category": "C530",
+      "q": "Q3962",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "6e123d1636e1358395001d0e875d1f1d86a80a53555c29eada4789922829cae7",
+      "source": "https://psref.lenovo.com/syspool/Sys/PDF/Yoga/Yoga_Book_9_13IMU9/Yoga_Book_9_13IMU9_Spec.PDF?v=83a3da45-2092-4d2d-89ec-fc18f721d4f9",
+      "locator": "第 4 页，Multi-mode、Mechanical",
+      "issues": [
+        "真实 Vertex 双角色尝试未形成有效通过意见"
+      ],
+      "gate": true,
+      "model": "pending_review",
+      "eligible": false
+    },
+    {
+      "id": "tablet_friction_backstand",
+      "title": "带满行程摩擦铰后支脚的平板电脑",
+      "category": "C531",
+      "q": "Q155972",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "1363ebbf3ff9cb7dd7906d893833c10405fd1e6482443dfd763f68c29860850f",
+      "source": "https://learn.microsoft.com/en-us/surface/tech-specs/surface-pro-intel-tech-specs",
+      "locator": "规格表 Size and Weight、Kickstand",
+      "issues": [
+        "真实 Vertex 双角色尝试未形成有效通过意见"
+      ],
+      "gate": true,
+      "model": "pending_review",
+      "eligible": false
+    },
+    {
+      "id": "bicycle_rear_tuck_three_fold",
+      "title": "后叉下翻三段式折叠自行车",
+      "category": "C866",
+      "q": "Q11442",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "d7f0b957d6b25672335bdea42212dbc534ca0d4c59e45ecf0bf4225d3a0a4a77",
+      "source": "https://www.brompton.com/stories/guides/folding-bike-buyers-guide",
+      "locator": "折叠步骤和 C Line 折叠尺寸",
+      "issues": [
+        "展开尺寸、各轴精确位置和锁扣闭合顺序",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "bicycle_midframe_fold_magnet",
+      "title": "中梁侧折磁吸收拢自行车",
+      "category": "C866",
+      "q": "Q11442",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "5dff02406dab4dd3bb18577458163215b65c67bb0b6682120479b3c517f0f84a",
+      "source": "https://www.ternbicycles.com/py/bikes/475/link-d8",
+      "locator": "Folding Size、Frame、Clip System",
+      "issues": [
+        "展开架长、把管轴方向与关节防误开行程",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "wardrobe_bifold_four_panel",
+      "title": "四联板对折门衣柜",
+      "category": "C400",
+      "q": "Q106106",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "9dc8c5ac9792bf0b6979707be14726cde2ecc23371fcfa0638398dbe0e357445",
+      "source": "https://www.ikea.com/sg/en/files/pdf/03/78/0378ad50/idanas_buying-guide_jan-24.pdf",
+      "locator": "121×211 衣柜条目及关闭、打开状态图",
+      "issues": [
+        "中间合页开向和实际限位待装配图",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "kettle_damped_metal_lid",
+      "title": "带缓启翻盖的金属电热水壶",
+      "category": "C498",
+      "q": "Q1364042",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "e8069d254332c60529d9ee0cca67d63f41697f5942cd139beb10b05ad6b3049a",
+      "source": "https://assets.breville.com/Instruction-Booklets/UK/SKE700_UK_IB_A18_WEB.pdf",
+      "locator": "整机示意和部件识别",
+      "issues": [
+        "弹簧阻尼力矩、开启终止角和与历史款差异",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "headphone_fold_swivel",
+      "title": "可向内折叠和旋转的头戴式耳机",
+      "category": "C548",
+      "q": "Q186819",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "8dcd1a3e0b2c89b0287480c5615326ce6c5d4ac524dbfb4d702e4f9a8b76b9b6",
+      "source": "https://www.sony.com/electronics/support/headphones-wireless-headphones/articles/00338238",
+      "locator": "两代耳机可折叠与耳罩旋转对照",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "stapler_plier_handheld",
+      "title": "对握钳式订书机",
+      "category": "C168",
+      "q": "Q489157",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "a9a83e8c04fa3b01ac2d74eb0de57c329e2b3e03a1d889ac64d0be2334f68c5f",
+      "source": "https://www.rapid.com/en-gb/products/stapling--punching/pliers/rapid-classic-stapling-pliers-k1-platinum/",
+      "locator": "产品图、规格和装钉方式",
+      "issues": [
+        "装钉盖、压柄铰与砧座状态待核",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "hole_punch_handle_lock",
+      "title": "压柄可锁定的重载双孔打孔机",
+      "category": "C169",
+      "q": "Q183413",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "9a4896d08ac09044cd22ab5e3370b3d738db08c95c6719109b21b7f6959614d9",
+      "source": "https://www.leitz.com/en-ie/products/stapling--punching/heavy-duty-hole-punches/leitz-heavy-duty-hole-punch/",
+      "locator": "Handle Lock、产品图与尺寸规格",
+      "issues": [
+        "手柄锁扣的位置、释放方向和行程待核",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "lamp_twin_spring_arms",
+      "title": "双段外弹簧平衡铰接台灯",
+      "category": "C828",
+      "q": "Q36641511",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "a7cdbb445075cdbf3ce9eb65b0bf0b9c1c1bb6e5dfe4fe8f6321196405718582",
+      "source": "https://www.ikea.com/ch/en/p/forsa-work-lamp-black-00146776/",
+      "locator": "Measurements；原厂装配图 https://www.ikea.com/gb/en/assembly_instructions/forsa-work-lamp-black__AA-204925-10-100.pdf",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "lamp_pivot_arm_shade",
+      "title": "固定短立柱与独立摆臂灯罩台灯",
+      "category": "C828",
+      "q": "Q36641511",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "b30118f2820e49908ebebc9cf19859307afbd50c8c38be3cdf147fbb8797fee1",
+      "source": "https://www.ikea.com/au/en/assembly_instructions/ranarp-work-lamp-black__AA-828254-8-2.pdf",
+      "locator": "原厂装配图与灯头连接",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "hair_dryer_fold_handle_oscillating",
+      "title": "下折手柄带摆动风嘴的吹风机",
+      "category": "C621",
+      "q": "Q15004",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "156d20a276c5f00eda0810971f0b61b49a1e84775826e9015dbbefc701734150",
+      "source": "https://help.na.panasonic.com/answers/features-and-specifications-hair-and-skin-eh-na2c/",
+      "locator": "Foldable、Attachments、Body Size",
+      "issues": [
+        "产品尺寸表未注明姿态，握柄转向止挡需原厂图",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "sunglasses_bridge_temples_fold",
+      "title": "鼻梁与镜腿多点折叠太阳镜",
+      "category": "C1364",
+      "q": "Q217541",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "0796d357a9b6c1469763ecbf84b848deb25d62cc6d4f0a9604aef1c9553cf531",
+      "source": "https://www.ray-ban.com/global/sunglasses/RB4105%20UNISEX%20wayfarer%20folding%20classic-%EB%B8%94%EB%9E%99/805289154600",
+      "locator": "折叠配图、Product dimensions",
+      "issues": [
+        "桥铰和镜腿次级折点的实测轴位与顺序",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "rice_cooker_removable_inner_hinged",
+      "title": "后翻外盖带可拆内盖的电饭煲",
+      "category": "C481",
+      "q": "Q1137500",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "a977cc23e0a54995301e866c9105443636066415b9db682fbb582269bcf2d3f2",
+      "source": "https://store.zojirushi.com/products/nszcc",
+      "locator": "5.5 杯型号尺寸、可拆内盖图",
+      "issues": [
+        "外盖闩锁和内盖扣合点待手册核对",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "coffee_table_parallel_lift_top",
+      "title": "双连杆升降桌板茶几",
+      "category": "C377",
+      "q": "Q2407432",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "246e6e21a5e24d153b2b107badc953ca899bdc3592557721e371d8aaf83ea48f",
+      "source": "https://www.ikea.com/gb/en/assembly_instructions/trulstorp-coffee-table-black-brown__AA-2208863-2-1.pdf",
+      "locator": "桌面开闭、支架装配图",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "lamp_table_clamp_spring_linkage",
+      "title": "桌边夹装多关节摆臂台灯",
+      "category": "C828",
+      "q": "Q36641511",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "00937fd2d32b519737c942fec2c1e3c4e61544a74fbc043cfe414d6f77e9738a",
+      "source": "https://www.ikea.com/us/en/assembly_instructions/tertial-work-lamp-dark-gray__AA-2202950-3-100.pdf",
+      "locator": "原厂第 6 页的桌夹插装及两段臂关节图",
+      "issues": [
+        "桌夹最大夹厚、各段长度和夹持限位核证",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "vanity_flip_mirror_storage",
+      "title": "翻盖藏镜带并列抽屉梳妆台",
+      "category": "C379",
+      "q": "Q2106696",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "a2909745da374f4ee13ac32ac1b75d6033d84a58ea559353d8f234343afe735f",
+      "source": "https://www.ikea.com/gb/en/p/brimnes-dressing-table-white-70290459/",
+      "locator": "台面掀盖、镜面与并列抽屉图",
+      "issues": [
+        "尚未提交真实 Vertex 双角色"
+      ],
+      "gate": true,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "compass_quickset_articulated",
+      "title": "快调加铰接腿精密圆规",
+      "category": "C177",
+      "q": "Q103896",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "cdcb0c73769011a9edcebe8785337d1dd346ba212ad0403c895cd40bd4a91e2d",
+      "source": "https://www.staedtler.com/au/en/products/technical-drawing-instruments/compasses/mars-comfort-552-quick-setting-compass-552-01/",
+      "locator": "快调说明、产品图和铰接腿",
+      "issues": [
+        "腿部轴分布与张开范围需对照型号规格",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "wrench_flex_ratcheting_14mm",
+      "title": "可摆头棘轮两用扳手",
+      "category": "C723",
+      "q": "Q154411",
+      "scope": "approved",
+      "db_asset": null,
+      "sha": "6fe71ac3bfca851a3e08a241d385c65979c4d927e6b867398d937658bcef7662",
+      "source": "https://www.gearwrench.com/sites/gearwrench/files/2021-11/14%20Pc.%20Ratcheting%20Wrench%20Sets%2085141%2085142%20-%20ATG-5118.pdf",
+      "locator": "Flex head 和 72 Tooth 说明",
+      "issues": [
+        "需核对 14 mm 单支参数及 180 度总行程的起点",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    },
+    {
+      "id": "microwave_steam",
+      "title": "下翻门配独立给水盒的蒸汽微波炉",
+      "category": "C479",
+      "q": "Q127956",
+      "scope": "approved",
+      "db_asset": {
+        "id": "microwave_steam",
+        "status": "pending",
+        "identity": null
+      },
+      "sha": "1d69933a856a35f9d6b53e144b33c225a46dd9f4b888d202838e2b844ca7f2c5",
+      "source": "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-ds58hb/",
+      "locator": "门 Pull Down、Steam Water Tank、外形尺寸",
+      "issues": [
+        "按原厂手册确认给水盒与门的同时开启约束",
+        "建模细节待补证"
+      ],
+      "gate": false,
+      "model": "not_sent",
+      "eligible": false
+    }
+  ],
+  "ready": 0
+}

@@ -1,0 +1,61 @@
+{
+  "mode": "production",
+  "source_before": "3d3682e6e2f964b97ddad5915bd73e39a9fb123844d17802ac1dd559a632e896",
+  "source_after": "3f4c8c262ae91159658ca9ac5a10479c796d505ab9eda84f084d6c1d506c1545",
+  "list": [
+    {
+      "id": "kettle_damped_metal_lid",
+      "version": 1,
+      "sha256": "c770097988e5feef489fc6490eea36441b4f34a2d04506c76a9706cd68f46189",
+      "assetReview": 256,
+      "specReview": 257
+    },
+    {
+      "id": "stapler_plier_handheld",
+      "version": 1,
+      "sha256": "05f641a0d90424abb55af190f2734b821c586b7501f87d302b3a9b566e661acf",
+      "assetReview": 258,
+      "specReview": 259
+    },
+    {
+      "id": "hole_punch_handle_lock",
+      "version": 1,
+      "sha256": "ae8eb9a5baf08dca7c35e2e4dc6816bbdf093a1676abb531c60ff61a19eb9f71",
+      "assetReview": 260,
+      "specReview": 261
+    },
+    {
+      "id": "compass_quickset_articulated",
+      "version": 1,
+      "sha256": "c4b157a5507d6b7a07bbe7f552b112f0706a8ac14eb3e0457ffc596b1363a6b0",
+      "assetReview": 262,
+      "specReview": 263
+    },
+    {
+      "id": "bicycle_rear_tuck_three_fold",
+      "version": 1,
+      "sha256": "ec5772bbae6995de498b83ad5ad71070397f15c38b92fb493e072757524909ef",
+      "assetReview": 264,
+      "specReview": 265
+    }
+  ],
+  "blocked": [],
+  "strict": {
+    "registered": 146,
+    "has_spec": 131,
+    "candidate_approved": 14,
+    "accepted": 14,
+    "published": 0
+  },
+  "preview": {
+    "counts": {
+      "registered": 146,
+      "has_spec": 131,
+      "candidate_approved": 14,
+      "accepted": 14,
+      "published": 0
+    },
+    "manifest_rows": 14,
+    "report": "C:\\Users\\admin\\.codex\\visualizations\\2026\\11\\25\\01a2115b-e610-7df0-ae75-4a7c68a104db\\hinge-30-pilot\\batch4-production\\publish-preview.json"
+  }
+}

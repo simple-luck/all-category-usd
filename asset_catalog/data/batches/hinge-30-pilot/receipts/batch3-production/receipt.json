@@ -1,0 +1,54 @@
+{
+  "mode": "production",
+  "source_before": "7481dc9dd14bbb9296d4b695e30a2b24aabbb5eedf1a83965c3f40c9af1b0f64",
+  "source_after": "3d3682e6e2f964b97ddad5915bd73e39a9fb123844d17802ac1dd559a632e896",
+  "list": [
+    {
+      "id": "stapler_tacking_latch",
+      "version": 1,
+      "sha256": "919086049b078e76048dc7aea5eeabbe7a7e4dc893669f920181af6b86c6716e",
+      "assetReview": 248,
+      "specReview": 249
+    },
+    {
+      "id": "hole_punch_adjustable_lever",
+      "version": 1,
+      "sha256": "af6de81e3acb370e945fc8a57065fd1928c23828b1e382af2cfa5c6c919bdf20",
+      "assetReview": 250,
+      "specReview": 251
+    },
+    {
+      "id": "hair_dryer_fold_handle_oscillating",
+      "version": 1,
+      "sha256": "4cac26946c8bfe28e73e8e1b99d90dfc592a4ee4be661abd70d84234b176a4bb",
+      "assetReview": 252,
+      "specReview": 253
+    },
+    {
+      "id": "microwave_steam",
+      "version": 2,
+      "sha256": "04c4ba0e07000424362ee8241f95db1c700de35dfd0a11b150c411f5e3baf135",
+      "assetReview": 254,
+      "specReview": 255
+    }
+  ],
+  "blocked": [],
+  "strict": {
+    "registered": 141,
+    "has_spec": 126,
+    "candidate_approved": 9,
+    "accepted": 9,
+    "published": 0
+  },
+  "preview": {
+    "counts": {
+      "registered": 141,
+      "has_spec": 126,
+      "candidate_approved": 9,
+      "accepted": 9,
+      "published": 0
+    },
+    "manifest_rows": 9,
+    "report": "C:\\Users\\admin\\.codex\\visualizations\\2026\\11\\25\\01a2115b-e610-7df0-ae75-4a7c68a104db\\hinge-30-pilot\\batch3-production\\publish-preview.json"
+  }
+}
