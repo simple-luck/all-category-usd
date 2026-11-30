@@ -69,6 +69,10 @@ node asset_catalog/catalog.mjs add-spec --db $db --id reviewed_asset_id --input 
 
 规格草稿按[原有四字段模板](../templates/spec_template.md)编写。每类先调查 5–10 个候选，优先覆盖多来源。给 `pilot-sample --input` 的 JSON 数组记录 `batch`、`category_id`、`source_scope`、`search_minutes` 与 `raw`，每个原始候选含 `id`、`source` 及可选 `exclusion`。实际记录落库，并报告样本的有效、规格和验收数。
 
+生产生成器要求整体字段 overall 含 dimensions 和 datum。components 只列主要部件，每件填 id、name、shape、dimensions、placement、connection、motion。材质、颜色、纹理和表面处理可按建模价值补充。每项保留 value 和指向已登记证据的 source_ids。没有精确尺寸时，dimensions 写毫米区间，并用 estimate 写估算依据。非关键细节可以省略或写入 notes。只有阻碍主要结构或交互的缺证写入 unknowns，此时可用 --draft 生成待补证稿。
+
+交付正文按需求示例，标题下一段连贯描述用途、整体尺寸、外形、材质和主要部件，随后保留「交互」和「关键约束」。单体物品无需拆分时，components 显式填空数组。复杂物品仍可在生成输入和审阅证据中逐件记录，建模取舍与估算依据归入关键约束。 可在输入中用 overview 提供已整理的描述段落，含 text 与证据 source_ids，整机与主要部件输入仍用于检查覆盖。
+
 ```powershell
 node asset_catalog/catalog.mjs pilot-sample --db $db --out (Join-Path $reports 'pilot.md') --seed 20261122 --input pilot_observations.json
 node asset_catalog/catalog.mjs review-import --db $db --input spec_review.json --reviewer reviewer_id
@@ -76,10 +80,53 @@ node asset_catalog/catalog.mjs validate --db $db --out $reports --reviews $revie
 node asset_catalog/catalog.mjs render-site --db $db --out (Join-Path $run 'site')
 node asset_catalog/catalog.mjs publish --db $db --dry-run --report (Join-Path $reports 'publish-dry-run.json')
 # 获正式发布授权后执行
-node asset_catalog/catalog.mjs publish --db $db --out (Join-Path $run 'pilot_01')
+node asset_catalog/catalog.mjs publish --db $db --out (Join-Path $run 'pilot_01') --expect-manifest (Join-Path $reports 'publish-dry-run.json')
 ```
 
-`validate` 允许登记后尚未编写规格的候选，`--strict` 将已批准候选的发布前阻断项报告为失败。发布到新的版本目录，已发布目录可用同一命令复核清单和哈希。新版本或撤销审批使当前计数回退，历史发布保留以供追溯。
+`validate` 允许登记后尚未编写规格的候选，`--strict` 将已批准候选的发布前阻断项报告为失败。发布到新的版本目录，已发布目录可用同一命令复核清单和哈希。新版本或撤销审批使当前计数回退，历史发布保留以供追溯。实际发布可指定已核对的预演 JSON，清单中的任何对象、Q、版本、正文哈希、审核编号或来源编号不一致时，须重新预演并核对授权范围。
+
+## 原厂资料生产批次
+
+用 Node 24 运行 [production-batch.mjs](../production-batch.mjs)。输入为授权的只读 SQLite 和已批准的物品类型。目录种子可以选择原厂目录里的商品路径与变体，也可以给商品路径关键词和采集上限。C498 的 [验收种子](../data/reviews/c498-source-batch.json)使用 Fellow、Bonavita 的公开水壶目录。
+
+```powershell
+node asset_catalog/production-batch.mjs --source-db <授权快照.sqlite> --config asset_catalog/data/reviews/c498-source-batch.json --run-dir <独立运行目录> --max-items 4
+node asset_catalog/production-batch.mjs --source-db <同一快照.sqlite> --config asset_catalog/data/reviews/c498-source-batch.json --run-dir <同一运行目录> --review <审核意见.json>
+```
+
+续跑复用隔离库、网页缓存和 SQLite 账本。`--max-items` 限制本次处理条数。`--replay-cache <旧运行目录>` 在新目录用已保存且校验过摘要的网页重跑。已经记账的意见绑定摘要，修订已裁决的意见时开新运行目录。项目目录规则、运行代码和源快照摘要也与运行绑定。
+
+先读 `reconciliation.json` 的商品与目录链接和 `history.json` 的既有款式，Agent 逐条给出处、证据与结论。`--review` 传 JSON 数组，每项填 `url`、`model`、`outcome`、`reason` 和 `sources`。每条来源填 `id`、`url`、`locator` 和 `claim`。`outcome` 采用 `new`、`same`、`excluded` 或 `pending`。`same` 填 `same_as`，指向历史对象或本批主候选。`new` 补 `id`、`identity`、`traits`、`features` 以及 [Spec 生成器](../spec-pilot-page.mjs)的 `spec` 输入，其中来源编号与定位需和审核回执相符。
+
+程序在副本中执行候选范围门槛、身份冲突检查、登记和 B-1 草稿检查。逐条对账表列出来源、去向、缺证和草稿的审阅页。语义意见由 Agent 提供，仍需沿用候选、来源、当前 Spec 版本与哈希的正式审批。
+
+### 按目录运行生产链路
+
+在 Windows 双击仓库根目录的 [Run-Production.cmd](../../Run-Production.cmd)，输入目录 ID 或库中的完整名称。开发者也可以调用 `node asset_catalog/production-e2e.mjs C498`。本地忽略目录 `asset_catalog/data/backups/production-profiles.json` 记录源库、各目录的原厂发现来源、可核查的声明和复审配置。
+
+一次运行依次发现型号、核对原厂证据、对照历史款和同系列、生成 Spec、补查未决项，并将 B-1 验收结果写入隔离 SQLite。未达到门槛的条目保留在批次 SQLite。可验收的正文需要绑定四项语义审核和当前正文哈希，再通过候选审核、`add-spec`、版本审核和严格校验。运行末尾生成发布预演。相同输入自动恢复同一批次；`--stop-after discovery` 用于验收断点，`--replay-cache` 用于已留存官网资料的重放。首次启用另一个目录时需登记原厂资料入口和审核方式。正式库写入沿用已有授权与审批。
+
+没有预置声明的新型号仍会进入补证。程序把抓取摘要、可定位的摘录、同类历史对象和缺口生成待审材料，并保存到批次 SQLite。后续模型按任务 ID、材料摘要与证据编号引用。
+
+Spec 复审消费者使用 `production-spec-review.mjs`。传入 `--queue`、`--source-db`、`--out`，选择真实 `--live` 或隔离 `--fixture`。真实模式需本批预算授权。提供 `--supplements` 时，可按可信域、原文和定位补证，成功后自动重审该款。用同一输出目录续跑，按数据库、正文、证据、政策及角色复用已落账意见。模拟结论只验证技术流程。真实双角色通过后输出待提交 B-1 的意见，正式写库按已有审批入口。
+
+### 一键续跑与补证
+
+Windows 直接双击仓库根目录的 [Resume-Production.cmd](../../Resume-Production.cmd)。本地记住当前批次配置，打开已有的复审页。
+
+生产开发者首次用 `node asset_catalog/production-resume.mjs --setup <本地配置.json>` 登记新批次。配置指向原批次的 `parent` 和独立输出 `output`，并列出 `hosts`、`pages_per_item` 及需要核查的 `jobs`。任务可指定型号页、历史对象 ID、原厂资料地址和检索词。程序按条限量读取官网，跟进官网手册和零件链接，保存来源原字节与摘要。用完本次额度后保留未决条目，重启复用已落盘的进度。缺文本提取器时，PDF 只封存原件并记录限制。
+
+模型复审使用现有 Vertex 客户端，须在本地批次配置中显式设置项目和请求上限，并设置经授权的环境变量。程序核对两角色引用的事实和对象。两方都建议归并至同一历史对象时，另起隔离子批次写入归并意见。无法证明同款、遇到意见分歧或超出本批预算时，条目保留待核。实际生产候选审批和正式交付继续走 B-1。
+
+## 在隔离 SQLite 中复审目录
+
+目录、资产和 Spec 的真实多 Agent 审核统一通过 Google Vertex AI API 执行。各审核角色由流水线发起独立 API 请求，记录模型版本、请求数和用量。Codex 负责开发、启动和排查流水线，不能代跑模型审核角色。Vertex 不可用或授权预算不足时保留待审。离线模拟只用于工程校验。
+
+`node asset_catalog/directory-pipeline.mjs --db <封存的SQLite> --out <新目录> --research <来源配置.json> --reviews <审批目录>`
+
+来源配置登记可信官网域名、起始目录或产品地址、检索关键词和已有初审队列。程序先审计整树，再沿原厂页面链接补证，生成 B-1 可追溯的隔离副本和决策清单。结构变动、历史分歧、政策疑问、缺少实物证据或没有已核证决定的项目保留待审。已核证的原位类型批准仍经现有审核入口写入副本。运行可将真实资料送给复审程序做离线联调，真实模式沿用原入口的授权和限额。输出 `receipt.json` 列出未处理项目。正式库使用原审批流程。
+
+自动搜证使用 `--discover-live`。研究配置填 `hosts`、历史队列及 `search` 的项目、模型和请求上限，可选 `search.ids` 指定待审节点。自动任务从 SQLite 取名称、父类、别名和重叠线索，依据 Google 搜索引用发现网址。候选链接仍按可信域检查并打开官网原文。每批输出 `search-receipts.json`，分开记录搜索查询和模型用量。工程验收可使用 `--search-fixture` 回放搜索回执。
 
 ## 扩展目录审查批次
 
