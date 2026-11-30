@@ -33,7 +33,7 @@ check([dbPath, ledger, lockPath].every(path => canonicalPath(source) !== canonic
 const config = read(options.config);
 check(Array.isArray(config.catalogs) && config.catalogs.length && /^[CT][0-9]+$/.test(config.category), '无效的目录种子');
 const codeHash = digest(['./category-batch.mjs', '../generation/generate-spec.mjs', '../review/draft-review.mjs',
-  './templates/spec_template.md', '../shared/spec-modeling.mjs', '../shared/review.mjs',
+  '../templates/spec_template.md', '../shared/spec-modeling.mjs', '../shared/review.mjs',
   '../shared/policy.mjs', '../shared/legacy.mjs'].map(path => digest(readFileSync(new URL(path, import.meta.url)))).join('\n'));
 const git = spawnSync('git', ['rev-parse', 'HEAD'], {
   cwd: fileURLToPath(new URL('.', import.meta.url)), encoding: 'utf8',

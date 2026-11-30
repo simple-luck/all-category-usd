@@ -47,6 +47,7 @@ const lock=new DatabaseSync(join(root,'review-lock.sqlite'));
 lock.exec('BEGIN EXCLUSIVE');
 const roles=['reviewer','skeptic'];
 const checks=['asset_boundary','brand_free','physics','source_claims'];
+const RETRYABLE=new Set(['provider_error','interrupted']);
 const schema={type:'OBJECT',required:['decision','reason','citations','checks'],properties:{
   decision:{type:'STRING',enum:['pass','needs_evidence','needs_changes','policy_conflict']},
   reason:{type:'STRING'},citations:{type:'ARRAY',items:{type:'STRING'}},
@@ -142,7 +143,10 @@ try{
       const opinions={};
       for(const role of roles){
         const cached=prior.get(key,role);
-        if(cached){opinions[role]=JSON.parse(cached.result);continue;}
+        if(cached){
+          const value=JSON.parse(cached.result);
+          if(!RETRYABLE.has(value.decision)){opinions[role]=value;continue;}
+        }
         if(used+sent>=cap)break;
         sent++;
         save.run(key,role,json({decision:'interrupted',reason:'请求已预留，返回未落账'}));
@@ -175,6 +179,7 @@ try{
       }
       if(values.some(value=>value.decision==='policy_conflict')){receipt.status='policy_conflict';break;}
       if(values.some(value=>value.decision==='needs_changes')){receipt.status='needs_revision';break;}
+      if(values.some(value=>RETRYABLE.has(value.decision))){receipt.status='pending_retry';break;}
       receipt.status=values.length<2?'pending_budget':'pending_review';
       if(o.prefetch||round!==0||!values.some(value=>value.decision==='needs_evidence'))break;
       for(const addition of supplied) {

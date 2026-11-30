@@ -1,5 +1,4 @@
 import { createHash } from 'node:crypto';
-import { setGlobalProxyFromEnv } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,10 +6,11 @@ import { spawnSync } from 'node:child_process';
 import { parseArgs } from 'node:util';
 import { DatabaseSync } from 'node:sqlite';
 import { check } from '../shared/legacy.mjs';
+import { applyWithFallback } from '../shared/network.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const { values: opts } = parseArgs({ options: {
-  setup: { type: 'string' }, state: { type: 'string' }, open: { type: 'boolean' },
+  setup: { type: 'string' }, state: { type: 'string' }, open: { type: 'boolean' }, 'require-proxy': { type: 'boolean' },
 }});
 const pointer = resolve(opts.state ?? join(here, '../../data/backups/production-current.json'));
 const read = path => JSON.parse(readFileSync(path, 'utf8').replace(/^\uFEFF/, ''));
@@ -29,11 +29,7 @@ const requireText = (value, label) => {
 const setup = resolve(opts.setup ?? read(pointer).setup);
 const cfg = read(setup);
 if (cfg.network_proxy) {
-  const proxy = new URL(cfg.network_proxy);
-  check(proxy.protocol === 'http:' && proxy.hostname === '127.0.0.1' && proxy.port &&
-    !proxy.username && !proxy.password && proxy.pathname === '/', '仅支持本机代理地址');
-  process.env.HTTPS_PROXY = proxy.origin;
-  setGlobalProxyFromEnv();
+  await applyWithFallback(cfg.network_proxy, { required: Boolean(opts['require-proxy']) });
 }
 const parent = resolve(requireText(cfg.parent, '原批次目录'));
 const root = resolve(requireText(cfg.output, '复审输出目录'));

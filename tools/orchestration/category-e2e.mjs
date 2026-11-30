@@ -1,6 +1,5 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, realpathSync, renameSync, writeFileSync } from 'node:fs';
-import { setGlobalProxyFromEnv } from 'node:http';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
@@ -8,13 +7,14 @@ import { spawnSync } from 'node:child_process';
 import { createInterface } from 'node:readline/promises';
 import { DatabaseSync } from 'node:sqlite';
 import { check, get, open, rows, rule } from '../shared/legacy.mjs';
+import { applyWithFallback } from '../shared/network.mjs';
 import { current } from '../shared/policy.mjs';
 import { addSpec, review } from '../shared/review.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const { values: opts, positionals } = parseArgs({ allowPositionals: true, options: {
   registry: { type: 'string' }, 'replay-cache': { type: 'string' }, 'stop-after': { type: 'string' },
-  open: { type: 'boolean' },
+  open: { type: 'boolean' }, 'require-proxy': { type: 'boolean' },
 }});
 if (!positionals.length && process.stdin.isTTY) {
   const input = createInterface({ input:process.stdin, output:process.stdout });
@@ -33,7 +33,9 @@ function write(path, value) {
   renameSync(temp, path);
 }
 const registry = read(opts.registry ?? join(here, '../../data/backups/production-profiles.json'));
-const sourcePath = realpathSync(registry.source_db);
+const repoBase = join(here, '..', '..');
+const fromBase = path => resolve(repoBase, path);
+const sourcePath = realpathSync(fromBase(registry.source_db));
 const sourceSnapshot = () => hash(json([hash(readFileSync(sourcePath)),
   existsSync(sourcePath+'-wal') ? hash(readFileSync(sourcePath+'-wal')) : null]));
 const baseline = sourceSnapshot();
@@ -50,18 +52,13 @@ try {
 
 const profile = registry.categories?.[category.id];
 check(profile, '目录 '+category.id+' 缺少官方发现来源配置，请先登记该类的公开资料入口');
-const config = read(profile.discovery);
+const config = read(fromBase(profile.discovery));
 check(config.category === category.id, '目录与发现配置不匹配');
-const adapter = read(profile.research);
-const recipes = profile.evidence ? read(profile.evidence) : [];
+const adapter = read(fromBase(profile.research));
+const recipes = profile.evidence ? read(fromBase(profile.evidence)) : [];
 check(Array.isArray(recipes) && Array.isArray(adapter.jobs), '本地资料配置不完整');
 if (registry.network_proxy) {
-  const proxy = new URL(registry.network_proxy);
-  check(proxy.protocol === 'http:' && proxy.hostname === '127.0.0.1' && proxy.port &&
-    !proxy.username && !proxy.password && proxy.pathname === '/', '仅支持本机代理');
-  process.env.HTTPS_PROXY = proxy.origin;
-  setGlobalProxyFromEnv();
-  process.env.NODE_USE_ENV_PROXY = '1';
+  await applyWithFallback(registry.network_proxy, { required: Boolean(opts['require-proxy']) });
 }
 const versions = ['category-e2e.mjs','../discovery/category-batch.mjs','../evidence/research-identity.mjs','../generation/generate-spec.mjs',
   '../shared/review.mjs','../shared/delivery.mjs','../shared/policy.mjs','../shared/spec-modeling.mjs','../templates/spec_template.md'];
@@ -84,8 +81,8 @@ function execute(script, args) {
   const child = spawnSync(process.execPath, [join(here,script), ...args], {
     encoding: 'utf8', maxBuffer: 8*1024*1024,
   });
-  check(child.status === 0, child.stderr || child.stdout || child.error?.message || script+' 执行失败');
-  return JSON.parse(child.stdout);
+  check(child.status === 0, `子进程 ${script} 退出码 ${child.status}\n${(child.stderr || child.stdout || child.error?.message || '').slice(-1500)}`);
+  return JSON.parse(child.stdout.replace(/^(?:\(node:\d+\).*\n|\(Use \`node --trace-warnings.*\n)+/gm, '').trim());
 }
 const discoverArgs = ['--source-db',sourcePath,'--config',profile.discovery];
 try {
