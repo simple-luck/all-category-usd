@@ -1,0 +1,71 @@
+[
+  {
+    "subject": "category",
+    "id": "C1364",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1347",
+    "delivery_category": "sunglasses",
+    "definition_in": "用于遮挡强光的完整日用太阳镜，由镜架和遮光镜片组成。",
+    "definition_out": "单独镜片、眼镜盒、防飞溅护目镜和以视力矫正为主的普通眼镜另审。",
+    "reason": "400 节点审核后按 B-1 对照厂商实物与树上相邻类。https://www.ray-ban.com/usa/sunglasses/RB2140-UNISEX-062-original-wayfarer-classic-black/805289126577"
+  },
+  {
+    "subject": "category",
+    "id": "C428",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C100",
+    "delivery_category": "wok",
+    "definition_in": "供炉灶使用，具有较深锅身、适合翻炒的完整炒锅。",
+    "definition_out": "独立锅盖、独立锅铲、自带电热源的电锅和主用于浅煎的平底锅分别审核。",
+    "reason": "400 节点审核后按 B-1 对照厂商实物与树上相邻类。https://www.ikea.com/us/en/cat/woks-20631/"
+  },
+  {
+    "subject": "category",
+    "id": "C781",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C768",
+    "delivery_category": "flowerpot",
+    "definition_in": "用于装载生长介质、直接种植植物的完整花盆。",
+    "definition_out": "把已栽种植物作为完整资产、套在种植盆外的纯装饰套盆、无栽植功能的花瓶和独立托盘逐项核对。",
+    "reason": "400 节点审核后按 B-1 对照厂商实物与树上相邻类。https://www.ikea.com/us/en/p/muskotblomma-plant-pot-with-saucer-indoor-outdoor-terracotta-00454883/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1364",
+    "category_id": "C1364",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q217541",
+    "evidence_label": "sunglasses",
+    "evidence_description": "用于降低进入眼睛光线的太阳镜。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q217541",
+    "reason": "核对 Wikidata 实体和实际产品用途。https://www.ray-ban.com/usa/sunglasses/RB2140-UNISEX-062-original-wayfarer-classic-black/805289126577"
+  },
+  {
+    "subject": "qcode",
+    "id": "C428",
+    "category_id": "C428",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q208364",
+    "evidence_label": "wok",
+    "evidence_description": "用于烹调翻炒的深形炒锅。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q208364",
+    "reason": "核对 Wikidata 实体和实际产品用途。https://www.ikea.com/us/en/cat/woks-20631/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C781",
+    "category_id": "C781",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q869381",
+    "evidence_label": "flowerpot",
+    "evidence_description": "用于栽植植物的盆式容器。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q869381",
+    "reason": "核对 Wikidata 实体和实际产品用途。https://www.ikea.com/us/en/p/muskotblomma-plant-pot-with-saucer-indoor-outdoor-terracotta-00454883/"
+  }
+]

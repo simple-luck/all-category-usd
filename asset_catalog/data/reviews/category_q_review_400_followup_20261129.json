@@ -1,0 +1,45 @@
+[
+  {
+    "subject": "category",
+    "id": "C040",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C002",
+    "definition_in": "面向家养宠物的运输和随人出行器具导航，典型为运输箱和推车。",
+    "definition_out": "长期笼舍归居住用具。柔性携具与牵引器按具体主体和现行刚体范围逐项审核。",
+    "reason": "400 节点运行中按 B-1 独立复核目录、相邻语义和原始资料 https://www.trixie.de/en/dog/transport-travel/transport-boxes"
+  },
+  {
+    "subject": "category",
+    "id": "C045",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "按日常烹饪或食用用途归类的蔬菜导航，保留现有食品子组层级。",
+    "definition_out": "活体植株及独立器具另列。与水果、粮食或调味类交叉的单项不通过本组批准自动归类。",
+    "reason": "400 节点运行中按 B-1 独立复核目录、相邻语义和原始资料 https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_0506.pdf"
+  },
+  {
+    "subject": "category",
+    "id": "C534",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C117",
+    "definition_in": "可独立使用的计算机鼠标，用于手持移动指针并输入点击等操作。",
+    "definition_out": "独立触控板、以固定底座转球为主要控制方式的轨迹球、接收器及替换件另审。",
+    "reason": "400 节点运行中按 B-1 独立复核目录、相邻语义和原始资料 https://www.logitech.com/assets/46011/3/logitech-mouse-m100r-quick-start-guide.pdf",
+    "delivery_category": "computer_mouse"
+  },
+  {
+    "subject": "qcode",
+    "id": "C534",
+    "category_id": "C534",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q7987",
+    "evidence_label": "computer mouse",
+    "evidence_description": "手持操作并控制计算机指针的输入设备。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q7987",
+    "reason": "交付 Q 与批准物品类型和原厂实例对应。"
+  }
+]

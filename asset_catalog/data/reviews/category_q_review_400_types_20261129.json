@@ -1,0 +1,94 @@
+[
+  {
+    "subject": "category",
+    "id": "C064",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C021",
+    "delivery_category": "mechanical_pencil",
+    "definition_in": "有机构可推进或夹持并更换笔芯的完整铅笔。",
+    "definition_out": "固定芯木铅笔、单独的替换笔芯和书写介质另审；机构作为款式依据。",
+    "reason": "按现行 B-1 核对真实运行意见、实物和相邻类别。https://www.pentel.com/collections/pencils/products/sharp-mechanical-drafting-pencil?variant=9085189128239"
+  },
+  {
+    "subject": "category",
+    "id": "C066",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C021",
+    "delivery_category": "highlighter",
+    "definition_in": "用于给已有文字或纸面区域着色标示的完整荧光标记笔。",
+    "definition_out": "普通书写笔、白板笔、单独笔帽与笔头另审；标记效果和笔头形变不代表仿真支持。",
+    "reason": "按现行 B-1 核对真实运行意见、实物和相邻类别。https://www.staedtler.com/intl/en/products/markers/highlighters/textsurfer-classic-364-highlighter-364-c6/"
+  },
+  {
+    "subject": "category",
+    "id": "C403",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C096",
+    "delivery_category": "bookcase",
+    "definition_in": "完整的家用书柜，具有承托和组织书籍的层板，可以开放或带门。",
+    "definition_out": "单独层板、通用储物架、按衣物悬挂设计的主用途衣柜另审。",
+    "reason": "按现行 B-1 核对真实运行意见、实物和相邻类别。https://www.ikea.com/us/en/p/billy-bookcase-white-20522046/"
+  },
+  {
+    "subject": "category",
+    "id": "C1488",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1486",
+    "delivery_category": "metronome",
+    "definition_in": "用于音乐练习计拍的可独立拿放的实体节拍器，包含机械摆式或独立电子式。",
+    "definition_out": "软件、只用于调音的调音器和专用替换部件另审。",
+    "reason": "按现行 B-1 核对真实运行意见、实物和相邻类别。https://www.korg.com/us/products/tuners/ma_2/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C064",
+    "category_id": "C064",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q908237",
+    "evidence_label": "mechanical pencil",
+    "evidence_description": "笔芯由机械结构推进或夹持的铅笔。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q908237",
+    "reason": "Wikidata 条目和可定位的厂商实物概念一致。 https://www.pentel.com/collections/pencils/products/sharp-mechanical-drafting-pencil?variant=9085189128239"
+  },
+  {
+    "subject": "qcode",
+    "id": "C066",
+    "category_id": "C066",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q559350",
+    "evidence_label": "highlighter",
+    "evidence_description": "用于高亮标记文本的笔。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q559350",
+    "reason": "Wikidata 条目和可定位的厂商实物概念一致。 https://www.staedtler.com/intl/en/products/markers/highlighters/textsurfer-classic-364-highlighter-364-c6/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C403",
+    "category_id": "C403",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q215857",
+    "evidence_label": "bookcase",
+    "evidence_description": "用于储放书籍的层板式家具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q215857",
+    "reason": "Wikidata 条目和可定位的厂商实物概念一致。 https://www.ikea.com/us/en/p/billy-bookcase-white-20522046/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1488",
+    "category_id": "C1488",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q156424",
+    "evidence_label": "metronome",
+    "evidence_description": "给出规则节拍的实体节拍器。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q156424",
+    "reason": "Wikidata 条目和可定位的厂商实物概念一致。 https://www.korg.com/us/products/tuners/ma_2/"
+  }
+]

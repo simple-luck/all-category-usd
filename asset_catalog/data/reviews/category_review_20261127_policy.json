@@ -1,0 +1,54 @@
+[
+  {
+    "subject": "category",
+    "id": "C075",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C038",
+    "delivery_category": "pet_toy_ball",
+    "definition_in": "单独滚动、追逐或拨动且没有专门漏食机构的宠物球玩具。",
+    "definition_out": "专门漏食的球归 C078。需要配套轨道才能构成独立用途的球随主体。材质和具体交互另做逐款范围核验。",
+    "reason": "2026-11-27 负责人批准生产口径。参见 DECISIONS.md 与原厂实物 https://www.trixie.de/en/productworld/dog/toys/latex-rubber-toys/light-amp-strong-bubble-ball-1001435585-1001605351?itemNo=33431"
+  },
+  {
+    "subject": "category",
+    "id": "C078",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C038",
+    "delivery_category": "pet_treat_dispensing_toy",
+    "definition_in": "具有专门出料口或释放结构、通过宠物操作放出食物的完整互动玩具，含滚动漏食球。",
+    "definition_out": "普通无漏食机构的球归 C075。球形只作属性，每个实物只计一次。普通食盆和以定时供食为主要用途的设备另审。",
+    "reason": "2026-11-27 负责人批准生产口径。参见 DECISIONS.md 与原厂实物 https://www.trixie.de/en/productworld/cat/toys-for-cats/intelligence-activity-toys/snack-ball-for-cats-with-adjustable-opening-1001435837-1001446205?itemNo=41362"
+  },
+  {
+    "subject": "category",
+    "id": "C187",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C037",
+    "delivery_category": "pet_food_bowl",
+    "definition_in": "专为宠物直接进食设计的完整食盆，涵盖普通敞口、可核验慢食或防滑结构。",
+    "definition_out": "通用餐桌碗 C450、主动供水或自动出料整机、专用替换盆另审。",
+    "reason": "2026-11-27 负责人批准生产口径。参见 DECISIONS.md 与原厂实物 https://www.trixie.de/en/dog/bowls-water-bottles"
+  },
+  {
+    "subject": "category",
+    "id": "C070",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C021",
+    "delivery_category": "ink_brush",
+    "definition_in": "以柔性毛束作为笔头、用于传统书写或绘画的毛笔。具有经核验的刚性可抓持主体时，可按刚体抓取、搬运、放置和相应接触审查。",
+    "definition_out": "无稳定刚质主体的对象另审。书写、毛束形变和墨迹表现超出刚体拿放交付范围。",
+    "reason": "2026-11-27 负责人批准生产口径。参见 DECISIONS.md 与原厂实物 https://order.kuretake.co.jp/products/detail/2349"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C187",
+    "decision": "approved",
+    "action": "keep",
+    "target": "C187",
+    "reason": "2026-11-27 负责人决定保留 C187 独立物品类型，本事件替代历史审核 39 的 C187 → C450 归并。"
+  }
+]

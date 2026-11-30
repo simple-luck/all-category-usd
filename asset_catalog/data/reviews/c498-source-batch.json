@@ -1,0 +1,40 @@
+{
+  "category": "C498",
+  "catalogs": [
+    {
+      "url": "https://fellowproducts.com/collections/kettles",
+      "products": [
+        {
+          "slug": "clyde-electric-kettle",
+          "mode": "variants"
+        },
+        {
+          "slug": "corvo-ekg",
+          "mode": "variants"
+        },
+        {
+          "slug": "stagg-ekg-electric-pour-over-kettle",
+          "mode": "base"
+        },
+        {
+          "slug": "the-kettle-matcha-kit",
+          "mode": "base"
+        },
+        {
+          "slug": "stagg",
+          "mode": "base"
+        }
+      ]
+    },
+    {
+      "url": "https://bonavita.co/collections/kettles",
+      "redirect_hosts": [
+        "www.bonavita.co"
+      ],
+      "keywords": [
+        "variable-temperature-kettle"
+      ],
+      "keyword_limit": 2
+    }
+  ]
+}

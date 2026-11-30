@@ -1,0 +1,42 @@
+[
+  {
+    "subject": "category",
+    "id": "C039",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C002",
+    "definition_in": "用于宠物居住、休息、栖息及家庭活动分隔的器具导航，包括犬屋及笼舍。",
+    "definition_out": "宠物本身、喂饮和储粮器具、运输容器另列；专用柔性垫或更换部件逐项审核。",
+    "reason": "400 节点真实 Vertex 审核后按现行 B-1 逐项复核原厂或官方资料。仅批准导航组，子项范围逐项判断。 https://www.trixie.de/en/dog/at-home/dog-kennels"
+  },
+  {
+    "subject": "category",
+    "id": "C044",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "作为日常食物的水果导航，包括作为食物处理的常见鲜果。",
+    "definition_out": "活体植株、果汁、果酱和独立包装按实际资产边界另列；具体款式遵循既有食品刚体例外。",
+    "reason": "400 节点真实 Vertex 审核后按现行 B-1 逐项复核原厂或官方资料。仅批准导航组，子项范围逐项判断。 https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fndds/fndds5_doc.pdf"
+  },
+  {
+    "subject": "category",
+    "id": "C099",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C005",
+    "definition_in": "手动备餐及食材预处理用具导航，典型为砧板、削皮器和手动压碎工具。",
+    "definition_out": "上桌取食器具、主要用途为加热的烹饪容器和以电力执行工作的设备另列；跨用途物品逐项复核。",
+    "reason": "400 节点真实 Vertex 审核后按现行 B-1 逐项复核原厂或官方资料。仅批准导航组，子项范围逐项判断。 https://www.ikea.com/us/en/cat/cooking-baking-utensils-kt002/"
+  },
+  {
+    "subject": "category",
+    "id": "C768",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C013",
+    "definition_in": "用于容纳植物根系及生长介质的种植器具导航，含花盆、育苗容器和种植箱。",
+    "definition_out": "没有种植作用的纯装饰花瓶、独立活体植物及设备内专用替换件分别审核。",
+    "reason": "400 节点真实 Vertex 审核后按现行 B-1 逐项复核原厂或官方资料。仅批准导航组，子项范围逐项判断。 https://www.ikea.com/us/en/cat/outdoor-pots-plants-31787/"
+  }
+]

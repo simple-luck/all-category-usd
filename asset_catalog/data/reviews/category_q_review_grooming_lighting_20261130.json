@@ -1,0 +1,71 @@
+[
+  {
+    "subject": "category",
+    "id": "C619",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C130",
+    "delivery_category": "hair_comb",
+    "definition_in": "用于整理头发、有固定成列齿和可独立手持主体的完整梳子。",
+    "definition_out": "发刷、兽用专具、梳齿配件及与电器一体的梳理头另审。",
+    "reason": "前批真实分类与范围初审意见齐备，结合原厂实物及现有谱系复核。https://kentbrushes.com/products/handmade-169mm-dressing-table-comb-thick-fine-hair-a-5t"
+  },
+  {
+    "subject": "category",
+    "id": "C621",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C130",
+    "delivery_category": "hair_dryer",
+    "definition_in": "使用电动送风干燥或整理头发的完整手持吹风机。",
+    "definition_out": "干手机、固定大型专业设备、独立风嘴另审。",
+    "reason": "前批真实分类与范围初审意见齐备，结合原厂实物及现有谱系复核。https://www.panasonic.com/content/dam/panasonic/ua/uk/PDF/EH-NA65.pdf"
+  },
+  {
+    "subject": "category",
+    "id": "C828",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C777",
+    "delivery_category": "table_lamp",
+    "definition_in": "适合在桌面、床头柜或类似平面独立支撑的完整照明装置。",
+    "definition_out": "吊灯、壁灯、落地灯、替换灯罩或光源另审。",
+    "reason": "前批真实分类与范围初审意见齐备，结合原厂实物及现有谱系复核。https://www.ikea.com/us/en/assembly_instructions/lauters-table-lamp-ash-white__AA-2333672-2-100.pdf"
+  },
+  {
+    "subject": "qcode",
+    "id": "C619",
+    "category_id": "C619",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q23834",
+    "evidence_label": "comb",
+    "evidence_description": "用固定梳齿整理头发的常用工具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q23834",
+    "reason": "Wikidata 实体与原厂实物界定一致。https://kentbrushes.com/products/handmade-169mm-dressing-table-comb-thick-fine-hair-a-5t"
+  },
+  {
+    "subject": "qcode",
+    "id": "C621",
+    "category_id": "C621",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q15004",
+    "evidence_label": "hair dryer",
+    "evidence_description": "通过送风干燥头发的器具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q15004",
+    "reason": "Wikidata 实体与原厂实物界定一致。https://www.panasonic.com/content/dam/panasonic/ua/uk/PDF/EH-NA65.pdf"
+  },
+  {
+    "subject": "qcode",
+    "id": "C828",
+    "category_id": "C828",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q36641511",
+    "evidence_label": "table lamp",
+    "evidence_description": "适合摆放在桌面或台面上的照明装置。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q36641511",
+    "reason": "Wikidata 实体与原厂实物界定一致。https://www.ikea.com/us/en/assembly_instructions/lauters-table-lamp-ash-white__AA-2333672-2-100.pdf"
+  }
+]

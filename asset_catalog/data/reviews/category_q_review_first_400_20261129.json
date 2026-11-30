@@ -1,0 +1,48 @@
+[
+  {
+    "subject": "category",
+    "id": "C031",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C001",
+    "delivery_category": "pencil_sharpener",
+    "definition_in": "独立的手动或电动削笔器，主要用于修整铅笔笔尖；按结构区分款式。",
+    "definition_out": "磨刀器、独立刀片及专用替换件另审。仿真范围逐款核对。",
+    "reason": "400 批次样本。原厂产品、现有谱系和相邻类别逐项核对 https://www.staedtler.com/uk/en/products/pencils-and-accessories/sharpeners/staedtler-510-10-metal-sharpener-510-10/"
+  },
+  {
+    "subject": "category",
+    "id": "C533",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C117",
+    "delivery_category": "computer_keyboard",
+    "definition_in": "用于向计算机输入的独立普通键盘，含有线、无线以及不同物理键结构的型号。",
+    "definition_out": "电子键盘乐器 C984、整机内置键盘及各类专用替换键帽另审。",
+    "reason": "400 批次样本。原厂产品、现有谱系和相邻类别逐项核对 https://www.logitech.com/en-gb/shop/p/k120-usb-standard-computer.920-002482"
+  },
+  {
+    "subject": "qcode",
+    "id": "C031",
+    "category_id": "C031",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q193811",
+    "evidence_label": "pencil sharpener",
+    "evidence_description": "削铅笔笔尖的器具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q193811",
+    "reason": "Wikidata 概念及原厂实物语义相符 https://www.staedtler.com/uk/en/products/pencils-and-accessories/sharpeners/staedtler-510-10-metal-sharpener-510-10/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C533",
+    "category_id": "C533",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q250",
+    "evidence_label": "computer keyboard",
+    "evidence_description": "计算机输入外设。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q250",
+    "reason": "Wikidata 概念及原厂实物语义相符 https://www.logitech.com/en-gb/shop/p/k120-usb-standard-computer.920-002482"
+  }
+]

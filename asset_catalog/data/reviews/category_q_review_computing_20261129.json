@@ -1,0 +1,117 @@
+[
+  {
+    "subject": "category",
+    "id": "C529",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C116",
+    "delivery_category": "desktop_computer",
+    "definition_in": "用于固定工作位的完整个人计算设备，具有独立主机或一体式机壳，面向桌面操作。",
+    "definition_out": "笔记本、平板、服务器、外接显示器和裸机箱等组件分别审核。",
+    "reason": "前批 400 节点三角色一致保留且范围纳入，逐项核对现有谱系、原厂实物结构和用途。https://psref.lenovo.com/syspool/Sys/PDF/datasheet/ThinkCentre_M75s_SFF_datasheet_EN.pdf"
+  },
+  {
+    "subject": "category",
+    "id": "C530",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C116",
+    "delivery_category": "laptop",
+    "definition_in": "可便携使用、显示屏与键盘集成于同一主体，通常可开合的完整个人电脑。",
+    "definition_out": "分离销售的键盘、纯触屏平板及固定使用台式主机另审。",
+    "reason": "前批 400 节点三角色一致保留且范围纳入，逐项核对现有谱系、原厂实物结构和用途。https://psref.lenovo.com/product/ThinkPad/ThinkPad_T14_Gen_1_Intel?tab=spec"
+  },
+  {
+    "subject": "category",
+    "id": "C531",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C116",
+    "delivery_category": "tablet_computer",
+    "definition_in": "以平板形刚性机身和集成触屏作为主要交互界面的便携计算设备。",
+    "definition_out": "笔记本电脑、手机、仅作外部输入的数位板和独立键盘另审。",
+    "reason": "前批 400 节点三角色一致保留且范围纳入，逐项核对现有谱系、原厂实物结构和用途。https://news.samsung.com/global/samsung-galaxy-tab-s9-sets-the-new-standard-to-bring-galaxys-premium-experience-to-a-tablet"
+  },
+  {
+    "subject": "category",
+    "id": "C535",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C117",
+    "delivery_category": "computer_monitor",
+    "definition_in": "接收外部计算设备视频信号、提供可视输出的独立电脑显示器。",
+    "definition_out": "电视、显示模组、独立支架及一体机内置屏另审。",
+    "reason": "前批 400 节点三角色一致保留且范围纳入，逐项核对现有谱系、原厂实物结构和用途。https://www.dell.com/en-us/shop/dell-pro-24-plus-monitor-p2425h/apd/210-bmgh/monitors-monitor-accessories"
+  },
+  {
+    "subject": "category",
+    "id": "C536",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C117",
+    "delivery_category": "trackball",
+    "definition_in": "通过在基本固定的壳体内手动滚动外露球体控制指针的完整输入设备。",
+    "definition_out": "普通鼠标、触控板、替换球、集成于其他主体的轨迹球子部件另审。",
+    "reason": "前批 400 节点三角色一致保留且范围纳入，逐项核对现有谱系、原厂实物结构和用途。https://www.logitech.com/blog/2024/09/13/work-in-your-comfort-zone-with-logitechs-upgraded-wireless-trackballs/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C529",
+    "category_id": "C529",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q56155",
+    "evidence_label": "desktop computer",
+    "evidence_description": "用于固定位置的台式个人计算机。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q56155",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://psref.lenovo.com/syspool/Sys/PDF/datasheet/ThinkCentre_M75s_SFF_datasheet_EN.pdf"
+  },
+  {
+    "subject": "qcode",
+    "id": "C530",
+    "category_id": "C530",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q3962",
+    "evidence_label": "laptop",
+    "evidence_description": "集成显示和输入机构的便携计算机。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q3962",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://psref.lenovo.com/product/ThinkPad/ThinkPad_T14_Gen_1_Intel?tab=spec"
+  },
+  {
+    "subject": "qcode",
+    "id": "C531",
+    "category_id": "C531",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q155972",
+    "evidence_label": "tablet computer",
+    "evidence_description": "以触屏为主要用户界面的平板计算机。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q155972",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://news.samsung.com/global/samsung-galaxy-tab-s9-sets-the-new-standard-to-bring-galaxys-premium-experience-to-a-tablet"
+  },
+  {
+    "subject": "qcode",
+    "id": "C535",
+    "category_id": "C535",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q5290",
+    "evidence_label": "computer monitor",
+    "evidence_description": "用于显示计算机输出的独立设备。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q5290",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.dell.com/en-us/shop/dell-pro-24-plus-monitor-p2425h/apd/210-bmgh/monitors-monitor-accessories"
+  },
+  {
+    "subject": "qcode",
+    "id": "C536",
+    "category_id": "C536",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q20140",
+    "evidence_label": "trackball",
+    "evidence_description": "由用户旋转外露球控制指针的输入设备。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q20140",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.logitech.com/blog/2024/09/13/work-in-your-comfort-zone-with-logitechs-upgraded-wireless-trackballs/"
+  }
+]

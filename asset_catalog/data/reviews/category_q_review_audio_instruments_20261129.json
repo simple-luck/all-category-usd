@@ -1,0 +1,94 @@
+[
+  {
+    "subject": "category",
+    "id": "C548",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C118",
+    "delivery_category": "headphones",
+    "definition_in": "佩戴于头或耳部、面向个人聆听的完整耳机，具有可单独建模的刚性换能器外壳。",
+    "definition_out": "独立音箱、助听器和替换耳垫、线缆另审。柔性附件形变需按适用规则判断。",
+    "reason": "余下目录 Vertex run 具有分类、范围意见，逐项核对现有谱系、原厂实物结构和用途。https://pro.sony/support/res/manuals/5024/9f6330320ece5ab8201bda250dd53ce5/50244182M.pdf"
+  },
+  {
+    "subject": "category",
+    "id": "C977",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C945",
+    "delivery_category": "trumpet",
+    "definition_in": "由吹嘴、刚性管体和扩口组成，以唇振发声的完整小号。阀式款可核对阀杆行程。",
+    "definition_out": "长号、圆号、作为附件的吹嘴及独立消音器另审。",
+    "reason": "余下目录 Vertex run 具有分类、范围意见，逐项核对现有谱系、原厂实物结构和用途。https://usa.yamaha.com/musical-instruments/brass-woodwinds/products/trumpets/bb-trumpets/ytr-2330/"
+  },
+  {
+    "subject": "category",
+    "id": "C978",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C945",
+    "delivery_category": "trombone",
+    "definition_in": "由杯状吹嘴、管体和喇叭口组成的完整长号，通常以长滑管改变有效管长。",
+    "definition_out": "小号、独立滑管、吹嘴和消音器另审。",
+    "reason": "余下目录 Vertex run 具有分类、范围意见，逐项核对现有谱系、原厂实物结构和用途。https://usa.yamaha.com/products/musical_instruments/winds/trombones/ysl-354/specs.html"
+  },
+  {
+    "subject": "category",
+    "id": "C990",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C947",
+    "delivery_category": "xylophone",
+    "definition_in": "将成列调音刚性音条架在框体上并用槌敲击的木琴类完整乐器。",
+    "definition_out": "颤音琴、金属钟琴、独立槌和替换音条另审。",
+    "reason": "余下目录 Vertex run 具有分类、范围意见，逐项核对现有谱系、原厂实物结构和用途。https://usa.yamaha.com/products/musical_instruments/percussion/xylophones/yx-135/specs.html"
+  },
+  {
+    "subject": "qcode",
+    "id": "C548",
+    "category_id": "C548",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q186819",
+    "evidence_label": "headphone",
+    "evidence_description": "佩戴于耳部进行个人聆听的设备。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q186819",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://pro.sony/support/res/manuals/5024/9f6330320ece5ab8201bda250dd53ce5/50244182M.pdf"
+  },
+  {
+    "subject": "qcode",
+    "id": "C977",
+    "category_id": "C977",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q8338",
+    "evidence_label": "trumpet",
+    "evidence_description": "铜管乐器小号。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q8338",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://usa.yamaha.com/musical-instruments/brass-woodwinds/products/trumpets/bb-trumpets/ytr-2330/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C978",
+    "category_id": "C978",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q8350",
+    "evidence_label": "trombone",
+    "evidence_description": "通常借助伸缩滑管改变有效管长的长号。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q8350",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://usa.yamaha.com/products/musical_instruments/winds/trombones/ysl-354/specs.html"
+  },
+  {
+    "subject": "qcode",
+    "id": "C990",
+    "category_id": "C990",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q165666",
+    "evidence_label": "xylophone",
+    "evidence_description": "以木制或替代材质的成列调音音条敲击发声的木琴。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q165666",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://usa.yamaha.com/products/musical_instruments/percussion/xylophones/yx-135/specs.html"
+  }
+]

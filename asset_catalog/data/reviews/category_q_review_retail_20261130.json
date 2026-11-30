@@ -1,0 +1,36 @@
+[
+  {
+    "subject": "category",
+    "id": "C882",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C855",
+    "delivery_category": "barcode_reader",
+    "definition_in": "能够独立作为整机读取条码并输出数据的通用条码扫描器，典型应用为商店结账。",
+    "definition_out": "集成于收银机的元件、流水线专用设备、无专用扫描硬件的手机软件和独立配件另审。",
+    "reason": "真实初审认可分类，原厂使用与外形证据支持普通商店设备范围，带来源复审返回 in_scope。https://www.zebra.com/us/en/products/scanners/general-purpose-handheld-scanners/ds2200-series/ds2208.html"
+  },
+  {
+    "subject": "category",
+    "id": "C884",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C855",
+    "delivery_category": "retail_banknote_detector",
+    "definition_in": "以鉴别纸币为主功能、有独立刚性外壳和操作位、可在普通商店收银处使用的完整台式验钞装置。",
+    "definition_out": "主要用于批量计数的点钞机、专业金融后台设备、内置检测模块另审。交付 Q 单独复核。",
+    "reason": "原厂实物证实有逐张鉴伪装置，计数设备另有只计数的型号。实际操作和装载结构不同，保留与 C1041 的边界。带来源复审确认日常台式范围。https://www.safescan.com/en-ie/store/counterfeit-detectors/safescan-155-s-counterfeit-detector https://www.safescan.com/en/store/banknote-counters"
+  },
+  {
+    "subject": "qcode",
+    "id": "C882",
+    "category_id": "C882",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q807980",
+    "evidence_label": "barcode reader",
+    "evidence_description": "读取实体条码并输出对应数据的扫描器。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q807980",
+    "reason": "实体识别与完整通用装置的功能一致。https://www.zebra.com/us/en/products/scanners/general-purpose-handheld-scanners/ds2200-series/ds2208.html"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "subject": "category",
+    "id": "C002",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": null,
+    "definition_in": "面向家养伴侣动物的日用器具导航，覆盖喂饮、玩耍、居住、携行及清洁。",
+    "definition_out": "动物本身、宠物食品、专业兽医设备及面向人的通用用品分别审核。",
+    "reason": "B-1 常规审核，仅批准导航组；参照 2026-11-27 负责人决定及现有子类。TRIXIE Dog 目录按喂饮用具和玩具等用途区分。 https://www.trixie.de/en/dog/bowls-water-bottles"
+  },
+  {
+    "subject": "category",
+    "id": "C037",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C002",
+    "definition_in": "用于宠物日常进食、饮水和储粮的完整器具导航，包含食盆、饮水器、喂食器及储粮容器。",
+    "definition_out": "人用餐具、宠物食品和依靠玩耍触发出料的互动玩具另审。",
+    "reason": "B-1 常规审核，仅批准导航组；参照 2026-11-27 负责人决定及现有子类。父级 C002；C187 专用食盆已获批准，Catit 目录区分饮水器、储粮和玩具。 https://www.catit.com/products/toys/"
+  },
+  {
+    "subject": "category",
+    "id": "C038",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C002",
+    "definition_in": "以宠物玩耍、追逐或互动为主要用途的完整日用器具导航。",
+    "definition_out": "以常规喂饮和储粮为主的器具归 C037。普通玩具球与专门漏食玩具按 2026-11-27 规则决定单一主类；子项材料和仿真范围分别审核。",
+    "reason": "B-1 常规审核，仅批准导航组；参照 2026-11-27 负责人决定及现有子类。同一厂商有轨道球等玩法型玩具，另有带可调开口的滚动漏食互动玩具。 https://www.catit.com/products/toys/ https://www.trixie.de/en/productworld/cat/toys-for-cats/intelligence-activity-toys/snack-ball-for-cats-with-adjustable-opening-1001435837-1001446205?itemNo=41362"
+  },
+  {
+    "subject": "qcode",
+    "id": "C070",
+    "category_id": "C070",
+    "qcode": "Q494618",
+    "decision": "approved",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q494618",
+    "evidence_label": "ink brush",
+    "evidence_description": "书法和绘画用的毛笔。",
+    "reason": "毛笔范围依负责人确认，仅以批准的刚体仿真边界审查；Q 是实物类别。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C168",
+    "category_id": "C168",
+    "qcode": "Q489157",
+    "decision": "approved",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q489157",
+    "evidence_label": "stapler",
+    "evidence_description": "用于装订纸张的办公订书机构。",
+    "reason": "Wikidata 用途为纸张装订且列出 stapling；常见的订钉办公订书机符合 C168。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C169",
+    "category_id": "C169",
+    "qcode": "Q183413",
+    "decision": "approved",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q183413",
+    "evidence_label": "hole puncher",
+    "evidence_description": "在纸张上打出规则孔洞的办公工具。",
+    "reason": "Wikidata 标签和释义明确对应办公纸张打孔机。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C479",
+    "category_id": "C479",
+    "qcode": "Q127956",
+    "decision": "approved",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q127956",
+    "evidence_label": "microwave oven",
+    "evidence_description": "家用烹饪设备，以微波加热和烹饪食物。",
+    "reason": "Wikidata 列为家用电器，并明确使用微波，对应批准的家用微波炉。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C486",
+    "category_id": "C486",
+    "qcode": "Q14890",
+    "decision": "approved",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q14890",
+    "evidence_label": "toaster",
+    "evidence_description": "用于烘烤面包的家用小电器。",
+    "reason": "Wikidata 标签和家电属性对应烘烤面包片的烤面包机；其他通用烤箱仍按目录边界分列。"
+  }
+]

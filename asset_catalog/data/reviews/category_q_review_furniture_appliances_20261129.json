@@ -1,0 +1,70 @@
+[
+  {
+    "subject": "category",
+    "id": "C378",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C092",
+    "delivery_category": "side_table",
+    "definition_in": "通常置于沙发或座椅近旁、用来承托随手物件且可独立摆放的小型边桌。",
+    "definition_out": "床桌、摆在主要座位前的大型茶几、固定于其他家具的附板另审。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.ikea.com/gb/en/p/lack-side-table-white-30449908/"
+  },
+  {
+    "subject": "category",
+    "id": "C400",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C096",
+    "delivery_category": "wardrobe",
+    "definition_in": "有独立刚性柜体，具挂衣杆或叠衣空间，用于存放衣物的完整衣柜。",
+    "definition_out": "建筑壁橱、开放衣架、以抽屉为主的斗柜和单独五金另审。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.ikea.com/gb/en/p/kleppstad-wardrobe-with-2-doors-white-80437234/"
+  },
+  {
+    "subject": "category",
+    "id": "C480",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C108",
+    "delivery_category": "electric_oven",
+    "definition_in": "以电加热，在独立封闭腔体内烘烤食材的完整家用电烤箱。",
+    "definition_out": "微波炉、以快速热风循环为主的空气炸锅、烤面包机及集成灶另审。交付 Q 单独复核。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.geappliances.com/appliance/GE-24-Electric-Single-Self-Cleaning-Wall-Oven-JRP20BJBB"
+  },
+  {
+    "subject": "category",
+    "id": "C497",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C109",
+    "delivery_category": "electric_juicer",
+    "definition_in": "由电机驱动，用于从果蔬中提取汁液的完整榨汁机，通常有汁液与渣的分离结构。",
+    "definition_out": "手动榨汁器、以混合或粉碎为主且无分离设计的搅拌机及单独滤网等配件另审。交付 Q 单独复核。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.philips.com/c-p/HR1861_03/aluminium-collection-juicer/overview"
+  },
+  {
+    "subject": "qcode",
+    "id": "C378",
+    "category_id": "C378",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q65791322",
+    "evidence_label": "end table",
+    "evidence_description": "靠近座椅或沙发使用的低桌。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q65791322",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.ikea.com/gb/en/p/lack-side-table-white-30449908/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C400",
+    "category_id": "C400",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q106106",
+    "evidence_label": "wardrobe",
+    "evidence_description": "以衣物收纳为主要用途的柜。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q106106",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.ikea.com/gb/en/p/kleppstad-wardrobe-with-2-doors-white-80437234/"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "subject": "category",
+    "id": "C1211",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1210",
+    "delivery_category": "abacus",
+    "definition_in": "由框架和可沿杆或槽移位的算珠组成，用于计算或算术教学的完整算盘。",
+    "definition_out": "单独算珠、电子计算器、仅用于珠子玩耍的玩具逐项另审。",
+    "reason": "前批 400 节点已完成三角色分类和范围，逐项核对独立实物、现有谱系和对应目录。https://www.americanhistory.si.edu/collections/object/nmah_1694308"
+  },
+  {
+    "subject": "category",
+    "id": "C866",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C851",
+    "delivery_category": "bicycle",
+    "definition_in": "以人力脚踏驱动、用于日常骑行的完整两轮自行车。",
+    "definition_out": "电助力自行车、脚踏三轮车、无踏板平衡车和单独替换件分别审核。",
+    "reason": "前批 400 节点已完成三角色分类和范围，逐项核对独立实物、现有谱系和对应目录。https://www.trekbikes.com/us/en_US/bikes/hybrid-bikes/active-fitness-bikes/fx/f/F421/fx-1/57134/5336622/"
+  },
+  {
+    "subject": "category",
+    "id": "C998",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C949",
+    "delivery_category": "compact_cassette",
+    "definition_in": "有独立硬壳及内置卷盘的日常紧凑盒式录音磁带。",
+    "definition_out": "录像带、微型磁带、无壳卷盘及录放机另审。仿真限于外壳拿放、装入等适用的刚体交互。",
+    "reason": "前批 400 节点已完成三角色分类和范围，逐项核对独立实物、现有谱系和对应目录。https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-03.html"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1211",
+    "category_id": "C1211",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q12806",
+    "evidence_label": "abacus",
+    "evidence_description": "借助可移动珠子等计数件进行计算的工具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q12806",
+    "reason": "原厂或机构原始材料及 Wikidata 实体复核符合目录口径。https://www.americanhistory.si.edu/collections/object/nmah_1694308"
+  },
+  {
+    "subject": "qcode",
+    "id": "C866",
+    "category_id": "C866",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q11442",
+    "evidence_label": "bicycle",
+    "evidence_description": "人力脚踏的两轮自行车。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q11442",
+    "reason": "原厂或机构原始材料及 Wikidata 实体复核符合目录口径。https://www.trekbikes.com/us/en_US/bikes/hybrid-bikes/active-fitness-bikes/fx/f/F421/fx-1/57134/5336622/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C998",
+    "category_id": "C998",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q149757",
+    "evidence_label": "compact cassette",
+    "evidence_description": "常见的紧凑盒式音频磁带。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q149757",
+    "reason": "原厂或机构原始材料及 Wikidata 实体复核符合目录口径。https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-03.html"
+  }
+]

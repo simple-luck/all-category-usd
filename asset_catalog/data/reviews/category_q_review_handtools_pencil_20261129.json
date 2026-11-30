@@ -1,0 +1,93 @@
+[
+  {
+    "subject": "category",
+    "id": "C063",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C021",
+    "delivery_category": "fixed_core_graphite_pencil",
+    "definition_in": "由刚性外壳固定石墨芯、靠削切等方式露芯的完整铅笔。",
+    "definition_out": "活动推进芯机构、彩色铅笔、单独替换铅芯另审。仿真覆盖可核对的刚体拿放。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.staedtler.com/intl/en/products/pencils-and-accessories/graphite-pencils/noris-120-graphite-pencil-m120/"
+  },
+  {
+    "subject": "category",
+    "id": "C721",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C147",
+    "delivery_category": "hand_hammer",
+    "definition_in": "以手柄带动硬质锤头，用于敲击、装配等操作的完整手持锤。",
+    "definition_out": "电动冲击工具、锤头配件另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.stanleytools.com/product/51-508/20-oz567g-xl-curve-claw-fiberglass-hammer"
+  },
+  {
+    "subject": "category",
+    "id": "C722",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C147",
+    "delivery_category": "manual_screwdriver",
+    "definition_in": "以手柄和杆头直接传递扭矩，手动旋转匹配的螺钉槽形的完整螺丝刀。",
+    "definition_out": "电动起子、独立替换批头、纯装饰套件另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://digicat.wiha.com/int/en/tools/screwdrivers/mechanic-s-screwdrivers/softfinish/slotted/screwdriver-softfinish/26965"
+  },
+  {
+    "subject": "category",
+    "id": "C723",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C147",
+    "delivery_category": "hand_wrench",
+    "definition_in": "通过开口、环口或可调卡口咬合紧固件并手动施加扭矩的完整扳手。",
+    "definition_out": "螺丝刀、钳子、独立替换配件另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.bahco.com/nz_en/products/wrenches/adjustable-wrenches.html"
+  },
+  {
+    "subject": "category",
+    "id": "C724",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C147",
+    "delivery_category": "hand_pliers",
+    "definition_in": "以枢接手柄带动对合钳口夹持、弯折或切断物件的完整通用手钳。",
+    "definition_out": "定形压接、专门的剥线和皮带打孔工具按各自用途另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.knipex.com/needle-nose-combination-pliers-185-mm-08-2x-185"
+  },
+  {
+    "subject": "qcode",
+    "id": "C721",
+    "category_id": "C721",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q25294",
+    "evidence_label": "hammer",
+    "evidence_description": "通过手柄驱动锤头敲击的手工工具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q25294",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.stanleytools.com/product/51-508/20-oz567g-xl-curve-claw-fiberglass-hammer"
+  },
+  {
+    "subject": "qcode",
+    "id": "C722",
+    "category_id": "C722",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q161071",
+    "evidence_label": "screwdriver",
+    "evidence_description": "通过匹配螺钉头部槽形施加旋转的工具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q161071",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://digicat.wiha.com/int/en/tools/screwdrivers/mechanic-s-screwdrivers/softfinish/slotted/screwdriver-softfinish/26965"
+  },
+  {
+    "subject": "qcode",
+    "id": "C723",
+    "category_id": "C723",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q154411",
+    "evidence_label": "wrench",
+    "evidence_description": "用于给紧固件施加转矩的扳手。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q154411",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.bahco.com/nz_en/products/wrenches/adjustable-wrenches.html"
+  }
+]

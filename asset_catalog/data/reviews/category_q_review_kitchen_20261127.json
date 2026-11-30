@@ -1,0 +1,111 @@
+[
+  {
+    "subject": "category",
+    "id": "C100",
+    "decision": "approved",
+    "parent_id": "C005",
+    "kind": "group",
+    "definition_in": "以炉灶等外部热源为主的日常烹调器具，包含锅具、炉灶煎板和炉灶烧水壶。",
+    "definition_out": "完整自供电炊具及电热水壶另列；专用锅盖或把手随主体。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://www.ikea.com/us/en/cat/cookware-kt003/"
+  },
+  {
+    "subject": "category",
+    "id": "C101",
+    "decision": "approved",
+    "parent_id": "C005",
+    "kind": "group",
+    "definition_in": "用于烘焙配料准备、成型、盛装或冷却的日常器具导航。",
+    "definition_out": "完整电烤箱、面包机等电器另列；柔性模具的范围和交互逐款判断。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://www.ikea.com/us/en/cat/cookware-tableware-kt001/"
+  },
+  {
+    "subject": "category",
+    "id": "C104",
+    "decision": "approved",
+    "parent_id": "C005",
+    "kind": "group",
+    "definition_in": "餐桌上用于分切、夹取、舀取食物等日常取食器具，以及相关用品的导航。",
+    "definition_out": "备餐主用刀具、盛餐器皿另审；筷架、餐巾环等仅作为导航归属，逐项审查物品边界。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://www.ikea.com/us/en/cat/cookware-tableware-kt001/"
+  },
+  {
+    "subject": "category",
+    "id": "C105",
+    "decision": "approved",
+    "parent_id": "C005",
+    "kind": "group",
+    "definition_in": "供日常直接饮用、分饮或盛放饮料的用具及相关用品导航。",
+    "definition_out": "有独立加热或制备功能的电器另列；包装与可重复使用容器的资产边界分别审查。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://www.ikea.com/us/en/cat/cookware-tableware-kt001/"
+  },
+  {
+    "subject": "category",
+    "id": "C481",
+    "decision": "approved",
+    "parent_id": "C108",
+    "kind": "object_type",
+    "definition_in": "主要用于把生米煮成熟饭的完整家用电器，含有辅助保温或蒸制功能的型号。",
+    "definition_out": "独立内胆、电热饭盒、主要用途为通用压力烹饪的电器另审；复合机按主用途核对。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://www.zojirushi.com/servicesupport/manuals/manual_pdf/ns_wxc.pdf",
+    "delivery_category": "kitchen_appliance"
+  },
+  {
+    "subject": "category",
+    "id": "C485",
+    "decision": "approved",
+    "parent_id": "C108",
+    "kind": "object_type",
+    "definition_in": "在面包桶内对原料完成制面团和烘烤流程的家用电器。",
+    "definition_out": "只烘烤已有面包片的烤面包机 C486、一般烤箱、独立面包桶及刀桨另外审查。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://store.zojirushi.com/collections/breadmakers",
+    "delivery_category": "kitchen_appliance"
+  },
+  {
+    "subject": "category",
+    "id": "C498",
+    "decision": "approved",
+    "parent_id": "C109",
+    "kind": "object_type",
+    "definition_in": "靠自身电热元件加热水并以壶体倾倒出水的完整家用电器。",
+    "definition_out": "使用外部炉灶加热的烧水壶 C1079、主要用途为持续保温和泵送出水的热水瓶、替换底座分别审核。",
+    "reason": "B-1 常规目录审核；保持现有父级。对照相邻用途、批准的上层目录及原厂资料 https://hamiltonbeach.com/electric-kettles",
+    "delivery_category": "kitchen_appliance"
+  },
+  {
+    "subject": "qcode",
+    "id": "C481",
+    "category_id": "C481",
+    "decision": "approved",
+    "qcode": "Q1137500",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q1137500",
+    "evidence_label": "rice cooker",
+    "evidence_description": "家用电动煮饭器具。词条的别名包含 electric rice cookers。",
+    "reason": "B-1 实体语义和原厂用途对照 https://www.zojirushi.com/servicesupport/manuals/manual_pdf/ns_wxc.pdf"
+  },
+  {
+    "subject": "qcode",
+    "id": "C485",
+    "category_id": "C485",
+    "decision": "approved",
+    "qcode": "Q990772",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q990772",
+    "evidence_label": "bread machine",
+    "evidence_description": "家庭烘制面包的专用电器，英文也称 bread maker。",
+    "reason": "B-1 实体语义和原厂用途对照 https://store.zojirushi.com/collections/breadmakers"
+  },
+  {
+    "subject": "qcode",
+    "id": "C498",
+    "category_id": "C498",
+    "decision": "approved",
+    "qcode": "Q1364042",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q1364042",
+    "evidence_label": "electric kettle",
+    "evidence_description": "用于电加热水的壶式电器。",
+    "reason": "B-1 实体语义和原厂用途对照 https://hamiltonbeach.com/electric-kettles"
+  }
+]

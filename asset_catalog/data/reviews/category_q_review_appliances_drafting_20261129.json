@@ -1,0 +1,104 @@
+[
+  {
+    "subject": "category",
+    "id": "C1096",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C108",
+    "delivery_category": "electric_waffle_maker",
+    "definition_in": "用自带电热元件加热对合格纹模盘，烘烤华夫饼的完整家用机器。",
+    "definition_out": "炉灶加热模具、三明治压烤机、替换模盘另审。交付 Q 单独复核。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.cuisinart.com/round-classic-waffle-maker/WMR-CANAS.html"
+  },
+  {
+    "subject": "category",
+    "id": "C1101",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C109",
+    "delivery_category": "electric_coffee_grinder",
+    "definition_in": "以电机驱动磨盘或刀组、用于磨咖啡豆的完整台式机器。",
+    "definition_out": "手摇磨豆机、内置于咖啡机的磨豆模块、通用粉碎器及替换磨盘另审。交付 Q 单独复核。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.baratza.com/en-us/product/encoretm-zcg485"
+  },
+  {
+    "subject": "category",
+    "id": "C174",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C026",
+    "delivery_category": "straight_ruler",
+    "definition_in": "带实际长度刻度和直边的独立刚性直尺，用于直线测量和划线。",
+    "definition_out": "软卷尺、无刻度直边条、三角尺、比例尺和丁字尺另审。交付 Q 单独复核。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.staedtler.com/intl/en/products/technical-drawing-instruments/rulers-set-squares/mars-563-aluminium-ruler-563-30/"
+  },
+  {
+    "subject": "category",
+    "id": "C176",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C026",
+    "delivery_category": "protractor",
+    "definition_in": "具有角度刻度和基准边或刻线，用于直接测量或作图定角的物理量角器。",
+    "definition_out": "直尺、无角度刻度的三角尺、专用医学测角器和手机软件另审。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.staedtler.com/intl/en/products/technical-drawing-instruments/geometry-set/mars-569-geometry-set-569-22/"
+  },
+  {
+    "subject": "category",
+    "id": "C177",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C026",
+    "delivery_category": "drafting_compass",
+    "definition_in": "具有共同调距连接部和双脚，用于作圆、画弧或转移固定间距的绘图圆规。",
+    "definition_out": "测方向的指南针、独立替换针、替换铅芯和适配延长杆另审。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.staedtler.com/uk/en/products/technical-drawing-instruments/compasses/mars-comfort-551-precision-compass-551-01/"
+  },
+  {
+    "subject": "category",
+    "id": "C178",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C026",
+    "delivery_category": "scale_ruler",
+    "definition_in": "实体尺体上有比例换算刻度，用于按固定比例读数和制图的刚性比例尺。",
+    "definition_out": "仅显示实际长度的普通直尺、数字缩放工具和图纸印刷比例条另审。",
+    "reason": "前批 400 节点三角色已完成分类和范围复核，逐项核对现有谱系、原厂实物结构及用途。https://www.staedtler.com/intl/en/products/technical-drawing-instruments/rulers-set-squares/mars-561-reduction-scale-ruler-56198dinbk/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C176",
+    "category_id": "C176",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q204984",
+    "evidence_label": "protractor",
+    "evidence_description": "直接读出或设定角度的量角器。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q204984",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.staedtler.com/intl/en/products/technical-drawing-instruments/geometry-set/mars-569-geometry-set-569-22/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C177",
+    "category_id": "C177",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q103896",
+    "evidence_label": "compass",
+    "evidence_description": "作圆、画弧和传递间距的双脚绘图工具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q103896",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.staedtler.com/uk/en/products/technical-drawing-instruments/compasses/mars-comfort-551-precision-compass-551-01/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C178",
+    "category_id": "C178",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q1257896",
+    "evidence_label": "scale ruler",
+    "evidence_description": "按固定比例量取和换算距离的实体尺。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q1257896",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.staedtler.com/intl/en/products/technical-drawing-instruments/rulers-set-squares/mars-561-reduction-scale-ruler-56198dinbk/"
+  }
+]

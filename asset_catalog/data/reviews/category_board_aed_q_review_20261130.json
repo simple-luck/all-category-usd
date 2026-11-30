@@ -1,0 +1,60 @@
+[
+  {
+    "subject": "category",
+    "id": "C032",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C001",
+    "delivery_category": "whiteboard",
+    "definition_in": "使用可擦记号笔的完整硬质干擦白板，包括桌面或挂墙成品。",
+    "definition_out": "电子交互屏、粉笔黑板、白板贴膜及独立笔擦另审。",
+    "reason": "保留既有文具父组，按书写介质确定用途。原厂实物 https://www.quartet.com/p/dry-erase-boards/whiteboards/classic-duramax-porcelain-dry-erase-boards/"
+  },
+  {
+    "subject": "category",
+    "id": "C033",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C001",
+    "delivery_category": "blackboard",
+    "definition_in": "供粉笔书写且可擦除的完整硬质板，包含黑色或绿色板面。",
+    "definition_out": "干擦记号笔白板、电子交互屏、涂层材料及独立板擦另审。",
+    "reason": "与白板按原厂指定的书写介质区分，尺寸与颜色不决定类目。https://jfe-kenzai.co.jp/en/products/porcelain-enamel-steel-chalkboard/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C032",
+    "category_id": "C032",
+    "decision": "approved",
+    "qcode": "Q16354",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q16354",
+    "evidence_label": "whiteboard",
+    "evidence_description": "surface for nonpermanent markings",
+    "reason": "实体别名明确干擦板，匹配本类原厂实物。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C033",
+    "category_id": "C033",
+    "decision": "approved",
+    "qcode": "Q235585",
+    "relation": "exact",
+    "evidence_url": "https://www.wikidata.org/wiki/Q235585",
+    "evidence_label": "blackboard",
+    "evidence_description": "reusable writing surface",
+    "reason": "实体 chalkboard 别名与原厂粉笔板用途吻合。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1046",
+    "category_id": "C1046",
+    "decision": "approved",
+    "qcode": "Q787407",
+    "relation": "broader",
+    "evidence_url": "https://www.wikidata.org/wiki/Q787407",
+    "evidence_label": "automated external defibrillator",
+    "evidence_description": "Portable electronic device that autonomously identifies certain dangerous heart rhythms.",
+    "reason": "实体涵盖 AED，本类别只收已批准的公共场所可取用完整 AED。FDA 公共场所说明 https://www.fda.gov/consumers/consumer-updates/how-aeds-public-places-can-restart-hearts"
+  }
+]

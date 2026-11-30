@@ -1,0 +1,117 @@
+[
+  {
+    "subject": "category",
+    "id": "C377",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C092",
+    "delivery_category": "coffee_table",
+    "definition_in": "置于主要座位前方、为一个座位区提供低位共享置物面的独立茶几。",
+    "definition_out": "主要置于座位侧方的边桌、专供正餐的餐桌与附装托板另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.ikea.com/gb/en/p/lack-coffee-table-white-90449905/"
+  },
+  {
+    "subject": "category",
+    "id": "C379",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C092",
+    "delivery_category": "dressing_table",
+    "definition_in": "用于梳妆、整理饰物或放置化妆用品的独立台面家具，可有专用收纳或镜面。",
+    "definition_out": "通用书桌及独立化妆镜另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.ikea.com/us/en/p/malm-dressing-table-white-70620346/"
+  },
+  {
+    "subject": "category",
+    "id": "C437",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C101",
+    "delivery_category": "rolling_pin",
+    "definition_in": "以刚性圆柱滚压面团的完整手动擀杖，可带分体手柄或采用一体结构。",
+    "definition_out": "压面机、压花专用模具和独立替换把手另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.oxo.com/shop/kitchenware/tools-gadgets/baking-pastry-tools/non-stick-rolling-pin.html"
+  },
+  {
+    "subject": "category",
+    "id": "C438",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C101",
+    "delivery_category": "measuring_cup",
+    "definition_in": "通过刻度或标定杯容量量取配料体积的完整刚性厨房量杯。",
+    "definition_out": "普通饮水杯、量勺、实验量筒及清单中重复的量杯套装另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://pyrexhome.com/collections/pyrex-all/products/pyrex-smart-essentials-3-piece-glass-prep-set"
+  },
+  {
+    "subject": "category",
+    "id": "C483",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C108",
+    "delivery_category": "air_fryer",
+    "definition_in": "使用高速热空气循环烹制食物、具有便于装取食材的腔体或炸篮的完整家用空气炸锅。",
+    "definition_out": "以油浸为主的电炸锅、一般电烤箱及替换炸篮另审。",
+    "reason": "首批 400 节点三角色分类、范围一致；核对现有谱系、原厂实物结构和用途。https://www.usa.philips.com/c-p/HD9252_91/essential-airfryer"
+  },
+  {
+    "subject": "qcode",
+    "id": "C377",
+    "category_id": "C377",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q2407432",
+    "evidence_label": "coffee table",
+    "evidence_description": "用于座位前方承托饮品等物的小型低桌。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q2407432",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.ikea.com/gb/en/p/lack-coffee-table-white-90449905/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C379",
+    "category_id": "C379",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q2106696",
+    "evidence_label": "dressing table",
+    "evidence_description": "用于梳妆整理的专用桌。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q2106696",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.ikea.com/us/en/p/malm-dressing-table-white-70620346/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C437",
+    "category_id": "C437",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q207763",
+    "evidence_label": "rolling pin",
+    "evidence_description": "通过圆柱表面滚动压平面团的器具。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q207763",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.oxo.com/shop/kitchenware/tools-gadgets/baking-pastry-tools/non-stick-rolling-pin.html"
+  },
+  {
+    "subject": "qcode",
+    "id": "C438",
+    "category_id": "C438",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q907099",
+    "evidence_label": "measuring cup",
+    "evidence_description": "用于量取物料体积的量杯。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q907099",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://pyrexhome.com/collections/pyrex-all/products/pyrex-smart-essentials-3-piece-glass-prep-set"
+  },
+  {
+    "subject": "qcode",
+    "id": "C483",
+    "category_id": "C483",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q17232663",
+    "evidence_label": "air fryer",
+    "evidence_description": "用热风循环替代主要油浸过程的厨房电器。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q17232663",
+    "reason": "原厂材料与 Wikidata 实体均符合目录口径。https://www.usa.philips.com/c-p/HD9252_91/essential-airfryer"
+  }
+]

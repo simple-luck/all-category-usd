@@ -1,0 +1,62 @@
+[
+  {
+    "subject": "category",
+    "id": "C026",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C001",
+    "definition_in": "绘图与图纸测量用文具的导航组，包含普通直尺、比例尺、圆规与量角器。",
+    "definition_out": "书写笔、工程现场专用测量设备及各文具的替换零件另审。",
+    "reason": "三角色分类和范围意见一致，按目录上下位和代表性原厂实物复核导航边界。子项各按 B-1 独立判断。https://www.staedtler.com/intl/en/products/technical-drawing-instruments/geometry-set/"
+  },
+  {
+    "subject": "category",
+    "id": "C096",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C004",
+    "definition_in": "用柜体和内部空间组织物品的日常家具导航组，包含衣柜和书柜等用途明确的类型。",
+    "definition_out": "独立衣架、建筑墙体、临时包装及柜门和门铰组件另审。",
+    "reason": "三角色分类和范围意见一致，按目录上下位和代表性原厂实物复核导航边界。子项各按 B-1 独立判断。https://www.ikea.com/gb/en/p/kleppstad-wardrobe-with-2-doors-white-80437234/"
+  },
+  {
+    "subject": "category",
+    "id": "C118",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C007",
+    "definition_in": "日常捕捉、播放或展示声音和图像的设备导航组，包含电视、音箱和耳机。",
+    "definition_out": "专用于通用计算的整机和电脑外设另列，专业系统及附属零件逐项核。",
+    "reason": "三角色分类和范围意见一致，按目录上下位和代表性原厂实物复核导航边界。子项各按 B-1 独立判断。https://pro.sony/ue_US/products/headphones/mdr-7506"
+  },
+  {
+    "subject": "category",
+    "id": "C147",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C012",
+    "definition_in": "主要靠手力操作、用于常见装配与维修的非电动完整工具导航组，含锤、扳手与螺丝刀。",
+    "definition_out": "电动工具、替换部件、工业固定式设备与专业专用设备逐项核。",
+    "reason": "三角色分类和范围意见一致，按目录上下位和代表性原厂实物复核导航边界。子项各按 B-1 独立判断。https://www.stanleytools.com/en-us/products/hand-tools/hammers"
+  },
+  {
+    "subject": "category",
+    "id": "C945",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C020",
+    "definition_in": "以气流为主要激发方式的完整乐器导航组，含小号、长号及其他气鸣乐器。",
+    "definition_out": "扩音电子设备、独立吹嘴和维护附件不作为此组整机。",
+    "reason": "三角色分类和范围意见一致，按目录上下位和代表性原厂实物复核导航边界。子项各按 B-1 独立判断。https://usa.yamaha.com/musical-instruments/brass-woodwinds/products/trumpets/bb-trumpets/ytr-2330/"
+  },
+  {
+    "subject": "category",
+    "id": "C947",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C020",
+    "definition_in": "以击打、摇动等激发方式为主的完整打击乐器导航组，包括木琴、鼓与三角铁。",
+    "definition_out": "单独鼓槌、琴槌、替换鼓皮和专用支架按附件规则另审。",
+    "reason": "三角色分类和范围意见一致，按目录上下位和代表性原厂实物复核导航边界。子项各按 B-1 独立判断。https://usa.yamaha.com/products/musical_instruments/percussion/xylophones/yx-135/index.html"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "subject": "category",
+    "id": "C1502",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C944",
+    "delivery_category": "ruan",
+    "definition_in": "带近圆形共鸣箱和有品长琴颈、用于弹拨的完整阮乐器。",
+    "definition_out": "月琴、琵琶、独立琴弦或拨片另审。Spec 的刚体交互单独核实，乐弦振动按现行边界处理。",
+    "reason": "余下目录真实分类与范围意见齐备，另核对父类关系和原厂或馆藏实物。https://collections.bowers.org/objects/132013/ruan"
+  },
+  {
+    "subject": "category",
+    "id": "C1539",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C943",
+    "delivery_category": "braille_slate",
+    "definition_in": "独立可拿持、具有点位导向和夹纸结构，用于手工盲文书写的完整刚性写字板。",
+    "definition_out": "电动盲文设备、专用尖笔单独计数和纸张形变另按现行规则核对。交付 Q 单独复核。",
+    "reason": "余下目录真实分类与范围意见齐备，另核对父类关系和原厂或馆藏实物。https://www.aph.org/product/pocket-braille-slate-pins-up-heavyweight-metal-slotted-for-labeling-tape-with-large-handle-stylus/"
+  },
+  {
+    "subject": "category",
+    "id": "C1765",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1423",
+    "delivery_category": "wheel_chock",
+    "definition_in": "用于停放时贴靠轮胎阻止滚动、可独立搬放的便携式刚性轮挡或止退楔。",
+    "definition_out": "随车辆一体的停车制动、永久设施、工业专用设备和替换防滑片另审。",
+    "reason": "余下目录真实分类与范围意见齐备，另核对父类关系和原厂或馆藏实物。https://checkers.justrite.com/everyday-use/truck-wheel-chocks-for-home"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1502",
+    "category_id": "C1502",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q3111551",
+    "evidence_label": "ruan",
+    "evidence_description": "中国传统圆身长颈弹拨乐器。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q3111551",
+    "reason": "原厂或实物馆藏和 Wikidata 条目均支持该类型。https://collections.bowers.org/objects/132013/ruan"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1765",
+    "category_id": "C1765",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q458789",
+    "evidence_label": "wheel chock",
+    "evidence_description": "贴靠车轮以限制滚动的轮挡。",
+    "evidence_url": "https://www.wikidata.org/wiki/Q458789",
+    "reason": "原厂或实物馆藏和 Wikidata 条目均支持该类型。https://checkers.justrite.com/everyday-use/truck-wheel-chocks-for-home"
+  }
+]

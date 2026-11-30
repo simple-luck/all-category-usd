@@ -1,0 +1,404 @@
+[
+  {
+    "subject": "category",
+    "id": "C1625",
+    "decision": "needs_changes",
+    "reason": "负责人 2026-11-30 H01：低用途空唇彩管暂缓独立制作，保留原记录。"
+  },
+  {
+    "subject": "category",
+    "id": "C1330",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1325",
+    "definition_in": "用于寄送卷状或细长物件、含完整封口的独立纸质邮寄筒。",
+    "definition_out": "独立端盖、筒芯、填充物另审。",
+    "reason": "负责人 2026-11-30 H01；以 https://www.uline.com/Product/Detail/S-5816/Kraft-Mailing-Tubes/Kraft-Mailing-Tubes-with-End-Caps-1-1-2-x-36-060-thick 核对。",
+    "delivery_category": "mailing_tube"
+  },
+  {
+    "subject": "category",
+    "id": "C1331",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1325",
+    "definition_in": "组装后可独立装载和寄送物品的瓦楞纸箱，硬挺箱体按刚体表达。",
+    "definition_out": "纸板原料、内衬、标签、折叠或装填状态不独立计数。",
+    "reason": "负责人 2026-11-30 H01；以 https://www.fefco.org/sites/default/files/FEFCO%20Code_WEB_Secured-LR.pdf 核对。",
+    "delivery_category": "corrugated_shipping_box"
+  },
+  {
+    "subject": "category",
+    "id": "C1490",
+    "decision": "rejected",
+    "reason": "负责人 2026-11-30 H02：夹在琴颈上起作用的变调夹按专用附件处理。https://www.jimdunlop.com/new-products-2025/"
+  },
+  {
+    "subject": "category",
+    "id": "C1877",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1486",
+    "definition_in": "戴于手指或手持、以刚性接触改变琴弦有效振动长度的独立滑棒。",
+    "definition_out": "琴颈夹具、替换部件另审。",
+    "reason": "负责人 2026-11-30 H02；以 https://www.jimdunlop.com/glass-heavy-wall-medium-short-slide/ 核对。",
+    "delivery_category": "guitar_slide"
+  },
+  {
+    "subject": "category",
+    "id": "C1878",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1486",
+    "definition_in": "以手柄与可转接头带动弦轴的完整手持卷弦工具。",
+    "definition_out": "内置调音弦轴及替换接头另审。",
+    "reason": "负责人 2026-11-30 H02；以 https://www.daddario.com/en-ca/collections/guitar-accessories/products/pro-winder?variant=43311565307969 核对。",
+    "delivery_category": "string_winder"
+  },
+  {
+    "subject": "category",
+    "id": "C1881",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1486",
+    "definition_in": "独立拿持或佩戴于手指、用于拨动琴弦的完整拨片。",
+    "definition_out": "器身内置弹拨零件和泛用塑料片另审。",
+    "reason": "负责人 2026-11-30 H02；以 https://www.jimdunlop.com/tortex-small-teardrop-pick-50mm/ 核对。",
+    "delivery_category": "plectrum"
+  },
+  {
+    "subject": "category",
+    "id": "C1882",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1486",
+    "definition_in": "具有完整壳体、脚踏开关和独立操控界面的外置吉他效果器。",
+    "definition_out": "琴体内置音效电路、接线配件另审。",
+    "reason": "负责人 2026-11-30 H02；以 https://www.boss.info/global/products/ds-1/ 核对。",
+    "delivery_category": "guitar_effects_pedal"
+  },
+  {
+    "subject": "category",
+    "id": "C1130",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1129",
+    "definition_in": "具有门扇和支持启闭的安装结构，用于分隔室内空间的完整房门装置。",
+    "definition_out": "柜门、仅门扇替换件、独立铰链及建筑整体另审。",
+    "reason": "负责人 2026-11-30 H03；以 https://www.homedepot.com/catalog/pdfImages/7f/7f090cc0-34a8-457c-918d-d38517ed2ec9.pdf 核对。",
+    "delivery_category": "interior_door_assembly"
+  },
+  {
+    "subject": "category",
+    "id": "C1139",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1138",
+    "definition_in": "用于住宅楼梯沿线抓握、由扶手和安装件形成的完整刚性扶手装置。",
+    "definition_out": "无抓握用途的单根栏杆、替换支架和楼梯整体另审。",
+    "reason": "负责人 2026-11-30 H03；以 https://regalideas.com/resources/installation_instructions/ 核对。",
+    "delivery_category": "stair_handrail_assembly"
+  },
+  {
+    "subject": "category",
+    "id": "C1140",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1138",
+    "definition_in": "用于住宅阳台边缘隔挡防护的完整固定护栏装置。",
+    "definition_out": "独立立柱、填充栏杆、阳台整体另审。",
+    "reason": "负责人 2026-11-30 H03；以 https://www.trex.com/academy/how-to-guides/all-guides/how-to-install-trex-signature-railing-panel/ 核对。",
+    "delivery_category": "balcony_guardrail_assembly"
+  },
+  {
+    "subject": "category",
+    "id": "C1141",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C1138",
+    "definition_in": "固定于阁楼开口、能通过套叠梯节收展的完整登高装置。",
+    "definition_out": "便携伸缩梯、只靠折叠机构的梯子及替换梯节另审。",
+    "reason": "负责人 2026-11-30 H03；以 https://telesteps.se/wp-content/uploads/2019/04/A5-Loft-Line_100-1207-01EN_2024.1.pdf 核对。",
+    "delivery_category": "telescopic_attic_ladder"
+  },
+  {
+    "subject": "category",
+    "id": "C1046",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C863",
+    "definition_in": "公共场所供公众取用的完整自动体外除颤器，仿真覆盖有证据支持的取出、拿放和外壳等刚体操作。",
+    "definition_out": "临床专用设备、电极贴片单独计数及医疗操作模拟不纳入本项。",
+    "reason": "负责人 2026-11-30 H04；以 https://www.usa.philips.com/healthcare/product/HCM5066A/heartstart-hs1-aed/analosima 核对。",
+    "delivery_category": "public_access_aed"
+  },
+  {
+    "subject": "category",
+    "id": "T001",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "作为食材的鱼、虾、蟹、贝、鱿鱼及章鱼等水产原料导航。",
+    "definition_out": "活体、水产制品、畜禽肉另列。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "name": "水产原料",
+    "create": true
+  },
+  {
+    "subject": "category",
+    "id": "T002",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "经过调制或成型的水产食品导航，包括用鱼糜成型的鱼丸。",
+    "definition_out": "未加工原料、畜禽肉制品另列。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.seafoodvalley.com/showproducts/productid/3635556/sifu-otak-otak-stuffed-fish-ball/ 核对。",
+    "name": "水产制品",
+    "create": true
+  },
+  {
+    "subject": "category",
+    "id": "C047",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "猪牛羊鸡鸭等畜禽肉类原料导航。",
+    "definition_out": "鱼虾蟹贝及头足类归水产原料，调制品另列。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "name": "畜禽肉类"
+  },
+  {
+    "subject": "category",
+    "id": "C054",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "以畜禽肉为主要食材的加工食品导航。",
+    "definition_out": "以鱼糜等水产为主要原料的成型品归水产制品。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.seafoodvalley.com/showproducts/productid/3635556/sifu-otak-otak-stuffed-fish-ball/ 核对。",
+    "name": "畜禽肉制品"
+  },
+  {
+    "subject": "category",
+    "id": "C086",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T001",
+    "definition_in": "可作为食材准备与拿放的鱼类可食原料。",
+    "definition_out": "活体、成型水产制品及单独包装另列；物种和可建模形态逐款核证。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "delivery_category": "fish_meat"
+  },
+  {
+    "subject": "category",
+    "id": "C087",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T001",
+    "definition_in": "可作为食材准备与拿放的虾类可食原料。",
+    "definition_out": "活体、成型水产制品及单独包装另列；物种和可建模形态逐款核证。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "delivery_category": "shrimp_meat"
+  },
+  {
+    "subject": "category",
+    "id": "C088",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T001",
+    "definition_in": "可作为食材准备与拿放的蟹类可食原料。",
+    "definition_out": "活体、成型水产制品及单独包装另列；物种和可建模形态逐款核证。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "delivery_category": "crab_meat"
+  },
+  {
+    "subject": "category",
+    "id": "C089",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T001",
+    "definition_in": "可作为食材准备与拿放的贝类可食原料。",
+    "definition_out": "活体、成型水产制品及单独包装另列；物种和可建模形态逐款核证。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "delivery_category": "shellfish_meat"
+  },
+  {
+    "subject": "category",
+    "id": "C090",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T001",
+    "definition_in": "可作为食材准备与拿放的鱿鱼类可食原料。",
+    "definition_out": "活体、成型水产制品及单独包装另列；物种和可建模形态逐款核证。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "delivery_category": "squid_meat"
+  },
+  {
+    "subject": "category",
+    "id": "C091",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T001",
+    "definition_in": "可作为食材准备与拿放的章鱼类可食原料。",
+    "definition_out": "活体、成型水产制品及单独包装另列；物种和可建模形态逐款核证。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.fda.gov/files/food/published/SeafoodHazardsGuide-CompleteDocument-June2022.pdf 核对。",
+    "delivery_category": "octopus_meat"
+  },
+  {
+    "subject": "category",
+    "id": "C334",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T002",
+    "definition_in": "以鱼糜或鱼肉为主要原料成型的鱼丸，有馅款逐款记录。",
+    "definition_out": "畜禽肉为主的肉丸、未成型鱼糜、独立包装另列。",
+    "reason": "负责人 2026-11-30 H05；以 https://www.seafoodvalley.com/showproducts/productid/3635556/sifu-otak-otak-stuffed-fish-ball/ 核对。",
+    "delivery_category": "fish_ball"
+  },
+  {
+    "subject": "category",
+    "id": "T003",
+    "decision": "approved",
+    "kind": "group",
+    "parent_id": "C003",
+    "definition_in": "以冷冻状态供食用的甜品导航，包括冰棒。",
+    "definition_out": "仅为保存而冷冻的普通食品、常温糖果及不可食包装另列。",
+    "reason": "负责人 2026-11-30 H06；以 https://www.popsicle.com/us/en/p/orange-cherry-grape-popsicles.html/00077567001542 核对。",
+    "name": "冷冻甜品",
+    "create": true
+  },
+  {
+    "subject": "category",
+    "id": "C244",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "C045",
+    "definition_in": "作为日常烹饪蔬菜处理的完整番茄果实。",
+    "definition_out": "活植株、罐装加工番茄、单独包装另审。",
+    "reason": "负责人 2026-11-30 H06；以 https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf 核对。",
+    "delivery_category": "tomato"
+  },
+  {
+    "subject": "category",
+    "id": "C346",
+    "decision": "approved",
+    "kind": "object_type",
+    "parent_id": "T003",
+    "definition_in": "以冷冻成型并借助支棒等结构持握的冰棒成品。",
+    "definition_out": "独立棒、包装及乳制冰淇淋按各自类型另审。",
+    "reason": "负责人 2026-11-30 H06；以 https://www.popsicle.com/us/en/p/orange-cherry-grape-popsicles.html/00077567001542 核对。",
+    "delivery_category": "ice_pop"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C086",
+    "decision": "approved",
+    "action": "move",
+    "target": "C086",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C087",
+    "decision": "approved",
+    "action": "move",
+    "target": "C087",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C088",
+    "decision": "approved",
+    "action": "move",
+    "target": "C088",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C089",
+    "decision": "approved",
+    "action": "move",
+    "target": "C089",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C090",
+    "decision": "approved",
+    "action": "move",
+    "target": "C090",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C091",
+    "decision": "approved",
+    "action": "move",
+    "target": "C091",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C334",
+    "decision": "approved",
+    "action": "move",
+    "target": "C334",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "category_mapping",
+    "id": "C346",
+    "decision": "approved",
+    "action": "move",
+    "target": "C346",
+    "reason": "负责人 2026-11-30 H05/H06 目录归属更新，原稳定 ID 继续沿用。"
+  },
+  {
+    "subject": "qcode",
+    "id": "C1881",
+    "category_id": "C1881",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q181890",
+    "evidence_label": "plectrum",
+    "evidence_description": "用于拨动琴弦的拨片",
+    "evidence_url": "https://www.wikidata.org/wiki/Q181890",
+    "reason": "核对原厂或机构实例及 Wikidata 实体。https://www.jimdunlop.com/tortex-small-teardrop-pick-50mm/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C334",
+    "category_id": "C334",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q705369",
+    "evidence_label": "fish ball",
+    "evidence_description": "以鱼肉或鱼糜为主原料成型的鱼丸",
+    "evidence_url": "https://www.wikidata.org/wiki/Q705369",
+    "reason": "核对原厂或机构实例及 Wikidata 实体。https://www.seafoodvalley.com/showproducts/productid/3635556/sifu-otak-otak-stuffed-fish-ball/"
+  },
+  {
+    "subject": "qcode",
+    "id": "C244",
+    "category_id": "C244",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q20638126",
+    "evidence_label": "tomato",
+    "evidence_description": "食用番茄果实",
+    "evidence_url": "https://www.wikidata.org/wiki/Q20638126",
+    "reason": "核对原厂或机构实例及 Wikidata 实体。https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf"
+  },
+  {
+    "subject": "qcode",
+    "id": "C346",
+    "category_id": "C346",
+    "decision": "approved",
+    "relation": "exact",
+    "qcode": "Q855373",
+    "evidence_label": "ice pop",
+    "evidence_description": "冷冻成型的冰棒",
+    "evidence_url": "https://www.wikidata.org/wiki/Q855373",
+    "reason": "核对原厂或机构实例及 Wikidata 实体。https://www.popsicle.com/us/en/p/orange-cherry-grape-popsicles.html/00077567001542"
+  }
+]
