@@ -1,5 +1,6 @@
 import {existsSync,mkdirSync,mkdtempSync,readFileSync,readdirSync,renameSync} from 'node:fs';
 import {dirname,join,resolve} from 'node:path';
+import {isDeepStrictEqual} from 'node:util';
 import {check,hash,json,rows,get,run,transaction,write} from './legacy.mjs';
 import {findings} from './policy.mjs';
 import {csv} from './proposals.mjs';
@@ -157,7 +158,7 @@ export function pilot(db,seed,report,input) {
   return {sampled:samples.length,...f.counts};
 }
 
-export function publish(db,out,dryRun) {
+export function publish(db,out,dryRun,expectedManifest) {
   return transaction(db, () => {
     const f = findings(db);
     const manifest = f.publishable.map(r => ({
@@ -167,6 +168,8 @@ export function publish(db,out,dryRun) {
     const blockers = [...f.critical,...f.evaluated.filter(r => r.blockers.length).map(r => [r.asset.id,r.blockers])];
     if (dryRun) return {manifest,blockers,counts:f.counts};
     check(!f.critical.length && manifest.length,'发布阻断：'+(f.critical.join('；') || '无当前经审核的可发布资产'));
+    if (expectedManifest !== undefined) check(isDeepStrictEqual(manifest,expectedManifest),
+      '当前可发布清单与已核对的预演不一致，重新预演并核对授权范围');
     const target = resolve(out);
     const data = JSON.stringify(manifest,null,2)+'\n';
     const verify = root => {

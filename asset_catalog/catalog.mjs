@@ -19,7 +19,7 @@ const specs={
   audit:['db','out'], 'export-legacy':['db','out'], 'propose-migration':['db','out','reports'],
   validate:['db','out','reviews','strict','quota'], 'render-site':['db','out'], 'pilot-sample':['db','out','seed','input'],
   'stage-candidates':['db','input','batch'], 'add-spec':['db','input','id'],
-  'review-import':['db','input','reviewer'], publish:['db','out','dry-run','report'],
+  'review-import':['db','input','reviewer'], publish:['db','out','dry-run','report','expect-manifest'],
   'q-lookup':['qcodes','cache','online'], 'audit-q':['db','out'], 'audit-tree':['db','out'],
   'migrate-tree-review':['db','out','apply','revision']
 };
@@ -53,6 +53,14 @@ try {
   const inputJSON=()=>JSON.parse(input().toString('utf8').replace(/^\uFEFF/,''));
   if (options.quota) check(options.db && options.out && options.reviews,
     '配额预演须显式指定 --db --out --reviews');
+  let expectedManifest;
+  if (options['expect-manifest']) {
+    check(!options['dry-run'] && options.db && options.out,'发布清单绑定须显式指定 --db --out，且仅用于实际发布');
+    const content=readFileSync(options['expect-manifest']);
+    inputHash=hash(content);
+    expectedManifest=JSON.parse(content.toString('utf8').replace(/^\uFEFF/,'')).manifest;
+    check(Array.isArray(expectedManifest) && expectedManifest.length,'发布预演必须包含非空 manifest');
+  }
   let result;
   if (command==='extract') {
     const html=input(), payload=extract(html);
@@ -119,7 +127,7 @@ try {
       case 'review-import': result={review_ids:review(db,options.reviewer,inputJSON())}; break;
       case 'publish':
         check(options['dry-run'] || options.out,'实际发布须指定独立 --out 目录');
-        result=publish(db,options.out,options['dry-run']);
+        result=publish(db,options.out,options['dry-run'],expectedManifest);
         if (options.report) write(options.report,JSON.stringify(result,null,2)+'\n');
         if (options.report) result={counts:result.counts,manifest_rows:result.manifest.length,report:options.report};
         break;

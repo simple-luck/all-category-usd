@@ -1,5 +1,6 @@
 import {check, get, run, rows, transaction, json, hash, validQ, rule} from './legacy.mjs';
 import {current, parseSpec, scopeFor, dimensions, duplicates, findings, graphErrors, validSlug, deliveryQ} from './policy.mjs';
+import {hasModelingGaps} from './spec-modeling.mjs';
 
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const webUrl = value => { try { return ['https:','http:'].includes(new URL(value).protocol); } catch { return false; } };
@@ -172,6 +173,7 @@ export function review(db,reviewer,decisions) {
     const spec = current(db,d.id);
     check(spec && d.version === spec.version && d.sha256 === spec.sha256,'必须指定当前版本和哈希');
     if (approved) {
+      check(!hasModelingGaps(spec.markdown),'规格仍有建模待核项，补证后提交新版本');
       check(['asset_boundary','brand_free','physics','source_claims'].every(key => d.checks?.[key] === true),
         '规格审批需确认资产边界、去品牌、刚体交互及来源依据');
       const f = findings(db);
