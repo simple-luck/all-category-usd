@@ -1,6 +1,6 @@
 # GitHub 协作提交清单
 
-> 早期协作提交范围的盘点。当前启动和同步见 [Git 指南](../asset_catalog/docs/GIT_COLLABORATION_GUIDE.md)。
+> 早期协作提交范围的盘点。当前启动和同步见 [Git 指南](policies/GIT_COLLABORATION_GUIDE.md)。
 
 ## 提交到协作仓库
 
@@ -13,7 +13,7 @@
 
 | 内容 | 共享方式 |
 | --- | --- |
-| `asset_catalog/data/catalog.sqlite`、`data/raw/` 和原始 HTML | 当前已有跟踪项。仅做代码协作时可提供演示数据，原库及对账原件放在受控渠道。私有仓库内是否提交原件取决于合作者的访问权限与复现需求。 |
+| `data/catalog.sqlite`、`data/raw/` 和原始 HTML | 当前已有跟踪项。仅做代码协作时可提供演示数据，原库及对账原件放在受控渠道。私有仓库内是否提交原件取决于合作者的访问权限与复现需求。 |
 | `reports/agent-review/p0/catalog.sqlite` 和清单 | 工作台复现旧案例所需的配套快照，按授权配发。另有 `recovered.sqlite` 演练副本，可留在恢复归档。 |
 | `reports/agent-review/p1/review.sqlite`、`holdout/`、答卷、验证参考 | 审核保管人单独管理。当前账本包含案例，工作台启动还会读取保留集覆盖文件。只分享代码与报告时，应在共享版用脱敏开发库及对应配置，普通协作入口须能在没有盲测文件时启动。 |
 

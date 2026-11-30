@@ -4,16 +4,16 @@
 /furniture-delivery-100/
 /furniture-research/
 /outputs/scope-planning/
-/asset_catalog/data/raw/
-/asset_catalog/data/backups/
-/asset_catalog/data/catalog.sqlite*
+/data/raw/
+/data/backups/
+/data/catalog.sqlite*
 /docs/category_tree (2)(2).html
-/asset_catalog/reports/agent-review/**/*.sqlite*
-/asset_catalog/reports/agent-review/p1/holdout/
-/asset_catalog/reports/agent-review/p1/candidate_pool.jsonl
-/asset_catalog/reports/agent-review/p2/private/
-/asset_catalog/node_modules/
-/asset_catalog/reports/agent-review/p3-real-api-smoke/private/
+/data/reports/agent-review/**/*.sqlite*
+/data/reports/agent-review/p1/holdout/
+/data/reports/agent-review/p1/candidate_pool.jsonl
+/data/reports/agent-review/p2/private/
+/node_modules/
+/data/reports/agent-review/p3-real-api-smoke/private/
 **/*service-account*.json
 **/*service_account*.json
 **/*gcp*key*.json

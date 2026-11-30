@@ -1,15 +1,15 @@
 import {existsSync, readFileSync} from 'node:fs';
 import {dirname, extname, relative, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {loadPolicyManifest} from '../asset_catalog/src/audit-contract.mjs';
+import {loadPolicyManifest} from '../tools/shared/audit-contract.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const active = [
-  'AGENTS.md', 'README.md', 'docs/INDEX.md', 'docs/STATUS.md', 'docs/KNOWLEDGE_GOVERNANCE.md',
-  'docs/bulk-asset-spec-requirements(1).md', 'asset_catalog/README.md',
-  'asset_catalog/docs/DECISIONS.md', 'asset_catalog/docs/POLICY_STATUS_MATRIX.md',
-  'asset_catalog/docs/PIPELINE_INTERFACE_CONTRACT.md', 'asset_catalog/docs/GIT_COLLABORATION_GUIDE.md',
-  'asset_catalog/docs/PARALLEL_DEVELOPMENT_PLAN.md', 'asset_catalog/docs/WORKFLOW.md'
+  'AGENTS.md', 'README.md', 'docs/INDEX.md', 'docs/STATUS.md', 'docs/policies/knowledge-governance.md',
+  'docs/requirements/business-requirements.md', 'tools/README.md',
+  'docs/policies/DECISIONS.md', 'docs/policies/POLICY_STATUS_MATRIX.md',
+  'docs/policies/PIPELINE_INTERFACE_CONTRACT.md', 'docs/policies/GIT_COLLABORATION_GUIDE.md',
+  'docs/policies/PARALLEL_DEVELOPMENT_PLAN.md', 'docs/architecture/workflow.md'
 ];
 
 const withoutCode = text => text.replace(/^\s*([`~]{3,})[^\n]*\n[\s\S]*?^\s*\1[ \t]*$/gm, '');

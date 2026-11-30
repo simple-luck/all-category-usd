@@ -6,7 +6,7 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-node.exe "%~dp0asset_catalog\production-resume.mjs" --open %*
+node.exe "%~dp0tools\evidence\research-identity.mjs" --open %*
 set "USD_EXIT=%errorlevel%"
 if not "%USD_EXIT%"=="0" pause
 exit /b %USD_EXIT%
