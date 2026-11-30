@@ -25,7 +25,7 @@
 | `data/reports/{PROJECT_STATE_AUDIT_FOR_MASTER_PROPOSAL,inventory,migration,pilot,quality}.md`、`q-audit/summary.md`、`tree-audit/summary.md` 及配套清单 | 现状初步审计、迁移、Q、树结构及验收历史证据；快照数字与当前量分开，报告保留原路径。 |
 | `data/reports/agent-review/p0/P0.md`、`p1/{P1,P1.1_CURRENT_STATE,GOLD_CASE_AUDIT}.md`、`p1/pen-study/REVIEW.md` 及附件 | 历史快照、候选分区、标签限制、工作台前后状态和笔类证据。早期 Gold 命名或意见数不升级成独立 Gold。 |
 | `data/reports/agent-review/p2/P2_IMPLEMENTATION_REPORT.md`、`p3-real-api-smoke/{REAL_API_SMOKE_REPORT,CASE_REVIEW_HUMAN_READABLE}.md` 及附件 | P2 工程与 C021 单案例真实调用证据；有调用不代表有参考正确率。保留报告及对应绑定。 |
-| `data/site/`、本地 `taxonomy/`、`outputs/scope-planning/`、`furniture-pilot/`、`furniture-delivery-100/`、`furniture-research/` | 浏览站点组件和正文由代码生成；早期分类、范围表、8 件家具、100 款家具、研究原页属于历史材料，按原目录保留并分别对账。普通克隆只包含实际跟踪路径，不能把批次或展示计入正式验收。 |
+| `data/site/`、`data/taxonomy/`、`archive/{scope-planning,furniture-pilot,furniture-delivery-100}/` | 浏览站点组件和正文由代码生成；早期分类、范围表、8 件家具、100 款家具属于历史材料，分别对账。`data/taxonomy/` 为品类树源头（1051 行 TSV + 逐类决策记录），已纳入跟踪，不再只存本地；`archive/` 为本地归档且被忽略，不进版本库。不能把批次或展示计入正式验收。 |
 
 历史相对链接指向的受控材料包括 `data/catalog.sqlite`、`data/raw`、`data/backups`、历史 HTML、P0/P1 SQLite 及独立参考/保留数据。获授权后按 Git 指南配发；链接检查从干净克隆运行，可发现活动入口引入此类依赖。运行时规则、代码、数据与 Schema 本批不改。未移动或永久删除历史文件；旧名继续能找到相应材料。
 
