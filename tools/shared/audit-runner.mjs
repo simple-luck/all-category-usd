@@ -29,6 +29,9 @@ export async function runAudit(db,{input,mode,runId,models,promptVersion,paramet
   const frozen=frozenInput(db,case_id,input.evidence);
   requireBinding(input.binding,frozen.binding);
   check(digest(input.card)===frozen.binding.case_hash,'Case contents changed');
+  if (input.card.spec_reference_sha256) {
+    check(input.spec_reference && digest(input.spec_reference)===input.card.spec_reference_sha256,'Frozen Spec reference mismatch');
+  }
   check(digest(input.policy)===digest(frozen.policy),'Policy context changed');
   async function call(role,previous=[]){
     const model=models[role]??models.reviewer;

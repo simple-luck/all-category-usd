@@ -1,3 +1,4 @@
+import {withSpecReference} from '../../b-independent-evaluation/pipeline/spec-reference.mjs';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {check,open,get} from '../shared/legacy.mjs';
 import {prepareP2Ledger,frozenInput,contamination,createReferenceService,evaluateP2} from '../shared/audit-p2.mjs';
@@ -58,7 +59,7 @@ try{
   }else if(command==='run'){
     const [ledger,id,bundleFile,configFile]=args;
     const cfg=read(configFile), db=database(ledger,false);
-    const input=frozenInput(db,id,read(bundleFile));
+    const input=withSpecReference(frozenInput(db,id,read(bundleFile)));
     check(cfg.provider_id==='mock'||process.env.P2_ENABLE_LIVE==='yes','Live provider requires explicit authorization');
     const provider=cfg.provider_id==='mock'?async()=>({raw:'offline mock',structured:{
       decision:input.card.task_type==='ASSET_DEDUP_VARIANT'?'uncertain':'pending',rationale:'Offline technical fixture',

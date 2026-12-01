@@ -7,7 +7,8 @@
   },
   "scripts": {
     "check:docs": "node tools/evaluation/check-project-docs.mjs",
-    "test": "npm run check:docs && node --test tests/handoff.test.mjs",
+    "eval:b": "node b-independent-evaluation/pipeline/run-evaluation.mjs",
+    "test": "npm run check:docs && node --test tests/handoff.test.mjs tests/evaluation-bundle.test.mjs tests/evaluation-tag.test.mjs",
     "test:public": "npm test",
     "test:history": "node --test tests/*.test.mjs"
   },

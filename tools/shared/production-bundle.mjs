@@ -1,5 +1,5 @@
 import {chmodSync, existsSync, lstatSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync} from 'node:fs';
-import {dirname, join, resolve} from 'node:path';
+import {dirname, join, relative, resolve, sep} from 'node:path';
 import {check, hash, write} from './legacy.mjs';
 
 const manifestName = 'manifest.json';
@@ -16,23 +16,31 @@ function unique(rows, key) {
   return byId;
 }
 
-export function readBundle(root) {
+export function readBundle(root, {forEvaluation = false} = {}) {
   const read = path => {
     check(safePath(path) && path.split('/').every((_, i, parts) =>
       !lstatSync(join(root, ...parts.slice(0,i+1))).isSymbolicLink()), '包内路径无效 '+path);
+    check(lstatSync(join(root,path)).isFile(), '包内需要常规文件 '+path);
     return readFileSync(join(root,path));
   };
   check(!lstatSync(root).isSymbolicLink(), '包路径不能是符号链接');
-  const manifest = JSON.parse(read(manifestName));
-  check(manifest.schema_version === 1 && manifest.origin === 'synthetic' &&
-    /^[a-z0-9][a-z0-9_-]+$/.test(manifest.production_run_id) && typeof manifest.working_tree_dirty === 'boolean' &&
+  const manifestBytes = read(manifestName);
+  const utf8 = new TextDecoder('utf-8',{fatal:true});
+  const manifest = JSON.parse(utf8.decode(manifestBytes));
+  const origins = forEvaluation ? ['synthetic','production','historical'] : ['synthetic'];
+  const runId = forEvaluation ? /^[a-z0-9][a-z0-9_-]*$/i : /^[a-z0-9][a-z0-9_-]+$/;
+  check(manifest.schema_version === 1 && origins.includes(manifest.origin) &&
+    typeof manifest.production_run_id === 'string' && runId.test(manifest.production_run_id) && typeof manifest.working_tree_dirty === 'boolean' &&
     /^[0-9a-f]{40}$/.test(manifest.git_commit) && sha.test(manifest.policy_hash) &&
     sha.test(manifest.source_snapshot_sha256) && Number.isFinite(Date.parse(manifest.created_at)) &&
     manifest.production_gate_version && manifest.production_version && manifest.policy_version &&
     manifest.db_schema_revision?.length && manifest.generation?.method, '生产包 manifest 不完整或版本未知');
   const files = unique(manifest.files, 'path');
   const entries = readdirSync(root,{recursive:true,withFileTypes:true}).filter(entry => !entry.isDirectory());
-  check(entries.length === files.size+1 && !files.has(manifestName), '包文件数不符');
+  check(entries.length === files.size+1 && !files.has(manifestName) && entries.every(entry => {
+    const path = relative(root,join(entry.parentPath,entry.name)).split(sep).join('/');
+    return entry.isFile() && (path === manifestName || files.has(path));
+  }), '包文件清单不符');
   const verified = new Map();
   for (const [path, expected] of files) {
     const content = read(path);
@@ -40,12 +48,26 @@ export function readBundle(root) {
     check(actual.bytes === expected.bytes && actual.sha256 === expected.sha256, '包文件哈希不符 '+path);
     verified.set(path,content);
   }
-  check(files.get('source/synthetic-snapshot.json')?.sha256 === manifest.source_snapshot_sha256, '源快照绑定不符');
-  const records = unique(jsonl(verified.get('records.jsonl').toString()),'record_id');
-  const evidence = unique(jsonl(verified.get('evidence.jsonl').toString()),'id');
-  const reviews = unique(jsonl(verified.get('reviews.jsonl').toString()),'id');
+  let snapshotPath = 'source/synthetic-snapshot.json';
+  if (forEvaluation && Object.hasOwn(manifest,'source_snapshot_path')) {
+    snapshotPath = manifest.source_snapshot_path;
+  } else if (forEvaluation && !files.has(snapshotPath)) {
+    const matches = [...files.values()].filter(f => f.path.startsWith('source/') && f.sha256 === manifest.source_snapshot_sha256);
+    check(matches.length === 1, '需要能唯一定位的源快照附件');
+    snapshotPath = matches[0].path;
+  }
+  check(files.get(snapshotPath)?.sha256 === manifest.source_snapshot_sha256, '源快照绑定不符');
+  const rows = (path, key) => {
+    check(verified.has(path),'包内缺少 '+path);
+    return unique(jsonl(utf8.decode(verified.get(path))),key);
+  };
+  const records = rows('records.jsonl','record_id');
+  const evidence = rows('evidence.jsonl','id');
+  const reviews = forEvaluation && !verified.has('reviews.jsonl') ? new Map() : rows('reviews.jsonl','id');
   for (const e of evidence.values()) {
-    check(files.get(e.controlled_ref)?.sha256 === e.content_sha256, '证据附件绑定不符 '+e.id);
+    if (!forEvaluation || e.controlled_ref != null) {
+      check(files.has(e.controlled_ref) && files.get(e.controlled_ref).sha256 === e.content_sha256, '证据附件绑定不符 '+e.id);
+    }
   }
   for (const r of records.values()) {
     const expected = r.spec_version !== null ? 'spec:'+r.asset_id+'@'+r.spec_version :
@@ -65,6 +87,7 @@ export function readBundle(root) {
     check(records.has('category:'+r.category_id), '找不到分类 '+r.category_id);
     if (r.canonical_id) check(records.has('asset:'+r.canonical_id), '找不到主款 '+r.canonical_id);
   }
+  if (forEvaluation) return {manifest, records, evidence, reviews, files:verified, sourceSnapshotPath:snapshotPath, bundleHash:hash(manifestBytes)};
   return {manifest, records};
 }
 
@@ -97,11 +120,15 @@ export function sealBundle(target, metadata, payload) {
 }
 
 export function locateFeedback(root, entry) {
-  const {manifest, records} = readBundle(root);
+  const {manifest, records, bundleHash} = readBundle(root, {forEvaluation:true});
   check(entry.feedback_id && entry.production_run_id === manifest.production_run_id &&
     Array.isArray(entry.record_ids) && entry.record_ids.length > 0 &&
     new Set(entry.record_ids).size === entry.record_ids.length, '反馈 run 或记录 ID 不符');
   check(entry.record_ids.every(id => records.has(id)), '反馈引用未知记录');
+  if (Object.hasOwn(entry,'bundle_sha256')) check(entry.bundle_sha256 === bundleHash, '反馈生产包摘要不符');
+  if (Object.hasOwn(entry.binding ?? {},'snapshot_hash')) {
+    check(entry.binding.snapshot_hash === manifest.source_snapshot_sha256, '反馈源快照绑定不符');
+  }
   const matches = entry.record_ids.map(id => records.get(id));
   const specs = matches.filter(r => r.spec_version !== null);
   check(specs.length <= 1 && Object.hasOwn(entry.binding ?? {},'spec_sha256') &&

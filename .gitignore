@@ -19,3 +19,4 @@
 /data/batches/*/runs/*/discovery/
 /data/batches/*/runs/*/specs/
 /data/batches/*/runs/*/lock.sqlite
+/b-independent-evaluation/output/

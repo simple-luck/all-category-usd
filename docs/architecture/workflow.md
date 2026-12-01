@@ -1,5 +1,52 @@
 # 日常维护与交付
 
+## B 线开发集评估
+
+在仓库根目录用 Node.js 24+ 运行。手上没有 A 样本时，用 Git 和内置 C492 合成夹具生成两个版本的 v1 交换包，走与外部包相同的入口。全程在本机运行 Mock 单角色和双角色审核，无需模型凭证。
+
+```sh
+node b-independent-evaluation/pipeline/run-evaluation.mjs demo
+```
+
+默认将每次运行的输出集中在 `b-independent-evaluation/output/`。演练会在其中写入合成样本、报告与独立 SQLite 账本。控制台输出首版和修订版的结果目录。默认每版 10 个案例，首版报告交付 Q 映射冲突和疑似漏去重，修订版清除这两个诊断。缺少来源的款式仍可进入待定抽样层。
+
+收到 A 的包后，把下面的路径换成包含 `manifest.json` 的冻结目录。审核输出目录由 B 单独管理。默认固定种子为 `b-development-v1`，每类任务最多抽 20 个案例。
+
+```sh
+node b-independent-evaluation/pipeline/run-evaluation.mjs run --bundle <A的冻结包目录>
+```
+
+- **输入。** v1 包含清单、对象记录、证据引用、绑定的快照及适用的正文和审核回执。接收器校验文件字节、对象引用、版本、来源及 SHA-256。以 `source_snapshot_path` 指定快照，或在 `source/` 下提供摘要唯一匹配的文件。支持 `synthetic`、`historical`、`production` 来源；外部证据只有 URI 时标为待核查。拒收原因写入 `rejections/`。
+- **抽样与盲标。** 可传 `--seed <种子> --per-task <正整数>`。在目录分类、范围、Q 映射、款式去重、Spec 质量五类任务内按层抽样，优先覆盖不同实体或来源组。`sampling.json` 保存候选数、抽中数和名单摘要。`blind/cards.jsonl` 与各自的 `labeler_1.jsonl`、`labeler_2.jsonl` 可分别交给标注员；`adjudicator.jsonl` 供分歧裁决。
+- **诊断与回传。** `report.json` 汇总结构诊断、角色调用、任务覆盖和指标分母。Mock 对业务判断保留待定，结构检查发现的问题单列为建议；无人工参考时一致率为 `null`。`feedback.jsonl` 是给 A 的反馈，包含原 run、记录 ID、版本绑定和问题代码。`case-map.jsonl` 保留全部案例到生产记录的映射。
+- **重放与复评。** 同包、同抽样参数和同一评估器会核对已写产物的摘要，取回原运行结果。一个生产 run ID 在同一工作目录绑定一个包。A 修订后使用新 run ID，B 再次执行 `run`。A 可用 `node tools/orchestration/production-pilot.mjs locate <原包目录> <feedback.jsonl> <feedback_id>` 定位原稿。
+- **独立参考。** `private/` 内有模型审核账本、空的独立参考账本、输入证据和两种模式的预测。保管人拿到授权真实开发数据后，复制参考库到独立的可写目录，按下节 P2 流程盲标和裁决。评分时使用 `private/bundles.json`、`private/predictions-single.json` 或 `private/predictions-dual.json` 以及实际获批的政策账本。保留原运行回执和产物供重放。
+
+Spec 质量审核会把[五份合格写作示例](../../b-independent-evaluation/references/bulk-asset-spec-requirements.md#具体示例)随模型请求传入，报告记录参考材料摘要。示例用于比较整机描述、交互和物理约束，个案证据与独立人工参考各自管理。汉堡把承托约束写在「交互」中，生产格式检查仍会提示缺少章节。四项原始元数据齐全的旧稿可直接用于质量比较，去重标签按下节单独处理。
+
+### 人工查看与验收
+
+负责人打开输出目录的 `human-review.html` 查看最近一次成功运行的结果。报告列出抽样分母、结构反馈及对应的正文和证据。抽查应包含收到反馈与没有反馈的款式，分别记录正确提示、误报和漏报。参加独立标注时只打开分配给自己的 `blind/blind-review.html` 与空表；看过诊断的案例另记曝光。两张页面均可离线打开。
+
+当前批次入口使用 Mock。五份 Spec 用于示范写作标准。正式衡量审核质量时，先冻结真实开发样本、适用规则和验收门槛，两人独立标注，分歧再裁决；证据须有核验记录。对同一版本的真实模型预测和有效人工参考按任务计分，同时报告标注数、可评分数、弃权、误报和漏报。新增证据时需重新冻结输入，参考与预测指向同一版本。人工参考和评分命令见下节 P2 流程。
+
+### B 线按同一交付 Q 筛选疑似重复款
+
+目录重叠由 A 的目录审查处理。B 从冻结包内每款最高版本的 Spec 读取可选的单行 `tag`。以下示例使用合成搅拌机的核准交付 Q。
+
+```yaml
+qcode: Q501862
+tag: Q501862-RED-OPENABLE-HINGED_LID
+```
+
+标签以 Q 编号开头，使用连字符分隔特征，同一特征内用下划线，如 `HINGED_LID`。B 核对标签、正文和交付映射的 Q，统一特征大小写、顺序和重复项。比较时忽略[解析器词表](../../b-independent-evaluation/pipeline/dedup-tag.mjs)中的颜色、开关状态及占位符。上例和蓝色同机构款会进入 `Q501862-HINGED_LID-OPENABLE` 组。只有颜色或占位符时不会建立标签组。未提供 tag 的旧稿继续参与原有身份、产品族、来源和正文线索的检查；格式错误或 Q 冲突进入草稿诊断。
+
+`dedup-tag-groups.json` 列出本包内命中同一标签且尚有不同主款的完整候选组，包含各款的原始 tag、Spec 版本与 SHA-256。评估器从候选对中抽样，在 `feedback.jsonl` 以 `possible_duplicate_tag` 提示人工比较实物来源、机构和尺寸。归并决定由生产流程登记。运行以下命令可复现首版命中、登记归并后复评清除的过程。
+
+```sh
+node b-independent-evaluation/pipeline/run-evaluation.mjs demo-tags
+```
+
 ## P2 政策定标与独立评估
 
 长期阶段设计见 [Master Proposal v3](../archive/MASTER_PROPOSAL.md)，近期任务见[当前状态](../../docs/STATUS.md)，政策状态见 [定标矩阵](../policies/POLICY_STATUS_MATRIX.md) 和 [Active Policy Manifest](../policies/ACTIVE_POLICY_MANIFEST.json)。P1 命令继续用于历史重放；P2 只接受完整版本绑定。以下命令从仓库根目录运行。
